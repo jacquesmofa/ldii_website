@@ -93,6 +93,19 @@ collections:
                 label: "Picture description (for blind visitors and social apps)"
                 required: false
                 widget: "text"
+              - name: "photos"
+                label: "Key photos (Home and About)"
+                required: false
+                widget: "list"
+                fields:
+                  - name: "src"
+                    label: "Video file address (.mp4)"
+                    required: false
+                    widget: "image"
+                  - name: "alt"
+                    label: "Picture description (for blind visitors and social apps)"
+                    required: false
+                    widget: "text"
               - name: "logo"
                 label: "Logo"
                 required: false

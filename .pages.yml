@@ -69,6 +69,17 @@ content:
           - name: "imageAlt"
             label: "Picture description (for blind visitors and social apps)"
             type: "text"
+          - name: "photos"
+            label: "Key photos (Home and About)"
+            type: "object"
+            list: true
+            fields:
+              - name: "src"
+                label: "Video file address (.mp4)"
+                type: "image"
+              - name: "alt"
+                label: "Picture description (for blind visitors and social apps)"
+                type: "text"
           - name: "logo"
             label: "Logo"
             description: "The organisation’s real logo only (PNG or SVG)."
