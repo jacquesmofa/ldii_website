@@ -1,6 +1,7 @@
 import { useId, useState } from 'react';
 import { photo, PARADE_VIDEO, type Post } from '../../content/ldii';
 import HlsVideo from './HlsVideo';
+import Lightbox from '../../pages/events/gallery/components/Lightbox';
 
 /** Source badge: the institution's own logo (linked from its site) with a text fallback. */
 function SourceBadge({ post }: { post: Post }) {
@@ -27,6 +28,11 @@ function SourceBadge({ post }: { post: Post }) {
 /** A news post: summary first, the full text unfolds on "Read more", with a link to the original. */
 export default function PostCard({ post, wide = false, defaultOpen = false }: { post: Post; wide?: boolean; defaultOpen?: boolean }) {
   const [open, setOpen] = useState(defaultOpen);
+  const [viewer, setViewer] = useState<number | null>(null);
+  // Main photo plus any extra photos, shown in the full-screen viewer (never a new tab).
+  const viewerImages = post.photos?.length && post.image
+    ? [{ src: post.image, alt: post.imageAlt || '' }, ...post.photos].map((ph) => ({ url: ph.src, title: ph.alt, width: 4, height: 3 }))
+    : [];
   const bodyId = useId();
   return (
     <article id={post.slug} className={`scroll-mt-28 bg-white rounded-2xl border border-gray-200 overflow-hidden flex flex-col ${wide ? 'lg:flex-row' : ''}`}>
@@ -37,12 +43,18 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
       ) : (
         post.image && (
           <div className={`${wide ? 'lg:w-1/2' : ''}`}>
-            <img
-              src={photo(post.image, 900, 560)}
-              alt={post.imageAlt || ''}
-              loading="lazy"
-              className="w-full h-full aspect-[16/10] object-cover"
-            />
+            {viewerImages.length ? (
+              <button type="button" onClick={() => setViewer(0)} className="block w-full h-full cursor-zoom-in" aria-label={`View photos: ${post.imageAlt || post.title}`}>
+                <img src={photo(post.image, 900, 560)} alt={post.imageAlt || ''} loading="lazy" className="w-full h-full aspect-[16/10] object-cover" />
+              </button>
+            ) : (
+              <img
+                src={photo(post.image, 900, 560)}
+                alt={post.imageAlt || ''}
+                loading="lazy"
+                className="w-full h-full aspect-[16/10] object-cover"
+              />
+            )}
           </div>
         )
       )}
@@ -52,11 +64,11 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
         <p className="mt-3 text-gray-700 leading-relaxed">{post.excerpt}</p>
         {post.photos && post.photos.length > 0 && (
           <ul className="mt-5 grid grid-cols-3 gap-2" role="list">
-            {post.photos.map((ph) => (
+            {post.photos.map((ph, i) => (
               <li key={ph.src}>
-                <a href={ph.src} target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-lg">
-                  <img src={ph.src.replace(/\.jpg$/, '-640.jpg')} alt={ph.alt} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform" />
-                </a>
+                <button type="button" onClick={() => setViewer(i + 1)} className="block w-full overflow-hidden rounded-lg cursor-zoom-in" aria-label={`View photo: ${ph.alt}`}>
+                  <img src={photo(ph.src, 400, 300)} alt={ph.alt} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform" />
+                </button>
               </li>
             ))}
           </ul>
@@ -84,6 +96,9 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
           )}
         </div>
       </div>
+      {viewer !== null && viewerImages.length > 0 && (
+        <Lightbox images={viewerImages} currentIndex={viewer} onClose={() => setViewer(null)} onNavigate={setViewer} />
+      )}
     </article>
   );
 }
