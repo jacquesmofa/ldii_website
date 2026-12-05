@@ -250,6 +250,10 @@ content:
           - name: "description"
             label: "Description"
             type: "text"
+          - name: "story"
+            label: "Story"
+            type: "text"
+            list: true
           - name: "images"
             label: "Photos"
             type: "object"

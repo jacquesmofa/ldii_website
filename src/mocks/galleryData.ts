@@ -28,6 +28,7 @@ export const galleryEvents: GalleryEvent[] = (gallery.albums as unknown as Parti
     date: a.date || '',
     location: a.location || '',
     description: a.description || '',
+    story: (a.story || []).filter(Boolean),
     images: (a.images || []).filter((p) => p.url).map(withSize),
     videos: (a.videos || []).filter((v) => v.thumbnail || v.src),
   }));

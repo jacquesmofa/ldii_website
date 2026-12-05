@@ -55,7 +55,8 @@ export interface GalleryEvent {
   year: string;        // Year (e.g. "2025")
   date: string;        // Full date (e.g. "September 8–10, 2025")
   location: string;    // City, Country
-  description: string; // Short paragraph about the event
+  description: string;
+  story?: string[];   // Optional story paragraphs shown above the photos
   images: GalleryImage[];  // Array of all photos for this event
   videos: GalleryVideo[];  // Array of videos (empty array [] if none)
 }

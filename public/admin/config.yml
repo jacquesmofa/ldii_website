@@ -325,6 +325,15 @@ collections:
                 label: "Description"
                 required: false
                 widget: "text"
+              - name: "story"
+                label: "Story"
+                required: false
+                widget: "list"
+                field:
+                  name: "item"
+                  label: "Item"
+                  required: false
+                  widget: "text"
               - name: "images"
                 label: "Photos"
                 required: false

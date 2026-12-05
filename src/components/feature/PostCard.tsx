@@ -67,8 +67,8 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
             <i className={`ri-arrow-down-s-line transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
           </button>
           {post.link && (
-            <a href={post.link} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm font-medium text-gray-700 hover:text-ldii-navy">
-              {post.linkLabel || 'Read the original'} <i className="ri-external-link-line" aria-hidden="true" />
+            <a href={post.link} {...(post.link.startsWith('/') ? {} : { target: '_blank', rel: 'noopener noreferrer' })} className="inline-flex items-center gap-1 text-sm font-medium text-gray-700 hover:text-ldii-navy">
+              {post.linkLabel || 'Read the original'} <i className={post.link.startsWith('/') ? 'ri-arrow-right-line' : 'ri-external-link-line'} aria-hidden="true" />
             </a>
           )}
         </div>

@@ -105,6 +105,79 @@
   ],
   "albums": [
     {
+      "slug": "first-nations-partners-dinner-sudbury-2026",
+      "title": "Dinner and Discussion with First Nations and Mining Partners in Greater Sudbury",
+      "shortTitle": "First Nations Partners Dinner",
+      "year": "2026",
+      "date": "November 2026",
+      "location": "Greater Sudbury, Ontario, Canada",
+      "description": "An evening with leaders of Wahnapitae First Nation and Technica Mining: a conversation on Indigenous-led partnership, responsible mining and the next LDII programme in Sudbury.",
+      "story": [
+        "LDII hosted a dinner and discussion with leaders from Wahnapitae First Nation and Technica Mining in Greater Sudbury, the mining capital of Canada. The evening was a first, unhurried conversation between partners who want to build something lasting together.",
+        "Wahnapitae First Nation is an Anishinaabe community near Capreol in Greater Sudbury. Technica Mining, based in Lively, Ontario, has worked for many years in partnership with Indigenous communities in Ontario and Quebec, including through the Aki-eh Dibinwewziwin mining partnership that Wahnapitae First Nation helped found in 2023.",
+        "Around the table, the conversation turned to what responsible resource development looks like when communities lead: economic opportunity that stays local, education and skills for young people, and the wellbeing of the people who work in mining. That last theme, mental health in the mining workforce, is one LDII's partners across Africa share with communities here in Northern Ontario.",
+        "The dinner also looked ahead. LDII is preparing its next Sudbury programme with partners including Laurentian University and the Greater Sudbury Chamber of Commerce, which LDII has now joined as an Enterprise member. Indigenous leadership will be at the centre of that work.",
+        "LDII thanks the leadership of Wahnapitae First Nation and the team at Technica Mining for their time, their hospitality and their trust."
+      ],
+      "images": [
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441836/WhatsApp_Image_2026-12-04_at_22.29.53_2_f0luaq.jpg",
+          "title": "LDII with leaders of Wahnapitae First Nation and Technica Mining after the dinner",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441825/WhatsApp_Image_2026-12-04_at_22.29.50_1_tolng5.jpg",
+          "title": "Guests around the table for the dinner and discussion",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441834/WhatsApp_Image_2026-12-04_at_22.29.52_25_tolp5e.jpg",
+          "title": "Discussion at the table on partnership and responsible mining",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441826/WhatsApp_Image_2026-12-04_at_22.29.52_9_ir8msd.jpg",
+          "title": "Conversation across the table during the evening",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441837/WhatsApp_Image_2026-12-04_at_22.29.54_8_grbxiy.jpg",
+          "title": "Exchanging gifts in appreciation at the close of the evening",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441837/WhatsApp_Image_2026-12-04_at_22.29.54_11_bag4cm.jpg",
+          "title": "The guests together at the close of the dinner",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441829/WhatsApp_Image_2026-12-04_at_22.29.52_20_hi5tma.jpg",
+          "title": "LDII and guests before the dinner",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441838/WhatsApp_Image_2026-12-04_at_22.29.54_16_msyoyt.jpg",
+          "title": "Guests of the evening together",
+          "width": 1600,
+          "height": 1200
+        },
+        {
+          "url": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441840/WhatsApp_Image_2026-12-04_at_22.29.54_22_dvj0uh.jpg",
+          "title": "The LDII team at the dinner",
+          "width": 1600,
+          "height": 1200
+        }
+      ],
+      "videos": []
+    },
+    {
       "slug": "greater-sudbury-mining-ecosystem-2026",
       "title": "Trip to the Mining Capital of Canada: the Greater Sudbury Mining Ecosystem",
       "shortTitle": "Greater Sudbury Mining Trip",

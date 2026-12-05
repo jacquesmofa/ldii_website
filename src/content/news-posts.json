@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "slug": "first-nations-partners-dinner-sudbury-2026",
+      "date": "2026-11-26",
+      "displayDate": "November 2026",
+      "source": "LDII",
+      "sourceShort": "LDII",
+      "sourceIcon": "ri-newspaper-line",
+      "title": "LDII hosts dinner and discussion with Wahnapitae First Nation and Technica Mining in Greater Sudbury",
+      "excerpt": "An evening with First Nations and mining partners on Indigenous-led partnership, responsible resource development and LDII's next programme in Sudbury.",
+      "body": [
+        "LDII hosted a dinner and discussion with leaders from Wahnapitae First Nation and Technica Mining in Greater Sudbury, the mining capital of Canada. The evening was a first, unhurried conversation between partners who want to build something lasting together.",
+        "Wahnapitae First Nation is an Anishinaabe community near Capreol in Greater Sudbury. Technica Mining, based in Lively, Ontario, has worked for many years in partnership with Indigenous communities in Ontario and Quebec, including through the Aki-eh Dibinwewziwin mining partnership that Wahnapitae First Nation helped found in 2023.",
+        "Around the table, the conversation turned to what responsible resource development looks like when communities lead: economic opportunity that stays local, education and skills for young people, and the wellbeing of the people who work in mining. That last theme, mental health in the mining workforce, is one LDII's partners across Africa share with communities here in Northern Ontario.",
+        "The dinner also looked ahead. LDII is preparing its next Sudbury programme with partners including Laurentian University and the Greater Sudbury Chamber of Commerce, which LDII has now joined as an Enterprise member. Indigenous leadership will be at the centre of that work.",
+        "LDII thanks the leadership of Wahnapitae First Nation and the team at Technica Mining for their time, their hospitality and their trust."
+      ],
+      "link": "/events/gallery/first-nations-partners-dinner-sudbury-2026",
+      "linkLabel": "See the photos",
+      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/v1796441836/WhatsApp_Image_2026-12-04_at_22.29.53_2_f0luaq.jpg",
+      "imageAlt": "LDII with leaders of Wahnapitae First Nation and Technica Mining after the dinner"
+    },
+    {
       "slug": "kenya-high-commission-dialogue-2026",
       "date": "2026-08-27",
       "displayDate": "August 27, 2026",

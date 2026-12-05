@@ -117,6 +117,17 @@ export default function GalleryEventPage() {
         </div>
       </section>
 
+      {/* Story (when the album has one) */}
+      {event.story && event.story.length > 0 && (
+        <section className="py-14 bg-white border-b border-gray-200">
+          <div className="max-w-3xl mx-auto px-6 lg:px-8">
+            {event.story.map((para, i) => (
+              <p key={i} className={`text-gray-700 leading-relaxed ${i === 0 ? 'text-xl text-gray-900 font-medium' : 'text-lg mt-5'}`}>{para}</p>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Tab Switcher (only when the album has videos) */}
       {event.videos.length > 0 && (
       <section className="py-4 bg-white border-b border-gray-200">

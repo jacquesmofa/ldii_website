@@ -70,3 +70,7 @@ Connects African missions, ministries and chambers of mines with Northern Ontari
 - Mining mission: the President's final text (22 Nov) in `pages/mining-mission.json` (hero + `missionOverview`), `mining-mission.json`, `events.json`, FAQ. 2027 mission: first week of June. Co-hosted by LDII and Thrive Tours Inc.
 - Gallery: albums `brampton-mayor-sankofa-royale-awards-2025`, `food-security-summit-ccaea`, `fruit-tree-planting-eastern-uganda`. Albums with no confirmed year leave `year`/`date` empty (the badges hide). Open questions in PLACEHOLDERS.md.
 - Home mosaic: `pages/home.json > mosaic.tiles` (6 tiles, first is large, each links to its album).
+
+## Albums with a story (4 Dec 2026)
+- An album in `src/content/gallery.json` can have `story` (list of paragraphs), shown above its photos. First use: `first-nations-partners-dinner-sudbury-2026` (also the newest post in `news-posts.json`). Its exact date and venue are not confirmed (shown as "November 2026", Greater Sudbury).
+- A post whose `link` starts with `/` opens on the site, not in a new tab.
