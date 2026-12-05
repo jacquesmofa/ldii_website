@@ -50,6 +50,17 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
         <SourceBadge post={post} />
         <h3 className="mt-5 font-display text-xl md:text-2xl font-semibold text-ldii-navy leading-snug">{post.title}</h3>
         <p className="mt-3 text-gray-700 leading-relaxed">{post.excerpt}</p>
+        {post.photos && post.photos.length > 0 && (
+          <ul className="mt-5 grid grid-cols-3 gap-2" role="list">
+            {post.photos.map((ph) => (
+              <li key={ph.src}>
+                <a href={ph.src} target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-lg">
+                  <img src={ph.src.replace(/\.jpg$/, '-640.jpg')} alt={ph.alt} loading="lazy" decoding="async" className="w-full aspect-[4/3] object-cover hover:scale-105 transition-transform" />
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
         <div id={bodyId} hidden={!open} className="mt-4 space-y-3 text-gray-700 leading-relaxed">
           {(post.body || []).map((p) => (
             <p key={p.slice(0, 24)}>{p}</p>

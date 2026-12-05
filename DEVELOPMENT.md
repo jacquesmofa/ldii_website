@@ -74,3 +74,4 @@ Connects African missions, ministries and chambers of mines with Northern Ontari
 ## Albums with a story (4 Dec 2026)
 - An album in `src/content/gallery.json` can have `story` (list of paragraphs), shown above its photos. First use: `first-nations-partners-dinner-sudbury-2026` (also the newest post in `news-posts.json`). Text is the president's press write-up (5 Dec 2026): 24 November 2026, Toronto. Four photos only, by his request. The web address keeps "sudbury" so shared links keep working.
 - A post whose `link` starts with `/` opens on the site, not in a new tab.
+- A news post can carry `photos` (list of {src, alt}, files in public/media/news with a -640 small copy), shown as a row of three under the summary.

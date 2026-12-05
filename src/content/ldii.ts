@@ -68,6 +68,7 @@ export interface Post {
   image?: string;
   imageAlt?: string;
   video?: boolean;
+  photos?: { src: string; alt: string }[];
 }
 
 export const POSTS = newsPosts.items as Post[];
