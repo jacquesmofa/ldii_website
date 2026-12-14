@@ -1,0 +1,53 @@
+name: 🛟 Backup copy on GitHub Pages — LDII
+
+# A free preview of the site at https://jacquesmofa.github.io/ldii_website/
+# while the domain and hosting are not set up yet. Hidden from Google.
+# Once the real site is live: Settings → Pages → Unpublish site, and delete this file.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build under /ldii_website/
+        env:
+          BASE_PATH: /ldii_website/
+        run: npx vite build && node scripts/social-pages.mjs   # backup copy: no prerender (it serves from the root only)
+      - name: Preview only (hidden from search engines, page fallback for GitHub Pages)
+        run: |
+          printf 'User-agent: *\nDisallow: /\n' > out/robots.txt
+          for f in $(find out -name '*.html' -not -path 'out/admin/*'); do sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' "$f"; done
+          cp out/index.html out/404.html
+          rm -rf out/api out/admin out/.htaccess
+          touch out/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: out
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
