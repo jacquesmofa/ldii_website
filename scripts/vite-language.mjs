@@ -20,6 +20,7 @@ const FONTS = {
   te: ['noto-sans-telugu/400.css', 'noto-sans-telugu/500.css', 'noto-sans-telugu/600.css', 'noto-sans-telugu/700.css'],
   ar: ['noto-naskh-arabic/400.css', 'noto-naskh-arabic/500.css', 'noto-naskh-arabic/600.css', 'noto-naskh-arabic/700.css'],
 };
+FONTS.ha = ['noto-sans/400.css', 'noto-sans/500.css', 'noto-sans/600.css', 'noto-serif/600.css', 'noto-serif/700.css'];
 FONTS.arz = FONTS.ar;
 FONTS.ur = FONTS.ar;
 

@@ -1412,6 +1412,257 @@ collections:
                 label: "Text"
                 required: false
                 widget: "string"
+      - name: "ui"
+        label: "Buttons and small words (Read more, Sending…, language menu)"
+        file: "src/content/layout/ui.json"
+        format: "json"
+        fields:
+          - name: "language"
+            label: "Language"
+            required: false
+            widget: "object"
+            fields:
+              - name: "label"
+                label: "Text"
+                required: false
+                widget: "string"
+              - name: "choose"
+                label: "Choose"
+                required: false
+                widget: "string"
+              - name: "note"
+                label: "Small note under the title"
+                required: false
+                widget: "text"
+          - name: "menu"
+            label: "Menu"
+            required: false
+            widget: "object"
+            fields:
+              - name: "open"
+                label: "Open"
+                required: false
+                widget: "string"
+              - name: "close"
+                label: "Close"
+                required: false
+                widget: "string"
+              - name: "socialOn"
+                label: "Social on"
+                required: false
+                widget: "string"
+          - name: "common"
+            label: "Common"
+            required: false
+            widget: "object"
+            fields:
+              - name: "home"
+                label: "Home"
+                required: false
+                widget: "string"
+              - name: "learnMore"
+                label: "Learn more"
+                required: false
+                widget: "string"
+              - name: "seePhotos"
+                label: "See photos"
+                required: false
+                widget: "image"
+              - name: "readMore"
+                label: "Read more"
+                required: false
+                widget: "string"
+              - name: "showLess"
+                label: "Show less"
+                required: false
+                widget: "string"
+              - name: "readOriginal"
+                label: "Read original"
+                required: false
+                widget: "string"
+              - name: "keyAreas"
+                label: "Key areas"
+                required: false
+                widget: "string"
+              - name: "backToTop"
+                label: "Back to top"
+                required: false
+                widget: "string"
+              - name: "breadcrumb"
+                label: "Breadcrumb"
+                required: false
+                widget: "string"
+          - name: "notFound"
+            label: "Not found"
+            required: false
+            widget: "object"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "string"
+              - name: "description"
+                label: "Description"
+                required: false
+                widget: "text"
+          - name: "countdown"
+            label: "Countdown"
+            required: false
+            widget: "object"
+            fields:
+              - name: "days"
+                label: "Days"
+                required: false
+                widget: "string"
+              - name: "hours"
+                label: "Hours"
+                required: false
+                widget: "string"
+              - name: "minutes"
+                label: "Minutes"
+                required: false
+                widget: "string"
+              - name: "seconds"
+                label: "Seconds"
+                required: false
+                widget: "string"
+          - name: "forms"
+            label: "Forms"
+            required: false
+            widget: "object"
+            fields:
+              - name: "sending"
+                label: "Sending"
+                required: false
+                widget: "string"
+              - name: "subscribing"
+                label: "Subscribing"
+                required: false
+                widget: "string"
+              - name: "subscribe"
+                label: "Subscribe"
+                required: false
+                widget: "string"
+              - name: "sendPledge"
+                label: "Send pledge"
+                required: false
+                widget: "string"
+              - name: "sendMessage"
+                label: "Send message"
+                required: false
+                widget: "string"
+              - name: "submitInquiry"
+                label: "Submit inquiry"
+                required: false
+                widget: "string"
+              - name: "submitProposal"
+                label: "Submit proposal"
+                required: false
+                widget: "string"
+              - name: "submitApplication"
+                label: "Submit application"
+                required: false
+                widget: "string"
+              - name: "received"
+                label: "Received"
+                required: false
+                widget: "string"
+              - name: "delivered"
+                label: "Delivered"
+                required: false
+                widget: "string"
+              - name: "notVerified"
+                label: "Not verified"
+                required: false
+                widget: "string"
+              - name: "noConnection"
+                label: "No connection"
+                required: false
+                widget: "string"
+              - name: "genericError"
+                label: "Generic error"
+                required: false
+                widget: "text"
+          - name: "events"
+            label: "Events"
+            required: false
+            widget: "object"
+            fields:
+              - name: "registerNow"
+                label: "Register now"
+                required: false
+                widget: "string"
+              - name: "registerInterest"
+                label: "Register interest"
+                required: false
+                widget: "string"
+          - name: "gallery"
+            label: "Gallery"
+            required: false
+            widget: "object"
+            fields:
+              - name: "allPhotos"
+                label: "All photos"
+                required: false
+                widget: "image"
+              - name: "close"
+                label: "Close"
+                required: false
+                widget: "string"
+              - name: "previous"
+                label: "Previous"
+                required: false
+                widget: "string"
+              - name: "next"
+                label: "Next"
+                required: false
+                widget: "string"
+          - name: "faq"
+            label: "Faq"
+            required: false
+            widget: "object"
+            fields:
+              - name: "all"
+                label: "All"
+                required: false
+                widget: "string"
+          - name: "sitemap"
+            label: "Sitemap"
+            required: false
+            widget: "object"
+            fields:
+              - name: "information"
+                label: "Information"
+                required: false
+                widget: "string"
+              - name: "photoAlbums"
+                label: "Photo albums"
+                required: false
+                widget: "string"
+              - name: "pressReleases"
+                label: "Press releases"
+                required: false
+                widget: "string"
+              - name: "mediaInquiries"
+                label: "Media inquiries"
+                required: false
+                widget: "string"
+              - name: "faq"
+                label: "Faq"
+                required: false
+                widget: "string"
+              - name: "privacy"
+                label: "Privacy"
+                required: false
+                widget: "string"
+              - name: "terms"
+                label: "Terms"
+                required: false
+                widget: "string"
+              - name: "accessibility"
+                label: "Accessibility"
+                required: false
+                widget: "string"
   - name: "pages"
     label: "4. Page headings and text"
     files:
@@ -1678,6 +1929,49 @@ collections:
                 label: "Text2"
                 required: false
                 widget: "string"
+          - name: "twoAreas"
+            label: "Two areas"
+            required: false
+            widget: "object"
+            fields:
+              - name: "local"
+                label: "Local programmes"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "label"
+                    label: "Text"
+                    required: false
+                    widget: "string"
+                  - name: "text"
+                    label: "Text"
+                    required: false
+                    widget: "text"
+                  - name: "cta"
+                    label: "Closing call to action"
+                    required: false
+                    widget: "string"
+              - name: "global"
+                label: "Global"
+                required: false
+                widget: "object"
+                fields:
+                  - name: "label"
+                    label: "Text"
+                    required: false
+                    widget: "string"
+                  - name: "title"
+                    label: "Title"
+                    required: false
+                    widget: "string"
+                  - name: "text"
+                    label: "Text"
+                    required: false
+                    widget: "text"
+                  - name: "cta"
+                    label: "Closing call to action"
+                    required: false
+                    widget: "string"
       - name: "page-about"
         label: "About LDII"
         file: "src/content/pages/about.json"
@@ -2525,6 +2819,24 @@ collections:
                 label: "Text2"
                 required: false
                 widget: "text"
+              - name: "goodPractice"
+                label: "Good practice"
+                required: false
+                widget: "list"
+                field:
+                  name: "item"
+                  label: "Item"
+                  required: false
+                  widget: "text"
+              - name: "lessons"
+                label: "Lessons"
+                required: false
+                widget: "list"
+                field:
+                  name: "item"
+                  label: "Item"
+                  required: false
+                  widget: "text"
           - name: "waterAsmSocialInfrastructureAcademia"
             label: "Water asm social infrastructure academia"
             required: false
@@ -2572,6 +2884,15 @@ collections:
                 label: "Sub-heading"
                 required: false
                 widget: "string"
+              - name: "roles"
+                label: "Roles"
+                required: false
+                widget: "list"
+                field:
+                  name: "item"
+                  label: "Item"
+                  required: false
+                  widget: "text"
           - name: "contact"
             label: "Contact"
             required: false
@@ -2652,6 +2973,25 @@ collections:
               - name: "link5"
                 label: "Link5"
                 required: false
+                widget: "string"
+          - name: "exchangeAreas"
+            label: "Exchange areas"
+            required: false
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - name: "title"
+                label: "Title"
+                required: false
+                widget: "string"
+              - name: "body"
+                label: "Full text (opens with \"Read more\")"
+                required: false
+                widget: "text"
+              - name: "icon"
+                label: "Icon"
+                required: false
+                hint: "Icon name from remixicon.com, e.g. ri-leaf-line"
                 widget: "string"
       - name: "page-impact"
         label: "Impact page"

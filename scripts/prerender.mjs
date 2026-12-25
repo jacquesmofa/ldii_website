@@ -69,7 +69,11 @@ await context.route('**/*', (route) => {
 let done = 0;
 const failed = [];
 const jobs = built.flatMap((l) => seo.pages.map((page) => ({ page, lang: l.code })));
-for (const { page, lang } of jobs) {
+// Four pages at a time (22 languages × every page).
+let next = 0;
+async function worker() {
+ while (next < jobs.length && failed.length < 3) {
+  const { page, lang } = jobs[next++];
   if (!page?.path || page.noindex) continue;
   const target = path.join(outDir, lang === 'en' ? '' : lang, fileFor(page.path));
   if (!fs.existsSync(target)) continue;
@@ -101,9 +105,10 @@ for (const { page, lang } of jobs) {
       await tab.close();
     }
   }
-  if (lastError) failed.push(`${prefix(lang)}${page.path} (${lastError})`);
-  if (failed.length >= 3) break; // enough to know something is wrong
+  if (lastError) failed.push(`${prefix(lang)}${page.path} (${lastError})`); // three failures are enough to know something is wrong
+ }
 }
+await Promise.all(Array.from({ length: Number(process.env.PRERENDER_TABS || 4) }, worker));
 await browser.close();
 server.close();
 console.log(`prerender: ${done} pages written with their content (${built.length} languages)`);

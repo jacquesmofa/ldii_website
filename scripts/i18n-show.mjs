@@ -15,7 +15,9 @@ const byId = new Map(source.map((u) => [u.id, u]));
 const [name, a, b] = process.argv.slice(2);
 const flat = (s) => s.replace(/\n/g, '\\n');
 if (name === 'glossary-of') {
-  const tr = JSON.parse(fs.readFileSync(path.join(work, a, 'glossary.json'), 'utf8'));
+  const dir = path.join(work, a);
+  const tr = {};
+  for (const f of fs.readdirSync(dir).filter((f) => /^glossary(-\d+)?\.json$/.test(f))) Object.assign(tr, JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')));
   for (const [id, t] of Object.entries(tr)) console.log(`${flat(byId.get(id).en)}  =>  ${flat(t)}`);
 } else {
   const ids = name === 'glossary' ? JSON.parse(fs.readFileSync(path.join(work, 'glossary.json'), 'utf8')) : JSON.parse(fs.readFileSync(path.join(work, 'parts.json'), 'utf8'))[Number(name.replace('part', '')) - 1];

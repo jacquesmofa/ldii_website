@@ -43,6 +43,8 @@ export const ENTRIES = [
     description: 'What Google, Facebook, WhatsApp and LinkedIn show for each page. Titles under 65 characters, descriptions under 160.' },
   { group: 'settings', name: 'track-record', label: 'Track record block (headings)', file: 'src/content/layout/track-record.json' },
   { group: 'settings', name: 'partner-cards', label: 'Partner cards (small labels)', file: 'src/content/layout/partner-cards.json' },
+  { group: 'settings', name: 'ui', label: 'Buttons and small words (Read more, Sending…, language menu)', file: 'src/content/layout/ui.json',
+    description: 'Short words used across the site. Keep {name} exactly as it is. Every language follows automatically.' },
 
   // ---- Page headings and text ----
   { group: 'pages', name: 'page-home', label: 'Home page', file: 'src/content/pages/home.json' },

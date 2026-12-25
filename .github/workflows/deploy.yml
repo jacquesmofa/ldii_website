@@ -5,6 +5,13 @@ on:
     branches:
       - main 
 
+permissions:
+  contents: write   # the translation robot saves new translations back to the repository
+
+concurrency:
+  group: deploy-live
+  cancel-in-progress: false
+
 jobs:
   web-deploy:
     name: Deploy
@@ -22,7 +29,23 @@ jobs:
       - name: 📦 Install dependencies
         run: npm ci
 
-      - name: 🏗 Build Project
+      - name: 🌍 Translate new or changed English text into the 21 other languages
+        env:
+          AZURE_TRANSLATOR_KEY: ${{ secrets.AZURE_TRANSLATOR_KEY }}
+          AZURE_TRANSLATOR_REGION: ${{ secrets.AZURE_TRANSLATOR_REGION }}
+          GOOGLE_TRANSLATE_KEY: ${{ secrets.GOOGLE_TRANSLATE_KEY }}
+          MYMEMORY_EMAIL: ${{ vars.MYMEMORY_EMAIL }}
+        run: |
+          node scripts/translate-sync.mjs || echo "Translation service unavailable: untranslated texts show in English until the next update."
+          if [ -n "$(git status --porcelain translations)" ]; then
+            git config user.name "Jacques Mofa"
+            git config user.email "245858745+jacquesmofa@users.noreply.github.com"
+            git add translations
+            git commit -m "Translations updated"
+            git pull --rebase --autostash origin main && git push origin HEAD:main || echo "Could not save the translations back (they are still used for this update)."
+          fi
+
+      - name: 🏗 Build Project (22 languages)
         run: npm run build 
         
       - name: 🔑 Add editor sign-in settings (secrets never go in the repo)

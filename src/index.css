@@ -83,6 +83,9 @@ html[lang="ar"], html[lang="arz"], html[lang="ur"] { --script-sans: "Noto Naskh 
 html[lang="hi"] body, html[lang="mr"] body, html[lang="bn"] body, html[lang="te"] body, html[lang="ar"] body, html[lang="arz"] body, html[lang="ur"] body { line-height: 1.75; }
 html[lang="ar"] *, html[lang="arz"] *, html[lang="ur"] *, html[lang="zh-Hans"] *, html[lang="ja"] * { letter-spacing: 0 !important; }
 html[lang="ur"] body { line-height: 1.9; }
+/* Hausa uses ɓ ɗ ƙ ƴ, which the LDII fonts do not have: its pages use Noto (same proportions, all letters). */
+html[lang="ha"] body, html[lang="ha"] .font-sans { font-family: "Noto Sans", system-ui, sans-serif; }
+html[lang="ha"] h1, html[lang="ha"] h2, html[lang="ha"] h3, html[lang="ha"] .font-display { font-family: "Noto Serif", Georgia, serif; }
 
 /* Right-to-left languages (Arabic, Egyptian Arabic, Urdu): arrows point the way the page reads. */
 [dir="rtl"] .ri-arrow-right-line, [dir="rtl"] .ri-arrow-left-line, [dir="rtl"] .ri-arrow-right-s-line,
