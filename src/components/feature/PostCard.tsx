@@ -2,6 +2,7 @@ import { useId, useState } from 'react';
 import { photo, PARADE_VIDEO, type Post } from '../../content/ldii';
 import HlsVideo from './HlsVideo';
 import Lightbox from '../../pages/events/gallery/components/Lightbox';
+import ui from '@/content/layout/ui.json';
 
 /** Source badge: the institution's own logo (linked from its site) with a text fallback. */
 function SourceBadge({ post }: { post: Post }) {
@@ -86,12 +87,12 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
             aria-controls={bodyId}
             className="inline-flex items-center gap-1 font-semibold text-tech-teal-800 hover:text-ldii-navy"
           >
-            {open ? 'Show less' : 'Read more'}
+            {open ? ui.common.showLess : ui.common.readMore}
             <i className={`ri-arrow-down-s-line transition-transform ${open ? 'rotate-180' : ''}`} aria-hidden="true" />
           </button>
           {post.link && (
             <a href={post.link} {...(post.link.startsWith('/') ? {} : { target: '_blank', rel: 'noopener noreferrer' })} className="inline-flex items-center gap-1 text-sm font-medium text-gray-700 hover:text-ldii-navy">
-              {post.linkLabel || 'Read the original'} <i className={post.link.startsWith('/') ? 'ri-arrow-right-line' : 'ri-external-link-line'} aria-hidden="true" />
+              {post.linkLabel || ui.common.readOriginal} <i className={post.link.startsWith('/') ? 'ri-arrow-right-line' : 'ri-external-link-line'} aria-hidden="true" />
             </a>
           )}
         </div>

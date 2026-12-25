@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { submitFormToInbox } from '@/lib/web3forms';
 import copy from '../../content/pages/donate.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/donate.json (editable in the website editors).
 
 export default function DonatePage() {
@@ -302,7 +303,7 @@ export default function DonatePage() {
                       name="country"
                       value={formData.country}
                       onChange={(e) => setFormData({ ...formData, country: e.target.value })}
-                      className="w-full px-4 py-3 pr-8 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-sm"
+                      className="w-full px-4 py-3 pe-8 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-sm"
                     >
                       <option value="Canada">{copy.personalInformation.option}</option>
                       <option value="United States">{copy.personalInformation.option2}</option>
@@ -321,7 +322,7 @@ export default function DonatePage() {
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent text-sm resize-none"
                       placeholder={copy.personalInformation.placeholder}
                     ></textarea>
-                    <div className="text-sm text-gray-500 mt-1 text-right">{formData.message.length}{copy.personalInformation.text}</div>
+                    <div className="text-sm text-gray-500 mt-1 text-end">{formData.message.length}{copy.personalInformation.text}</div>
                   </div>
                 </div>
               </div>
@@ -330,7 +331,7 @@ export default function DonatePage() {
               {paymentMethod === 'e-transfer' && (
                 <div className="bg-green-50 border border-green-200 rounded-lg p-6">
                   <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
-                    <i className="ri-information-line w-5 h-5 flex items-center justify-center text-green-600 mr-2"></i>{copy.paymentInstructions.subheading}</h4>
+                    <i className="ri-information-line w-5 h-5 flex items-center justify-center text-green-600 me-2"></i>{copy.paymentInstructions.subheading}</h4>
                   <div className="text-sm text-gray-700 space-y-2">
                     <p>{copy.paymentInstructions.text}</p>
                     <p className="font-semibold text-green-700">{copy.paymentInstructions.text2}</p>
@@ -344,10 +345,10 @@ export default function DonatePage() {
               {paymentMethod === 'bank-transfer' && (
                 <div className="bg-green-50 border border-green-200 rounded-lg p-6">
                   <h4 className="font-semibold text-gray-900 mb-3 flex items-center">
-                    <i className="ri-information-line w-5 h-5 flex items-center justify-center text-green-600 mr-2"></i>{copy.paymentInstructions.subheading2}</h4>
+                    <i className="ri-information-line w-5 h-5 flex items-center justify-center text-green-600 me-2"></i>{copy.paymentInstructions.subheading2}</h4>
                   <div className="text-sm text-gray-700 space-y-2">
                     <p>{copy.paymentInstructions.text6}</p>
-                    <ul className="list-disc list-inside ml-4 space-y-1">
+                    <ul className="list-disc list-inside ms-4 space-y-1">
                       <li>{copy.paymentInstructions.item}</li>
                       <li>{copy.paymentInstructions.item2}</li>
                       <li>{copy.paymentInstructions.item3}</li>
@@ -360,7 +361,7 @@ export default function DonatePage() {
               {/* Tax Receipt Notice */}
               <div className="bg-blue-50 border border-blue-200 rounded-lg p-4">
                 <p className="text-sm text-gray-700">
-                  <i className="ri-file-text-line w-5 h-5 flex items-center justify-center text-blue-600 mr-2 inline"></i>{copy.taxReceiptNotice.text}</p>
+                  <i className="ri-file-text-line w-5 h-5 flex items-center justify-center text-blue-600 me-2 inline"></i>{copy.taxReceiptNotice.text}</p>
               </div>
 
               {/* Submit Button */}
@@ -369,7 +370,7 @@ export default function DonatePage() {
                 disabled={isSubmitting}
                 className="w-full bg-green-600 hover:bg-green-700 text-white py-4 px-8 rounded-lg font-bold text-lg transition-all shadow-lg hover:shadow-xl cursor-pointer whitespace-nowrap disabled:opacity-60"
               >
-                {isSubmitting ? 'Sending...' : 'Send my pledge'}
+                {isSubmitting ? ui.forms.sending : ui.forms.sendPledge}
               </button>
               {statusMessage && (
                 <p className={`text-sm text-center ${statusError ? 'text-red-600' : 'text-green-700'}`}>{statusMessage}</p>

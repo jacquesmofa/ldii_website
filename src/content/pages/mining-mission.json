@@ -212,7 +212,19 @@
     "text": "The programme crosses two treaty territories. Greater Sudbury sits in Robinson Huron Treaty territory, on the traditional lands of Atikameksheng Anishnawbek and Wahnapitae First Nation. Timmins sits in Treaty 9 territory. These are specific Nations with their own laws, leadership and priorities, and the programme treats them that way.",
     "subheading": "What works",
     "subheading2": "What has not worked",
-    "text2": "The transferable element is not the legal instrument. It is the recognition that a mine operating without the consent of the people who live with its consequences is carrying a risk that does not appear on a balance sheet until it does."
+    "text2": "The transferable element is not the legal instrument. It is the recognition that a mine operating without the consent of the people who live with its consequences is carrying a risk that does not appear on a balance sheet until it does.",
+    "goodPractice": [
+      "Equity participation: an ownership stake rather than a payment aligns interests over the life of a mine.",
+      "Procurement commitments with teeth: targets that are measured, reported and enforceable.",
+      "Community-led environmental monitoring, where communities hold the monitoring role themselves.",
+      "Agreements negotiated before permitting, rather than after."
+    ],
+    "lessons": [
+      "Agreements signed under financial pressure, which have not aged well.",
+      "Confidentiality clauses that prevent communities from comparing terms with one another.",
+      "Consultation treated as a procedural requirement rather than a relationship.",
+      "Benefits that did not materialise: unmet employment targets, training that ended when the contractor left."
+    ]
   },
   "waterAsmSocialInfrastructureAcademia": {
     "text": "Institutions named on this page are listed as the relevant Canadian capability for this work. Naming them is not a claim that they have committed to, or endorsed, the programme."
@@ -226,7 +238,14 @@
     "text": "People working in mining or mining education: policy makers, chambers of mines, regional and traditional leaders, faculty and students.",
     "text2": "Delegates are vetted with each country’s mission, chamber and ministry. This is a working programme, not a travel or visa route. Each country is planned separately with its own mission, ministry and chamber of mines, and delegations are drawn from ministries, geological surveys and private-sector mining leadership.",
     "text3": "Representatives of Global South missions in Canada are invited to visit Greater Sudbury and Timmins ahead of the delegations, to see the programme before recommending it home.",
-    "subheading": "How to engage with the programme"
+    "subheading": "How to engage with the programme",
+    "roles": [
+      "Diplomatic missions and ministries: delegation endorsement, delegate selection and protocol.",
+      "Chambers of mines and industry bodies: identifying participants and shaping sector priorities.",
+      "Canadian suppliers and operators: technology demonstrations, site access and training partnerships.",
+      "Academic institutions: in-country curriculum delivery and faculty development.",
+      "Funders and development partners: sponsored places and in-country training."
+    ]
   },
   "contact": {
     "heading": "Talk to the steering committee",
@@ -247,5 +266,27 @@
     "link3": "+1 647 656 3026",
     "link4": "Request the Programme Document",
     "link5": "Our Partners"
-  }
+  },
+  "exchangeAreas": [
+    {
+      "title": "Water and sustainable operations",
+      "body": "Water is the constraint that most often determines whether a mine can operate, and the issue most likely to put an operation in conflict with its neighbours. Exchange covers closed-circuit recycling and tailings reprocessing, acid mine drainage prevention, dry stack tailings, community-held water quality monitoring and progressive rehabilitation during operations.",
+      "icon": "ri-drop-line"
+    },
+    {
+      "title": "Artisanal and small-scale mining",
+      "body": "ASM supports livelihoods across the Global South on a scale no industrial operation approaches, and is where the most serious safety, mercury and child labour harms concentrate. What transfers is narrower and more useful: cooperative organisation and aggregation, mercury-free processing at small scale, geological data access, and regulatory design that licenses activity already happening.",
+      "icon": "ri-hammer-line"
+    },
+    {
+      "title": "Health, housing and social infrastructure",
+      "body": "Mining in remote regions creates settlements whether or not anyone plans for them. The exchange covers silica and dust management, noise and diesel particulate exposure, mine rescue capability, and what a company owes a settlement it creates, written down before construction rather than negotiated after.",
+      "icon": "ri-heart-pulse-line"
+    },
+    {
+      "title": "Academic and training partnerships",
+      "body": "The clearest institutional opportunity is in training delivered where the workforce is. Applied to mining, this means Canadian technical curriculum delivered in partner states, with local faculty development alongside it. It outlasts any single delegation and addresses the capability constraint directly.",
+      "icon": "ri-graduation-cap-line"
+    }
+  ]
 }

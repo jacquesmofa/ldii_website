@@ -142,7 +142,7 @@ export default function GalleryEventPage() {
                     : 'text-gray-600 hover:text-gray-900'
                 }`}
               >
-                <i className="ri-image-line mr-1.5"></i>{copy.tabSwitcherOnlyWhenThe.button}{event.images.length})
+                <i className="ri-image-line me-1.5"></i>{copy.tabSwitcherOnlyWhenThe.button}{event.images.length})
               </button>
               <button
                 onClick={() => setActiveTab('videos')}
@@ -152,7 +152,7 @@ export default function GalleryEventPage() {
                     : 'text-gray-600 hover:text-gray-900'
                 }`}
               >
-                <i className="ri-video-line mr-1.5"></i>{copy.tabSwitcherOnlyWhenThe.button2}{event.videos.length})
+                <i className="ri-video-line me-1.5"></i>{copy.tabSwitcherOnlyWhenThe.button2}{event.videos.length})
               </button>
             </div>
           </div>
@@ -225,7 +225,7 @@ export default function GalleryEventPage() {
                       className="flex items-center gap-2 text-gray-600 hover:text-green-600 transition-colors cursor-pointer group"
                     >
                       <i className="ri-arrow-left-line w-5 h-5 flex items-center justify-center group-hover:-translate-x-1 transition-transform"></i>
-                      <div className="text-left">
+                      <div className="text-start">
                         <div className="text-xs text-gray-500">{copy.navigationBetweenEvents.text}</div>
                         <div className="font-semibold text-sm">
                           {prev.title.length > 40 ? `${prev.title.slice(0, 40)}...` : prev.title}
@@ -245,7 +245,7 @@ export default function GalleryEventPage() {
                       href={`/events/gallery/${next.slug}`}
                       className="flex items-center gap-2 text-gray-600 hover:text-green-600 transition-colors cursor-pointer group"
                     >
-                      <div className="text-right">
+                      <div className="text-end">
                         <div className="text-xs text-gray-500">{copy.navigationBetweenEvents.text2}</div>
                         <div className="font-semibold text-sm">
                           {next.title.length > 40 ? `${next.title.slice(0, 40)}...` : next.title}

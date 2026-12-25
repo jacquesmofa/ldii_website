@@ -1,0 +1,71 @@
+{
+  "language": {
+    "label": "Language",
+    "choose": "Choose a language",
+    "note": "Pages are translated from English. If a translation is unclear, the English page is the reference."
+  },
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu",
+    "socialOn": "LDII on {name}"
+  },
+  "common": {
+    "home": "Home",
+    "learnMore": "Learn more",
+    "seePhotos": "See the photos",
+    "readMore": "Read more",
+    "showLess": "Show less",
+    "readOriginal": "Read the original",
+    "keyAreas": "Key areas of focus",
+    "backToTop": "Back to top",
+    "breadcrumb": "Breadcrumb"
+  },
+  "notFound": {
+    "title": "Page Not Found | LDII",
+    "description": "The page you requested could not be found on the LDII website."
+  },
+  "countdown": {
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds"
+  },
+  "forms": {
+    "sending": "Sending…",
+    "subscribing": "Subscribing…",
+    "subscribe": "Subscribe",
+    "sendPledge": "Send my pledge",
+    "sendMessage": "Send Message",
+    "submitInquiry": "Submit Inquiry",
+    "submitProposal": "Submit Proposal",
+    "submitApplication": "Submit Application",
+    "received": "Thank you! Your message has been received.",
+    "delivered": "Thank you! Your message has reached our inbox. We will get back to you soon.",
+    "notVerified": "Your submission could not be verified. Please try again.",
+    "noConnection": "We could not reach the mail service. Please check your connection and try again.",
+    "genericError": "Something went wrong while sending your message. Please try again, or email us at admin@ldiinitiatives.org."
+  },
+  "events": {
+    "registerNow": "Register Now",
+    "registerInterest": "Register Interest"
+  },
+  "gallery": {
+    "allPhotos": "All Photos",
+    "close": "Close",
+    "previous": "Previous image",
+    "next": "Next image"
+  },
+  "faq": {
+    "all": "All Questions"
+  },
+  "sitemap": {
+    "information": "Information",
+    "photoAlbums": "Photo albums",
+    "pressReleases": "Press Releases",
+    "mediaInquiries": "Media Inquiries",
+    "faq": "Frequently Asked Questions",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "accessibility": "Accessibility"
+  }
+}

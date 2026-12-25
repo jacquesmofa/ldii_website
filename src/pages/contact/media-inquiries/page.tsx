@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { submitFormToInbox } from '@/lib/web3forms';
 import { getPastEvents } from '../../../mocks/eventsData';
 import copy from '../../../content/pages/media-inquiries.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/media-inquiries.json (editable in the website editors).
 
 export default function MediaInquiriesPage() {
@@ -78,7 +79,7 @@ export default function MediaInquiriesPage() {
 
               <div className="space-y-6">
                 <div className="flex items-start">
-                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg mr-4 flex-shrink-0">
+                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg me-4 flex-shrink-0">
                     <i className="ri-user-line w-6 h-6 flex items-center justify-center text-[#3CCB7F]"></i>
                   </div>
                   <div>
@@ -88,7 +89,7 @@ export default function MediaInquiriesPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg mr-4 flex-shrink-0">
+                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg me-4 flex-shrink-0">
                     <i className="ri-mail-line w-6 h-6 flex items-center justify-center text-[#3CCB7F]"></i>
                   </div>
                   <div>
@@ -98,7 +99,7 @@ export default function MediaInquiriesPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg mr-4 flex-shrink-0">
+                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg me-4 flex-shrink-0">
                     <i className="ri-phone-line w-6 h-6 flex items-center justify-center text-[#3CCB7F]"></i>
                   </div>
                   <div>
@@ -108,7 +109,7 @@ export default function MediaInquiriesPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg mr-4 flex-shrink-0">
+                  <div className="w-12 h-12 flex items-center justify-center bg-[#0A1E3D] rounded-lg me-4 flex-shrink-0">
                     <i className="ri-time-line w-6 h-6 flex items-center justify-center text-[#3CCB7F]"></i>
                   </div>
                   <div>
@@ -179,7 +180,7 @@ export default function MediaInquiriesPage() {
                       name="mediaType"
                       value={formData.mediaType}
                       onChange={(e) => setFormData({ ...formData, mediaType: e.target.value })}
-                      className="w-full px-4 py-3 pr-8 rounded-lg border border-gray-300 focus:outline-none focus:border-[#3CCB7F] text-base"
+                      className="w-full px-4 py-3 pe-8 rounded-lg border border-gray-300 focus:outline-none focus:border-[#3CCB7F] text-base"
                       required
                     >
                       <option value="">{copy.mediaContact.option}</option>
@@ -230,7 +231,7 @@ export default function MediaInquiriesPage() {
                     placeholder={copy.mediaContact.placeholder2}
                     required
                   ></textarea>
-                  <div className="text-sm text-gray-500 mt-1 text-right">{formData.inquiry.length}{copy.mediaContact.text8}</div>
+                  <div className="text-sm text-gray-500 mt-1 text-end">{formData.inquiry.length}{copy.mediaContact.text8}</div>
                 </div>
 
                 <button
@@ -238,7 +239,7 @@ export default function MediaInquiriesPage() {
                   disabled={isSubmitting}
                   className="w-full bg-[#3CCB7F] text-[#0A1E3D] py-3 rounded-lg font-semibold hover:bg-[#2EB06C] transition-all duration-300 transform hover:scale-105 whitespace-nowrap disabled:opacity-50"
                 >
-                  {isSubmitting ? 'Sending...' : 'Submit Inquiry'}
+                  {isSubmitting ? ui.forms.sending : ui.forms.submitInquiry}
                 </button>
                 {statusMessage && (
                   <p className={`text-sm ${statusError ? 'text-red-600' : 'text-green-700'}`}>{statusMessage}</p>
@@ -286,7 +287,7 @@ export default function MediaInquiriesPage() {
                 <div className="p-6">
                   <div className="text-sm text-tech-teal-800 font-semibold mb-2">{news.date}</div>
                   <h3 className="text-lg font-bold text-gray-900 mb-3">{news.title}</h3>
-                  <a href={news.link} className="text-[#0A1E3D] hover:text-teal-700 font-semibold inline-flex items-center">{copy.recentNews.link}<i className="ri-arrow-right-line w-4 h-4 flex items-center justify-center ml-1"></i>
+                  <a href={news.link} className="text-[#0A1E3D] hover:text-teal-700 font-semibold inline-flex items-center">{copy.recentNews.link}<i className="ri-arrow-right-line w-4 h-4 flex items-center justify-center ms-1"></i>
                   </a>
                 </div>
               </div>

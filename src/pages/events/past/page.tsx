@@ -52,12 +52,12 @@ export default function PastEventsPage() {
                     </div>
                     <h3 className="text-3xl font-bold text-gray-900 mb-4">{event.title}</h3>
                     <div className="flex items-center mb-2">
-                      <i className="ri-map-pin-line w-5 h-5 flex items-center justify-center text-gray-600 mr-2"></i>
+                      <i className="ri-map-pin-line w-5 h-5 flex items-center justify-center text-gray-600 me-2"></i>
                       <span className="text-gray-600">{event.location}</span>
                     </div>
                     {event.venue && (
                       <div className="flex items-center mb-4">
-                        <i className="ri-building-line w-5 h-5 flex items-center justify-center text-gray-600 mr-2"></i>
+                        <i className="ri-building-line w-5 h-5 flex items-center justify-center text-gray-600 me-2"></i>
                         <span className="text-gray-600">{event.venue}</span>
                       </div>
                     )}
@@ -104,7 +104,7 @@ export default function PastEventsPage() {
                     
                     {event.countries && (
                       <div className="flex items-center mb-6">
-                        <i className="ri-global-line w-5 h-5 flex items-center justify-center text-blue-600 mr-2"></i>
+                        <i className="ri-global-line w-5 h-5 flex items-center justify-center text-blue-600 me-2"></i>
                         <span className="text-blue-600 font-semibold">{event.countries}</span>
                       </div>
                     )}
@@ -120,7 +120,7 @@ export default function PastEventsPage() {
                           <ul className="space-y-3">
                             {event.outcomes.map((outcome, oIndex) => (
                               <li key={oIndex} className="flex items-start">
-                                <i className="ri-check-double-line w-5 h-5 flex items-center justify-center text-green-600 mr-2 mt-0.5 flex-shrink-0"></i>
+                                <i className="ri-check-double-line w-5 h-5 flex items-center justify-center text-green-600 me-2 mt-0.5 flex-shrink-0"></i>
                                 <span className="text-gray-700 text-sm">{outcome}</span>
                               </li>
                             ))}
@@ -134,7 +134,7 @@ export default function PastEventsPage() {
                           <ul className="space-y-3">
                             {event.speakers.map((speaker, sIndex) => (
                               <li key={sIndex} className="flex items-start">
-                                <i className="ri-user-star-line w-5 h-5 flex items-center justify-center text-blue-600 mr-2 mt-0.5 flex-shrink-0"></i>
+                                <i className="ri-user-star-line w-5 h-5 flex items-center justify-center text-blue-600 me-2 mt-0.5 flex-shrink-0"></i>
                                 <div>
                                   <span className="text-gray-900 font-semibold text-sm block">{speaker.name}</span>
                                   <span className="text-gray-600 text-xs">{speaker.role}</span>
@@ -153,7 +153,7 @@ export default function PastEventsPage() {
                               <li key={rIndex}>
                                 <a href="#" className="flex items-center justify-between p-3 bg-white rounded-lg hover:bg-blue-50 transition-colors cursor-pointer">
                                   <div className="flex items-center">
-                                    <i className={`${resource.type === 'PDF' ? 'ri-file-pdf-line' : 'ri-image-line'} w-5 h-5 flex items-center justify-center text-blue-600 mr-2`}></i>
+                                    <i className={`${resource.type === 'PDF' ? 'ri-file-pdf-line' : 'ri-image-line'} w-5 h-5 flex items-center justify-center text-blue-600 me-2`}></i>
                                     <span className="text-gray-700 text-sm font-medium">{resource.title}</span>
                                   </div>
                                   <span className="text-gray-500 text-xs">{resource.size}</span>

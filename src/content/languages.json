@@ -1,0 +1,26 @@
+{
+  "languages": [
+    { "code": "en", "name": "English", "english": "English", "dir": "ltr", "htmlLang": "en-CA", "locale": "en-CA", "og": "en_CA" },
+    { "code": "zh", "name": "中文（简体）", "english": "Chinese (Mandarin)", "dir": "ltr", "htmlLang": "zh-Hans", "locale": "zh-CN", "og": "zh_CN", "mt": "zh-CN" },
+    { "code": "hi", "name": "हिन्दी", "english": "Hindi", "dir": "ltr", "htmlLang": "hi", "locale": "hi-IN", "og": "hi_IN" },
+    { "code": "es", "name": "Español", "english": "Spanish", "dir": "ltr", "htmlLang": "es", "locale": "es", "og": "es_ES" },
+    { "code": "ar", "name": "العربية", "english": "Arabic", "dir": "rtl", "htmlLang": "ar", "locale": "ar", "og": "ar_AR" },
+    { "code": "fr", "name": "Français", "english": "French", "dir": "ltr", "htmlLang": "fr-CA", "locale": "fr-CA", "og": "fr_CA" },
+    { "code": "bn", "name": "বাংলা", "english": "Bengali", "dir": "ltr", "htmlLang": "bn", "locale": "bn-BD", "og": "bn_BD" },
+    { "code": "pt", "name": "Português", "english": "Portuguese", "dir": "ltr", "htmlLang": "pt", "locale": "pt-BR", "og": "pt_BR" },
+    { "code": "ru", "name": "Русский", "english": "Russian", "dir": "ltr", "htmlLang": "ru", "locale": "ru-RU", "og": "ru_RU" },
+    { "code": "id", "name": "Bahasa Indonesia", "english": "Indonesian", "dir": "ltr", "htmlLang": "id", "locale": "id-ID", "og": "id_ID" },
+    { "code": "ur", "name": "اردو", "english": "Urdu", "dir": "rtl", "htmlLang": "ur", "locale": "ur-PK", "og": "ur_PK" },
+    { "code": "de", "name": "Deutsch", "english": "German", "dir": "ltr", "htmlLang": "de", "locale": "de-DE", "og": "de_DE" },
+    { "code": "ja", "name": "日本語", "english": "Japanese", "dir": "ltr", "htmlLang": "ja", "locale": "ja-JP", "og": "ja_JP" },
+    { "code": "pcm", "name": "Naijá", "english": "Nigerian Pidgin", "dir": "ltr", "htmlLang": "pcm", "locale": "en-NG", "og": "en_NG", "mt": "en" },
+    { "code": "arz", "name": "مصري", "english": "Egyptian Arabic", "dir": "rtl", "htmlLang": "arz", "locale": "ar-EG", "og": "ar_EG", "mt": "ar" },
+    { "code": "mr", "name": "मराठी", "english": "Marathi", "dir": "ltr", "htmlLang": "mr", "locale": "mr-IN", "og": "mr_IN" },
+    { "code": "vi", "name": "Tiếng Việt", "english": "Vietnamese", "dir": "ltr", "htmlLang": "vi", "locale": "vi-VN", "og": "vi_VN" },
+    { "code": "te", "name": "తెలుగు", "english": "Telugu", "dir": "ltr", "htmlLang": "te", "locale": "te-IN", "og": "te_IN" },
+    { "code": "ha", "name": "Hausa", "english": "Hausa", "dir": "ltr", "htmlLang": "ha", "locale": "ha-NG", "og": "ha_NG" },
+    { "code": "tr", "name": "Türkçe", "english": "Turkish", "dir": "ltr", "htmlLang": "tr", "locale": "tr-TR", "og": "tr_TR" },
+    { "code": "bg", "name": "Български", "english": "Bulgarian", "dir": "ltr", "htmlLang": "bg", "locale": "bg-BG", "og": "bg_BG" },
+    { "code": "sw", "name": "Kiswahili", "english": "Swahili", "dir": "ltr", "htmlLang": "sw", "locale": "sw-KE", "og": "sw_KE" }
+  ]
+}

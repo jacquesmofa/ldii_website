@@ -1,3 +1,4 @@
+import ui from '@/content/layout/ui.json';
 /**
  * Web3Forms integration for LDII.
  *
@@ -15,7 +16,7 @@ export type SubmitResult = {
   message: string;
 };
 
-const GENERIC_ERROR = 'Something went wrong while sending your message. Please try again, or email us at admin@ldiinitiatives.org.';
+const GENERIC_ERROR = ui.forms.genericError;
 
 const HONEYPOT_FIELD = 'website_alt';
 
@@ -43,7 +44,7 @@ export async function submitFormToInbox(
   const formData = new FormData(form);
 
   if (asText(formData.get(HONEYPOT_FIELD))) {
-    return { ok: true, message: 'Thank you! Your message has been received.' };
+    return { ok: true, message: ui.forms.received };
   }
 
   const payload: Record<string, string> = {
@@ -88,14 +89,14 @@ export async function submitFormToInbox(
     if (isSuccess) {
       return {
         ok: true,
-        message: 'Thank you! Your message has reached our inbox. We will get back to you soon.',
+        message: ui.forms.delivered,
       };
     }
 
     if (serverMessage.toLowerCase().includes('spam')) {
       return {
         ok: false,
-        message: 'Your submission could not be verified. Please try again.',
+        message: ui.forms.notVerified,
       };
     }
 
@@ -106,7 +107,7 @@ export async function submitFormToInbox(
   } catch {
     return {
       ok: false,
-      message: 'We could not reach the mail service. Please check your connection and try again.',
+      message: ui.forms.noConnection,
     };
   }
 }

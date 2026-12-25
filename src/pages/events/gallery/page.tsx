@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { galleryEvents } from '../../../mocks/galleryData';
 import MasonryGrid from './components/MasonryGrid';
 import copy from '../../../content/pages/gallery.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/gallery.json (editable in the website editors).
 
 /* ──────────────────────────────────────────────────────────────────────────
@@ -62,7 +63,7 @@ const GalleryPage = () => {
 
   /* ─── FILTERED IMAGES for current category view ─── */
   const categoryImages = galleryImages.filter(i => i.category === activeCategory);
-  const categoryName = galleryCategories.find(c => c.id === activeCategory)?.name || 'All Photos';
+  const categoryName = galleryCategories.find(c => c.id === activeCategory)?.name || ui.gallery.allPhotos;
 
   /* ─── SWITCH TO CATEGORY FULL-GRID VIEW ─── */
   const enterCategory = useCallback((catId: string) => {
@@ -311,7 +312,7 @@ const GalleryPage = () => {
                               className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                            <div className="absolute bottom-0 left-0 right-0 p-3 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
+                            <div className="absolute bottom-0 start-0 end-0 p-3 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
                               <p className="text-white font-semibold text-sm truncate">{item.title}</p>
                             </div>
                           </div>
@@ -424,14 +425,14 @@ const GalleryPage = () => {
           >
             {/* Left click zone */}
             <div
-              className="absolute left-0 top-0 bottom-0 w-1/4 z-10 cursor-w-resize hidden md:block"
+              className="absolute start-0 top-0 bottom-0 w-1/4 z-10 cursor-w-resize hidden md:block"
               onClick={(e) => { e.stopPropagation(); goPrev(); }}
               title={copy.leftClickZone.title}
             />
 
             {/* Right click zone */}
             <div
-              className="absolute right-0 top-0 bottom-0 w-1/4 z-10 cursor-e-resize hidden md:block"
+              className="absolute end-0 top-0 bottom-0 w-1/4 z-10 cursor-e-resize hidden md:block"
               onClick={(e) => { e.stopPropagation(); goNext(); }}
               title={copy.rightClickZone.title}
             />
@@ -439,7 +440,7 @@ const GalleryPage = () => {
             {/* Prev arrow button */}
             <button
               onClick={(e) => { e.stopPropagation(); goPrev(); }}
-              className="absolute left-2 md:left-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/25 text-white transition-all duration-300 hover:scale-110 cursor-pointer"
+              className="absolute start-2 md:start-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/25 text-white transition-all duration-300 hover:scale-110 cursor-pointer"
             >
               <i className="ri-arrow-left-s-line text-2xl md:text-3xl w-6 h-6 flex items-center justify-center"></i>
             </button>
@@ -459,7 +460,7 @@ const GalleryPage = () => {
             {/* Next arrow button */}
             <button
               onClick={(e) => { e.stopPropagation(); goNext(); }}
-              className="absolute right-2 md:right-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/25 text-white transition-all duration-300 hover:scale-110 cursor-pointer"
+              className="absolute end-2 md:end-6 top-1/2 -translate-y-1/2 z-20 w-10 h-10 md:w-12 md:h-12 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/25 text-white transition-all duration-300 hover:scale-110 cursor-pointer"
             >
               <i className="ri-arrow-right-s-line text-2xl md:text-3xl w-6 h-6 flex items-center justify-center"></i>
             </button>

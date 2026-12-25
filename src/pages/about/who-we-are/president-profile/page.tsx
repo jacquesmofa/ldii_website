@@ -21,7 +21,7 @@ export default function PresidentProfilePage() {
                 </div>
               </div>
             </div>
-            <div className="w-full lg:w-2/3 text-center lg:text-left">
+            <div className="w-full lg:w-2/3 text-center lg:text-start">
               <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">{copy.heroSection.title}</h1>
               <p className="text-xl text-emerald-300 font-semibold mb-4">{copy.heroSection.text}</p>
               <p className="text-lg text-white/80 leading-relaxed mb-6 max-w-2xl">{copy.heroSection.text2}</p>
@@ -57,7 +57,7 @@ export default function PresidentProfilePage() {
             <span className="text-emerald-600 font-semibold text-sm uppercase tracking-wider">{copy.executiveSummary.label}</span>
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mt-2">{copy.executiveSummary.heading}</h2>
           </div>
-          <div className="bg-gray-50 rounded-2xl p-8 md:p-12 border-l-4 border-emerald-500">
+          <div className="bg-gray-50 rounded-2xl p-8 md:p-12 border-s-4 border-emerald-500">
             <p className="text-lg text-gray-700 leading-relaxed mb-6">{copy.executiveSummary.text}<strong className="text-gray-900">{copy.executiveSummary.bold}</strong>{copy.executiveSummary.text2}</p>
             <p className="text-lg text-gray-700 leading-relaxed mb-6">{copy.executiveSummary.text3}</p>
             <p className="text-lg text-gray-700 leading-relaxed">{copy.executiveSummary.text4}</p>

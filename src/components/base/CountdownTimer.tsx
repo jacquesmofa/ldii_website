@@ -1,5 +1,6 @@
 
 import { useState, useEffect } from 'react';
+import ui from '@/content/layout/ui.json';
 
 interface CountdownTimerProps {
   targetDate: string;
@@ -39,19 +40,19 @@ export default function CountdownTimer({ targetDate, eventName }: CountdownTimer
       <div className="grid grid-cols-4 gap-4 text-center">
         <div className="bg-white/20 rounded-lg p-3">
           <div className="text-2xl font-bold text-white">{timeLeft.days}</div>
-          <div className="text-xs text-white/80 uppercase tracking-wide">Days</div>
+          <div className="text-xs text-white/80 uppercase tracking-wide">{ui.countdown.days}</div>
         </div>
         <div className="bg-white/20 rounded-lg p-3">
           <div className="text-2xl font-bold text-white">{timeLeft.hours}</div>
-          <div className="text-xs text-white/80 uppercase tracking-wide">Hours</div>
+          <div className="text-xs text-white/80 uppercase tracking-wide">{ui.countdown.hours}</div>
         </div>
         <div className="bg-white/20 rounded-lg p-3">
           <div className="text-2xl font-bold text-white">{timeLeft.minutes}</div>
-          <div className="text-xs text-white/80 uppercase tracking-wide">Minutes</div>
+          <div className="text-xs text-white/80 uppercase tracking-wide">{ui.countdown.minutes}</div>
         </div>
         <div className="bg-white/20 rounded-lg p-3">
           <div className="text-2xl font-bold text-white">{timeLeft.seconds}</div>
-          <div className="text-xs text-white/80 uppercase tracking-wide">Seconds</div>
+          <div className="text-xs text-white/80 uppercase tracking-wide">{ui.countdown.seconds}</div>
         </div>
       </div>
     </div>

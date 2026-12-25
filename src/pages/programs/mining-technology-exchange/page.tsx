@@ -40,14 +40,14 @@ export default function MiningTechnologyExchangePage() {
             ))}
             <div className="mt-8 grid gap-4 sm:grid-cols-2">
               {copy.missionOverview.when && (
-                <div className="border-l-4 border-green-600 pl-5 py-2">
-                  <i className="ri-calendar-event-line text-green-700 mr-2" aria-hidden="true"></i>
+                <div className="border-s-4 border-green-600 ps-5 py-2">
+                  <i className="ri-calendar-event-line text-green-700 me-2" aria-hidden="true"></i>
                   <span className="text-gray-900 font-semibold">{copy.missionOverview.when}</span>
                 </div>
               )}
               {copy.missionOverview.cohost && (
-                <div className="border-l-4 border-[#0A1E3D] pl-5 py-2">
-                  <i className="ri-shake-hands-line text-[#0A1E3D] mr-2" aria-hidden="true"></i>
+                <div className="border-s-4 border-[#0A1E3D] ps-5 py-2">
+                  <i className="ri-shake-hands-line text-[#0A1E3D] me-2" aria-hidden="true"></i>
                   <span className="text-gray-900 font-semibold">{copy.missionOverview.cohost}</span>
                 </div>
               )}
@@ -96,7 +96,7 @@ export default function MiningTechnologyExchangePage() {
         <div className="max-w-4xl mx-auto px-6 lg:px-8">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">{copy.thePremise.heading}</h2>
           <p className="text-lg text-gray-700 leading-relaxed mb-5">{copy.thePremise.text}</p>
-          <div className="border-l-4 border-green-600 pl-6 py-2 mb-5">
+          <div className="border-s-4 border-green-600 ps-6 py-2 mb-5">
             <p className="text-gray-800 italic leading-relaxed">{copy.thePremise.text2}</p>
           </div>
           <p className="text-lg text-gray-700 leading-relaxed">{copy.thePremise.text3}</p>
@@ -213,13 +213,8 @@ export default function MiningTechnologyExchangePage() {
               <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
                 <i className="ri-checkbox-circle-line w-5 h-5 flex items-center justify-center text-green-600" />{copy.communityParticipation.subheading}</h3>
               <ul className="space-y-3">
-                {[
-                  'Equity participation: an ownership stake rather than a payment aligns interests over the life of a mine.',
-                  'Procurement commitments with teeth: targets that are measured, reported and enforceable.',
-                  'Community-led environmental monitoring, where communities hold the monitoring role themselves.',
-                  'Agreements negotiated before permitting, rather than after.',
-                ].map((line) => (
-                  <li key={line} className="text-gray-700 text-sm leading-relaxed pl-4 border-l border-green-200">
+                {copy.communityParticipation.goodPractice.map((line) => (
+                  <li key={line} className="text-gray-700 text-sm leading-relaxed ps-4 border-s border-green-200">
                     {line}
                   </li>
                 ))}
@@ -229,13 +224,8 @@ export default function MiningTechnologyExchangePage() {
               <h3 className="text-lg font-bold text-gray-900 mb-4 flex items-center gap-2">
                 <i className="ri-error-warning-line w-5 h-5 flex items-center justify-center text-amber-600" />{copy.communityParticipation.subheading2}</h3>
               <ul className="space-y-3">
-                {[
-                  'Agreements signed under financial pressure, which have not aged well.',
-                  'Confidentiality clauses that prevent communities from comparing terms with one another.',
-                  'Consultation treated as a procedural requirement rather than a relationship.',
-                  'Benefits that did not materialise: unmet employment targets, training that ended when the contractor left.',
-                ].map((line) => (
-                  <li key={line} className="text-gray-700 text-sm leading-relaxed pl-4 border-l border-amber-200">
+                {copy.communityParticipation.lessons.map((line) => (
+                  <li key={line} className="text-gray-700 text-sm leading-relaxed ps-4 border-s border-amber-200">
                     {line}
                   </li>
                 ))}
@@ -252,28 +242,7 @@ export default function MiningTechnologyExchangePage() {
       {/* Water, ASM, social infrastructure, academia */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-          {[
-            {
-              title: 'Water and sustainable operations',
-              body: 'Water is the constraint that most often determines whether a mine can operate, and the issue most likely to put an operation in conflict with its neighbours. Exchange covers closed-circuit recycling and tailings reprocessing, acid mine drainage prevention, dry stack tailings, community-held water quality monitoring and progressive rehabilitation during operations.',
-              icon: 'ri-drop-line',
-            },
-            {
-              title: 'Artisanal and small-scale mining',
-              body: 'ASM supports livelihoods across the Global South on a scale no industrial operation approaches, and is where the most serious safety, mercury and child labour harms concentrate. What transfers is narrower and more useful: cooperative organisation and aggregation, mercury-free processing at small scale, geological data access, and regulatory design that licenses activity already happening.',
-              icon: 'ri-hammer-line',
-            },
-            {
-              title: 'Health, housing and social infrastructure',
-              body: 'Mining in remote regions creates settlements whether or not anyone plans for them. The exchange covers silica and dust management, noise and diesel particulate exposure, mine rescue capability, and what a company owes a settlement it creates, written down before construction rather than negotiated after.',
-              icon: 'ri-heart-pulse-line',
-            },
-            {
-              title: 'Academic and training partnerships',
-              body: 'The clearest institutional opportunity is in training delivered where the workforce is. Applied to mining, this means Canadian technical curriculum delivered in partner states, with local faculty development alongside it. It outlasts any single delegation and addresses the capability constraint directly.',
-              icon: 'ri-graduation-cap-line',
-            },
-          ].map((item) => (
+          {copy.exchangeAreas.map((item) => (
             <div key={item.title} className="bg-gray-50 rounded-2xl p-8">
               <div className="w-12 h-12 bg-white rounded-lg flex items-center justify-center mb-5">
                 <i
@@ -324,13 +293,7 @@ export default function MiningTechnologyExchangePage() {
           <div className="bg-gray-50 rounded-2xl p-8">
             <h3 className="text-xl font-bold text-gray-900 mb-5">{copy.whoTakesPartEngage.subheading}</h3>
             <ul className="space-y-4">
-              {[
-                'Diplomatic missions and ministries: delegation endorsement, delegate selection and protocol.',
-                'Chambers of mines and industry bodies: identifying participants and shaping sector priorities.',
-                'Canadian suppliers and operators: technology demonstrations, site access and training partnerships.',
-                'Academic institutions: in-country curriculum delivery and faculty development.',
-                'Funders and development partners: sponsored places and in-country training.',
-              ].map((line) => (
+              {copy.whoTakesPartEngage.roles.map((line) => (
                 <li key={line} className="flex items-start gap-3">
                   <i className="ri-arrow-right-s-line w-5 h-5 flex items-center justify-center text-green-600 flex-shrink-0 mt-0.5" />
                   <span className="text-gray-700 text-sm leading-relaxed">{line}</span>

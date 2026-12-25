@@ -12,7 +12,7 @@ export default function PartnerCards() {
           href={partner.website}
           target="_blank"
           rel="noopener noreferrer"
-          className="group flex items-start gap-5 bg-white p-6 border border-gray-200 border-l-[3px] border-l-tech-teal-600 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+          className="group flex items-start gap-5 bg-white p-6 border border-gray-200 border-s-[3px] border-s-tech-teal-600 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
         >
           <div className="flex-shrink-0 w-24 h-20 rounded-xl bg-gray-50 border border-gray-100 flex items-center justify-center p-2">
             {partner.logo ? (

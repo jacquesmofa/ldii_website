@@ -6,7 +6,7 @@ name: 🛟 Backup copy on GitHub Pages — LDII
 
 on:
   push:
-    branches: [main]
+    branches: [main, languages]
   workflow_dispatch:
 
 permissions:
@@ -31,7 +31,7 @@ jobs:
       - name: Build under /ldii_website/
         env:
           BASE_PATH: /ldii_website/
-        run: npx vite build && node scripts/social-pages.mjs   # backup copy: no prerender (it serves from the root only)
+        run: node scripts/build-languages.mjs && node scripts/social-pages.mjs   # backup copy: no prerender (it serves from the root only)
       - name: Preview only (hidden from search engines, page fallback for GitHub Pages)
         run: |
           printf 'User-agent: *\nDisallow: /\n' > out/robots.txt

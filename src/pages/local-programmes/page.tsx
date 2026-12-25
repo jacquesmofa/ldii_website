@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import Eyebrow from '../../components/base/Eyebrow';
 import { LOCAL, NEWCOMER, ORG, PHOTOS, YOUTH_DIMENSIONS, photo } from '../../content/ldii';
 import copy from '../../content/pages/local-programmes.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/local-programmes.json (editable in the website editors).
 
 /** Local Community Development & Empowerment: six programmes across Canada, plus the Newcomer Settlement programme in detail. */
@@ -69,7 +70,7 @@ export default function LocalProgrammesPage() {
                         aria-controls={`${p.slug}-list`}
                         onClick={() => setOpenProg(isOpen ? null : p.slug)}
                       >
-                        {isOpen ? 'Show less' : 'Key areas of focus'}
+                        {isOpen ? ui.common.showLess : ui.common.keyAreas}
                         <i className={`ri-arrow-down-s-line transition-transform ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
                       </button>
                       {p.detail && (
@@ -122,7 +123,7 @@ export default function LocalProgrammesPage() {
                     <li key={a.title}>
                       <button
                         type="button"
-                        className="w-full flex items-center gap-4 py-5 text-left"
+                        className="w-full flex items-center gap-4 py-5 text-start"
                         aria-expanded={isOpen}
                         aria-controls={`area-${i}`}
                         onClick={() => setOpenArea(isOpen ? null : i)}
@@ -131,12 +132,12 @@ export default function LocalProgrammesPage() {
                           <i className={a.icon} />
                         </span>
                         <span className="flex-1 font-display text-lg md:text-xl font-semibold text-ldii-navy">
-                          <span className="text-gray-600 font-sans text-sm mr-2">{i + 1}.</span>
+                          <span className="text-gray-600 font-sans text-sm me-2">{i + 1}.</span>
                           {a.title}
                         </span>
                         <i className={`ri-add-line text-2xl text-tech-teal-800 transition-transform ${isOpen ? 'rotate-45' : ''}`} aria-hidden="true" />
                       </button>
-                      <div id={`area-${i}`} hidden={!isOpen} className="pb-6 pl-[60px] pr-4 text-gray-700 leading-relaxed">
+                      <div id={`area-${i}`} hidden={!isOpen} className="pb-6 ps-[60px] pe-4 text-gray-700 leading-relaxed">
                         {a.text}
                       </div>
                     </li>

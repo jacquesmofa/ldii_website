@@ -129,5 +129,18 @@
     "text": "Partners",
     "heading": "The organisations behind our engagements",
     "text2": "Contact us "
+  },
+  "twoAreas": {
+    "local": {
+      "label": "Local",
+      "text": "Six community programmes across Canada: newcomer settlement and housing, youth employment, youth safety, education and mental health, community partnerships, and seniors’ wellbeing.",
+      "cta": "See our local programmes"
+    },
+    "global": {
+      "label": "Global",
+      "title": "International Partnerships & Knowledge Exchange",
+      "text": "Six areas of Global North–Global South partnership: climate, mining innovation, trade, global health, food security, and sustainable investment.",
+      "cta": "See our international focus"
+    }
   }
 }

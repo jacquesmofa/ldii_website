@@ -65,6 +65,10 @@ AddType application/manifest+json .webmanifest
   RewriteRule ^ - [L]
 
   # Every other address is a page of the React app
+  # Other languages: an address inside /fr/, /ar/ … that is not a file opens that language's app.
+  # (The list of codes is filled in from src/content/languages.json at build time.)
+  RewriteRule ^(__LANG_CODES__)(/.*)?$ /$1/index.html [L]
+
   RewriteRule ^ /index.html [L]
 </IfModule>
 

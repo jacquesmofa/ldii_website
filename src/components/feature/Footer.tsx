@@ -4,6 +4,7 @@ import { submitFormToInbox } from '@/lib/web3forms';
 import { ORG } from '@/content/ldii';
 import { NAV } from './Header';
 import copy from '../../content/layout/footer.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/layout/footer.json (editable in the website editors).
 
 const LOGO = 'https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_160,h_160,q_auto,f_auto/v1781702619/Circular_LDII_bewv0j.png';
@@ -59,7 +60,7 @@ export default function Footer() {
                   className="flex-1 min-w-0 px-4 py-3 rounded-[3px] bg-white/10 border border-white/20 text-white placeholder-white/50 focus:outline-none focus:border-tech-teal-500"
                 />
                 <button type="submit" disabled={sending} className="px-5 py-3 rounded-[3px] bg-tech-teal-500 text-ldii-navy font-semibold hover:bg-tech-teal-400 disabled:opacity-60">
-                  {sending ? 'Sending…' : 'Subscribe'}
+                  {sending ? ui.forms.sending : ui.forms.subscribe}
                 </button>
               </div>
               {msg && <p className={`mt-2 text-sm ${msg.ok ? 'text-tech-teal-300' : 'text-red-300'}`} role="status">{msg.text}</p>}

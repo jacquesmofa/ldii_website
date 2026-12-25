@@ -1,5 +1,6 @@
 import { getUpcomingEvents } from '@/mocks/eventsData';
 import copy from '../../../content/pages/events-upcoming.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/events-upcoming.json (editable in the website editors).
 
 export default function UpcomingEventsPage() {
@@ -50,14 +51,14 @@ export default function UpcomingEventsPage() {
                     </div>
                     <h3 className="text-3xl font-bold text-gray-900 mb-4">{event.title}</h3>
                     <div className="flex items-center mb-4">
-                      <i className="ri-map-pin-line w-5 h-5 flex items-center justify-center text-gray-600 mr-2"></i>
+                      <i className="ri-map-pin-line w-5 h-5 flex items-center justify-center text-gray-600 me-2"></i>
                       <span className="text-gray-600 font-medium">{event.location}</span>
                     </div>
                     <p className="text-lg text-gray-700 mb-6 leading-relaxed">{event.description}</p>
                     
                     {event.attendees && (
                       <div className="flex items-center mb-6">
-                        <i className="ri-team-line w-5 h-5 flex items-center justify-center text-green-600 mr-2"></i>
+                        <i className="ri-team-line w-5 h-5 flex items-center justify-center text-green-600 me-2"></i>
                         <span className="text-green-600 font-semibold">{event.attendees}</span>
                       </div>
                     )}
@@ -69,7 +70,7 @@ export default function UpcomingEventsPage() {
                           <ul className="space-y-2">
                             {event.highlights.slice(0, 3).map((highlight, hIndex) => (
                               <li key={hIndex} className="flex items-start text-sm">
-                                <i className="ri-user-star-line w-4 h-4 flex items-center justify-center text-green-600 mr-2 mt-0.5 flex-shrink-0"></i>
+                                <i className="ri-user-star-line w-4 h-4 flex items-center justify-center text-green-600 me-2 mt-0.5 flex-shrink-0"></i>
                                 <span className="text-gray-700">{highlight}</span>
                               </li>
                             ))}
@@ -80,7 +81,7 @@ export default function UpcomingEventsPage() {
                           <ul className="space-y-2">
                             {event.themes.slice(0, 3).map((theme, tIndex) => (
                               <li key={tIndex} className="flex items-start text-sm">
-                                <i className="ri-lightbulb-line w-4 h-4 flex items-center justify-center text-green-600 mr-2 mt-0.5 flex-shrink-0"></i>
+                                <i className="ri-lightbulb-line w-4 h-4 flex items-center justify-center text-green-600 me-2 mt-0.5 flex-shrink-0"></i>
                                 <span className="text-gray-700">{theme}</span>
                               </li>
                             ))}
@@ -94,7 +95,7 @@ export default function UpcomingEventsPage() {
                         href={event.linkUrl || '/contact'}
                         className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors cursor-pointer whitespace-nowrap text-center"
                       >
-                        {event.linkLabel || 'Register Interest'}
+                        {event.linkLabel || ui.events.registerInterest}
                       </a>
                       <a
                         href="/contact"

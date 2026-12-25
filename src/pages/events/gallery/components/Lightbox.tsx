@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 import { sized } from '../../../../mocks/galleryTypes';
 import type { GalleryImage } from '../../../../mocks/galleryData';
+import ui from '@/content/layout/ui.json';
 
 interface LightboxProps {
   images: GalleryImage[];
@@ -112,14 +113,14 @@ export default function Lightbox({
       {/* Close button */}
       <button
         onClick={onClose}
-        className="absolute top-5 right-5 w-11 h-11 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors cursor-pointer z-10"
-        aria-label="Close lightbox"
+        className="absolute top-5 end-5 w-11 h-11 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors cursor-pointer z-10"
+        aria-label={ui.gallery.close}
       >
         <i className="ri-close-line w-6 h-6 flex items-center justify-center text-xl"></i>
       </button>
 
       {/* Counter */}
-      <div className="absolute top-5 left-5 text-white/70 text-sm font-medium z-10">
+      <div className="absolute top-5 start-5 text-white/70 text-sm font-medium z-10">
         {currentIndex + 1} / {images.length}
       </div>
 
@@ -129,8 +130,8 @@ export default function Lightbox({
           e.stopPropagation();
           handlePrev();
         }}
-        className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors cursor-pointer z-10"
-        aria-label="Previous image"
+        className="absolute start-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors cursor-pointer z-10"
+        aria-label={ui.gallery.previous}
       >
         <i className="ri-arrow-left-s-line w-7 h-7 flex items-center justify-center text-2xl"></i>
       </button>
@@ -141,8 +142,8 @@ export default function Lightbox({
           e.stopPropagation();
           handleNext();
         }}
-        className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors cursor-pointer z-10"
-        aria-label="Next image"
+        className="absolute end-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-white/10 hover:bg-white/20 rounded-full flex items-center justify-center text-white transition-colors cursor-pointer z-10"
+        aria-label={ui.gallery.next}
       >
         <i className="ri-arrow-right-s-line w-7 h-7 flex items-center justify-center text-2xl"></i>
       </button>

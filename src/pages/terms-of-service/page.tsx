@@ -30,7 +30,7 @@ export default function TermsOfServicePage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.eligibility.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.eligibility.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.eligibility.item}</li>
                 <li>{copy.eligibility.item2}</li>
                 <li>{copy.eligibility.item3}</li>
@@ -46,7 +46,7 @@ export default function TermsOfServicePage() {
               
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{copy.useOfServices.subheading}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.useOfServices.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{copy.useOfServices.item}</li>
                 <li>{copy.useOfServices.item2}</li>
                 <li>{copy.useOfServices.item3}</li>
@@ -57,7 +57,7 @@ export default function TermsOfServicePage() {
 
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{copy.useOfServices.subheading2}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.useOfServices.text2}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.useOfServices.item7}</li>
                 <li>{copy.useOfServices.item8}</li>
                 <li>{copy.useOfServices.item9}</li>
@@ -75,7 +75,7 @@ export default function TermsOfServicePage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.userAccounts.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.userAccounts.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.userAccounts.item}</li>
                 <li>{copy.userAccounts.item2}</li>
                 <li>{copy.userAccounts.item3}</li>
@@ -92,7 +92,7 @@ export default function TermsOfServicePage() {
               
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{copy.donationsAndPayments.subheading}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.donationsAndPayments.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{copy.donationsAndPayments.item}</li>
                 <li>{copy.donationsAndPayments.item2}</li>
                 <li>{copy.donationsAndPayments.item3}</li>
@@ -102,7 +102,7 @@ export default function TermsOfServicePage() {
 
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{copy.donationsAndPayments.subheading2}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.donationsAndPayments.text2}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{copy.donationsAndPayments.item6}</li>
                 <li>{copy.donationsAndPayments.item7}</li>
                 <li>{copy.donationsAndPayments.item8}</li>
@@ -124,7 +124,7 @@ export default function TermsOfServicePage() {
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{copy.intellectualProperty.subheading2}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.intellectualProperty.text3}</p>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.intellectualProperty.text4}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{copy.intellectualProperty.item}</li>
                 <li>{copy.intellectualProperty.item2}</li>
                 <li>{copy.intellectualProperty.item3}</li>
@@ -139,7 +139,7 @@ export default function TermsOfServicePage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.disclaimerOfWarranties.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.disclaimerOfWarranties.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.disclaimerOfWarranties.item}</li>
                 <li>{copy.disclaimerOfWarranties.item2}</li>
                 <li>{copy.disclaimerOfWarranties.item3}</li>
@@ -153,7 +153,7 @@ export default function TermsOfServicePage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.limitationOfLiability.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.limitationOfLiability.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.limitationOfLiability.item}</li>
                 <li>{copy.limitationOfLiability.item2}</li>
                 <li>{copy.limitationOfLiability.item3}</li>
@@ -169,7 +169,7 @@ export default function TermsOfServicePage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.indemnification.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.indemnification.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.indemnification.item}</li>
                 <li>{copy.indemnification.item2}</li>
                 <li>{copy.indemnification.item3}</li>

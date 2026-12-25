@@ -22,7 +22,7 @@ export default function ImpactPage() {
         <div className="max-w-4xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-6">{pageText.page.main.heading2}</h2>
           <p className="text-lg text-gray-600 mb-8">{pageText.page.main.text3}</p>
-          <a href="/contact" className="inline-flex items-center bg-[#0A1E3D] text-white px-7 py-3 rounded-lg font-semibold hover:bg-[#13305c] transition-colors">{pageText.page.main.link}<i className="ri-arrow-right-line ml-2" aria-hidden="true"></i>
+          <a href="/contact" className="inline-flex items-center bg-[#0A1E3D] text-white px-7 py-3 rounded-lg font-semibold hover:bg-[#13305c] transition-colors">{pageText.page.main.link}<i className="ri-arrow-right-line ms-2" aria-hidden="true"></i>
           </a>
         </div>
       </section>

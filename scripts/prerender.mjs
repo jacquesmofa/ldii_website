@@ -15,6 +15,7 @@
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
+import { LANGUAGES } from './i18n-core.mjs';
 
 const root = process.cwd();
 const outDir = path.resolve(root, process.argv[2] || 'out');
@@ -36,8 +37,12 @@ try {
 }
 
 const fileFor = (p) => (p === '/' ? 'index.html' : `${p.replace(/^\/+|\/+$/g, '')}.html`);
-// Serve the built app with the untouched shell for every address, like the live server does.
-const shell = fs.readFileSync(path.join(outDir, 'index.html'), 'utf8');
+// Every built language: English in out/, the others in out/<code>/.
+const built = LANGUAGES.filter((l) => fs.existsSync(path.join(outDir, l.code === 'en' ? '' : l.code, 'index.html')));
+const prefix = (code) => (code === 'en' ? '' : `/${code}`);
+// Serve the built app with the language's shell for every address, like the live server does.
+const shells = Object.fromEntries(built.map((l) => [l.code, fs.readFileSync(path.join(outDir, l.code === 'en' ? '' : l.code, 'index.html'), 'utf8')]));
+const langOf = (url) => built.find((l) => l.code !== 'en' && (url === `/${l.code}` || url.startsWith(`/${l.code}/`)))?.code || 'en';
 const TYPES = { '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.woff': 'font/woff', '.png': 'image/png', '.jpg': 'image/jpeg', '.webmanifest': 'application/manifest+json' };
 const server = http.createServer((req, res) => {
   const url = decodeURIComponent(req.url.split('?')[0]);
@@ -47,7 +52,7 @@ const server = http.createServer((req, res) => {
     return fs.createReadStream(file).pipe(res);
   }
   res.writeHead(200, { 'content-type': 'text/html' });
-  res.end(shell);
+  res.end(shells[langOf(url)]);
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const base = `http://127.0.0.1:${server.address().port}`;
@@ -63,9 +68,10 @@ await context.route('**/*', (route) => {
 
 let done = 0;
 const failed = [];
-for (const page of seo.pages) {
+const jobs = built.flatMap((l) => seo.pages.map((page) => ({ page, lang: l.code })));
+for (const { page, lang } of jobs) {
   if (!page?.path || page.noindex) continue;
-  const target = path.join(outDir, fileFor(page.path));
+  const target = path.join(outDir, lang === 'en' ? '' : lang, fileFor(page.path));
   if (!fs.existsSync(target)) continue;
   // Two tries: a page that still fails is a real problem, not a slow moment.
   let lastError = '';
@@ -74,7 +80,7 @@ for (const page of seo.pages) {
     const pageErrors = [];
     tab.on('pageerror', (e) => pageErrors.push(e.message.split('\n')[0]));
     try {
-      await tab.goto(base + page.path, { waitUntil: 'load', timeout: 30000 });
+      await tab.goto(base + prefix(lang) + (page.path === '/' && lang !== 'en' ? '/' : page.path), { waitUntil: 'load', timeout: 30000 });
       await tab.waitForFunction(() => document.querySelector('#main h1'), null, { timeout: attempt === 1 ? 8000 : 15000 });
       await tab.waitForTimeout(300);
       const body = await tab.evaluate(() => {
@@ -95,12 +101,12 @@ for (const page of seo.pages) {
       await tab.close();
     }
   }
-  if (lastError) failed.push(`${page.path} (${lastError})`);
+  if (lastError) failed.push(`${prefix(lang)}${page.path} (${lastError})`);
   if (failed.length >= 3) break; // enough to know something is wrong
 }
 await browser.close();
 server.close();
-console.log(`prerender: ${done} pages written with their content`);
+console.log(`prerender: ${done} pages written with their content (${built.length} languages)`);
 if (failed.length) {
   // A page that cannot be drawn would be a blank page for visitors (usually an edit that left out
   // something the page needs). Stop here: nothing is uploaded and the live site stays as it was.

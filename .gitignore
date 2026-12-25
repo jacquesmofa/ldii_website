@@ -3,3 +3,6 @@ out/
 out.zip
 dist/
 .env
+
+# Translators' working files (the finished phrase books are translations/<code>.json)
+translations/work/

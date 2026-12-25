@@ -10,8 +10,8 @@ export default {
       // Institutional shape language: crisp corners instead of soft app-style cards
       borderRadius: { lg: '4px', xl: '5px', '2xl': '6px', '3xl': '8px' },
       fontFamily: {
-        display: ['"Source Serif 4"', 'Georgia', 'serif'],
-        sans: ['"IBM Plex Sans"', 'system-ui', 'sans-serif'],
+        display: ['"Source Serif 4"', 'var(--script-serif, Georgia)', 'serif'],
+        sans: ['"IBM Plex Sans"', 'var(--script-sans, system-ui)', 'sans-serif'],
       },
       colors: {
         // Brand greens: legacy green-*/emerald-* classes resolve to LDII's greens with AA contrast on white

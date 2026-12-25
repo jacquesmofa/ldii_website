@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { submitFormToInbox } from '@/lib/web3forms';
 import PartnerCards from '../../components/feature/PartnerCards';
 import copy from '../../content/pages/partners.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/partners.json (editable in the website editors).
 
 export default function PartnersPage() {
@@ -264,7 +265,7 @@ export default function PartnersPage() {
                   disabled={busyForm === 'Partners Page Donation Form'}
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors cursor-pointer whitespace-nowrap disabled:opacity-60"
                 >
-                  {busyForm === 'Partners Page Donation Form' ? 'Sending...' : 'Send my pledge'}
+                  {busyForm === 'Partners Page Donation Form' ? ui.forms.sending : ui.forms.sendPledge}
                 </button>
               </div>
               {status && status.form === 'Partners Page Donation Form' && (
@@ -365,7 +366,7 @@ export default function PartnersPage() {
                   id="volunteerArea"
                   name="areaOfInterest"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pr-8 text-sm"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pe-8 text-sm"
                 >
                   <option value="">{copy.volunteerSection.option}</option>
                   <option value="program-support">{copy.volunteerSection.option2}</option>
@@ -384,7 +385,7 @@ export default function PartnersPage() {
                   id="volunteerAvailability"
                   name="availability"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pr-8 text-sm"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pe-8 text-sm"
                 >
                   <option value="">{copy.volunteerSection.option9}</option>
                   <option value="weekdays">{copy.volunteerSection.option10}</option>
@@ -413,7 +414,7 @@ export default function PartnersPage() {
                   disabled={busyForm === 'Volunteer Application Form'}
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors cursor-pointer whitespace-nowrap disabled:opacity-60"
                 >
-                  {busyForm === 'Volunteer Application Form' ? 'Sending...' : 'Submit Application'}
+                  {busyForm === 'Volunteer Application Form' ? ui.forms.sending : ui.forms.submitApplication}
                 </button>
               </div>
               {status && status.form === 'Volunteer Application Form' && (

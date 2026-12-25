@@ -57,40 +57,40 @@ export default function AccessibilityPage() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-text w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-text w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-keyboard-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-keyboard-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-contrast-2-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-contrast-2-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-font-size w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-font-size w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-layout-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-layout-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-focus-3-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-focus-3-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-links-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-links-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-file-list-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-file-list-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-smartphone-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-smartphone-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-video-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-video-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-error-warning-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-error-warning-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
                 <div className="bg-[#0A1E3D] w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
-                  <i className="ri-time-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] mr-3 mt-1"></i>
+                  <i className="ri-time-line w-6 h-6 flex items-center justify-center text-[#3CCB7F] me-3 mt-1"></i>
                 </div>
               </div>
             </div>
@@ -99,7 +99,7 @@ export default function AccessibilityPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.assistiveTechnologies.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.assistiveTechnologies.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.assistiveTechnologies.item}</li>
                 <li>{copy.assistiveTechnologies.item2}</li>
                 <li>{copy.assistiveTechnologies.item3}</li>
@@ -117,7 +117,7 @@ export default function AccessibilityPage() {
               
               <div className="space-y-4">
                 <div className="flex items-start">
-                  <i className="ri-wheelchair-line w-6 h-6 flex items-center justify-center text-green-600 mr-3 mt-1"></i>
+                  <i className="ri-wheelchair-line w-6 h-6 flex items-center justify-center text-green-600 me-3 mt-1"></i>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{copy.physicalAccessibility.subheading}</h3>
                     <p className="text-gray-700">{copy.physicalAccessibility.text2}</p>
@@ -125,7 +125,7 @@ export default function AccessibilityPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <i className="ri-parking-line w-6 h-6 flex items-center justify-center text-green-600 mr-3 mt-1"></i>
+                  <i className="ri-parking-line w-6 h-6 flex items-center justify-center text-green-600 me-3 mt-1"></i>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{copy.physicalAccessibility.subheading2}</h3>
                     <p className="text-gray-700">{copy.physicalAccessibility.text3}</p>
@@ -133,7 +133,7 @@ export default function AccessibilityPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <i className="ri-service-line w-6 h-6 flex items-center justify-center text-green-600 mr-3 mt-1"></i>
+                  <i className="ri-service-line w-6 h-6 flex items-center justify-center text-green-600 me-3 mt-1"></i>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{copy.physicalAccessibility.subheading3}</h3>
                     <p className="text-gray-700">{copy.physicalAccessibility.text4}</p>
@@ -141,7 +141,7 @@ export default function AccessibilityPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <i className="ri-user-heart-line w-6 h-6 flex items-center justify-center text-green-600 mr-3 mt-1"></i>
+                  <i className="ri-user-heart-line w-6 h-6 flex items-center justify-center text-green-600 me-3 mt-1"></i>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{copy.physicalAccessibility.subheading4}</h3>
                     <p className="text-gray-700">{copy.physicalAccessibility.text5}</p>
@@ -149,7 +149,7 @@ export default function AccessibilityPage() {
                 </div>
 
                 <div className="flex items-start">
-                  <i className="ri-volume-up-line w-6 h-6 flex items-center justify-center text-green-600 mr-3 mt-1"></i>
+                  <i className="ri-volume-up-line w-6 h-6 flex items-center justify-center text-green-600 me-3 mt-1"></i>
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{copy.physicalAccessibility.subheading5}</h3>
                     <p className="text-gray-700">{copy.physicalAccessibility.text6}</p>
@@ -162,7 +162,7 @@ export default function AccessibilityPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.documentAccessibility.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.documentAccessibility.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.documentAccessibility.item}</li>
                 <li>{copy.documentAccessibility.item2}</li>
                 <li>{copy.documentAccessibility.item3}</li>
@@ -210,7 +210,7 @@ export default function AccessibilityPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.knownLimitations.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.knownLimitations.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.knownLimitations.item}</li>
                 <li>{copy.knownLimitations.item2}</li>
                 <li>{copy.knownLimitations.item3}</li>
@@ -255,7 +255,7 @@ export default function AccessibilityPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{copy.formalComplaints.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{copy.formalComplaints.text}</p>
-              <ol className="list-decimal list-inside space-y-2 text-gray-700 mb-4 ml-4">
+              <ol className="list-decimal list-inside space-y-2 text-gray-700 mb-4 ms-4">
                 <li>{copy.formalComplaints.item}</li>
                 <li>{copy.formalComplaints.item2}</li>
                 <li>{copy.formalComplaints.item3}</li>

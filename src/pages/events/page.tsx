@@ -3,6 +3,7 @@ import { getUpcomingEvents, getPastEvents } from '@/mocks/eventsData';
 import { submitFormToInbox } from '@/lib/web3forms';
 import { newsArticles as allNews } from '../../mocks/newsData';
 import copy from '../../content/pages/events.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/events.json (editable in the website editors).
 
 export default function EventsPage() {
@@ -66,20 +67,20 @@ export default function EventsPage() {
                 <div className={index % 2 === 1 ? 'lg:col-start-2' : ''}>
                   <div className="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-8">
                     <div className="flex items-center mb-4">
-                      <span className="bg-[#3CCB7F] text-[#0A1E3D] px-3 py-1 rounded-full text-sm font-semibold mr-3">
+                      <span className="bg-[#3CCB7F] text-[#0A1E3D] px-3 py-1 rounded-full text-sm font-semibold me-3">
                         {event.type}
                       </span>
                       <span className="text-green-600 font-semibold">{event.displayDate}</span>
                     </div>
                     <h3 className="text-3xl font-bold text-gray-900 mb-4">{event.title}</h3>
                     <div className="flex items-center mb-4">
-                      <i className="ri-map-pin-line w-5 h-5 flex items-center justify-center text-gray-600 mr-2"></i>
+                      <i className="ri-map-pin-line w-5 h-5 flex items-center justify-center text-gray-600 me-2"></i>
                       <span className="text-gray-600">{event.location}</span>
                     </div>
                     <p className="text-lg text-gray-700 mb-6 leading-relaxed">{event.description}</p>
                     {event.attendees && (
                       <div className="flex items-center mb-6">
-                        <i className="ri-team-line w-5 h-5 flex items-center justify-center text-gray-600 mr-2"></i>
+                        <i className="ri-team-line w-5 h-5 flex items-center justify-center text-gray-600 me-2"></i>
                         <span className="text-gray-600">{event.attendees}</span>
                       </div>
                     )}
@@ -87,7 +88,7 @@ export default function EventsPage() {
                       href={event.linkUrl || '/contact'}
                       className="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold transition-colors cursor-pointer whitespace-nowrap inline-block"
                     >
-                      {event.linkLabel || 'Register Now'}
+                      {event.linkLabel || ui.events.registerNow}
                     </a>
                   </div>
                 </div>
@@ -130,7 +131,7 @@ export default function EventsPage() {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3">{event.title}</h3>
                 <div className="flex items-center mb-3">
-                  <i className="ri-map-pin-line w-4 h-4 flex items-center justify-center text-gray-600 mr-2"></i>
+                  <i className="ri-map-pin-line w-4 h-4 flex items-center justify-center text-gray-600 me-2"></i>
                   <span className="text-gray-600 text-sm">{event.location}</span>
                 </div>
                 <p className="text-gray-700 mb-4 leading-relaxed">{event.shortDescription}</p>
@@ -145,7 +146,7 @@ export default function EventsPage() {
                     <ul className="space-y-1">
                       {event.outcomes.slice(0, 4).map((outcome, outcomeIndex) => (
                         <li key={outcomeIndex} className="text-gray-600 text-sm flex items-center">
-                          <i className="ri-check-line w-4 h-4 flex items-center justify-center text-green-600 mr-2"></i>
+                          <i className="ri-check-line w-4 h-4 flex items-center justify-center text-green-600 me-2"></i>
                           {outcome}
                         </li>
                       ))}
@@ -186,7 +187,7 @@ export default function EventsPage() {
                 />
                 <div className="p-6">
                   <div className="flex items-center mb-3">
-                    <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold mr-3">
+                    <span className="bg-green-100 text-green-800 px-3 py-1 rounded-full text-xs font-semibold me-3">
                       {article.category}
                     </span>
                     <span className="text-gray-500 text-sm">{article.date}</span>
@@ -229,7 +230,7 @@ export default function EventsPage() {
                   disabled={isSubscribing}
                   className="bg-[#3CCB7F] text-[#0A1E3D] px-6 py-3 rounded-lg font-semibold hover:bg-[#2EB06C] transition-all duration-300 transform hover:scale-105 whitespace-nowrap disabled:opacity-60 text-sm"
                 >
-                  {isSubscribing ? 'Subscribing...' : 'Subscribe'}
+                  {isSubscribing ? ui.forms.subscribing : ui.forms.subscribe}
                 </button>
               </div>
               {subscribeMessage && (

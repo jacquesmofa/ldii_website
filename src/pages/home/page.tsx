@@ -56,7 +56,7 @@ function Hero() {
           <button
             type="button"
             onClick={() => setWatching(false)}
-            className="absolute top-4 right-4 w-12 h-12 rounded-full bg-white/10 hover:bg-white/25 text-white text-2xl flex items-center justify-center"
+            className="absolute top-4 end-4 w-12 h-12 rounded-full bg-white/10 hover:bg-white/25 text-white text-2xl flex items-center justify-center"
             aria-label={copy.hero.ariaLabel}
           >
             <i className="ri-close-line" aria-hidden="true" />
@@ -85,7 +85,7 @@ function QuickLinks() {
                   <span className="block mt-1 font-display text-xl font-semibold text-ldii-navy leading-snug">{d.title}</span>
                   <span className="block mt-1 text-sm text-gray-600">{d.text}</span>
                 </span>
-                <i className="ri-arrow-right-line arrow-slide ml-auto text-xl text-tech-teal-800" aria-hidden="true" />
+                <i className="ri-arrow-right-line arrow-slide ms-auto text-xl text-tech-teal-800" aria-hidden="true" />
               </Link>
             </li>
           ))}
@@ -147,20 +147,20 @@ function LogoRow() {
 function TwoProgrammes() {
   const panels = [
     {
-      label: 'Local',
+      label: copy.twoAreas.local.label,
       title: LOCAL.title,
-      text: 'Six community programmes across Canada: newcomer settlement and housing, youth employment, youth safety, education and mental health, community partnerships, and seniors’ wellbeing.',
+      text: copy.twoAreas.local.text,
       href: '/local-programmes',
-      cta: 'See our local programmes',
+      cta: copy.twoAreas.local.cta,
       img: photo('Brampton_counci_kryhsj', 1100, 760),
       alt: PHOTOS.brampton.alt,
     },
     {
-      label: 'Global',
-      title: 'International Partnerships & Knowledge Exchange',
-      text: 'Six areas of Global North–Global South partnership: climate, mining innovation, trade, global health, food security, and sustainable investment.',
+      label: copy.twoAreas.global.label,
+      title: copy.twoAreas.global.title,
+      text: copy.twoAreas.global.text,
       href: '/international-focus',
-      cta: 'See our international focus',
+      cta: copy.twoAreas.global.cta,
       img: photo(PHOTOS.cheer.id, 1100, 760),
       alt: PHOTOS.cheer.alt,
     },
@@ -205,7 +205,7 @@ function WhoWeAre() {
           <p className="mt-4 text-gray-700 leading-relaxed">{ABOUT[1]}</p>
           <dl className="mt-10 grid grid-cols-2 gap-6">
             {facts.map((f) => (
-              <div key={f.label} className="border-l-2 border-tech-teal-600 pl-4">
+              <div key={f.label} className="border-s-2 border-tech-teal-600 ps-4">
                 <dt className="sr-only">{f.label}</dt>
                 <dd>
                   <span className="block font-display text-3xl font-semibold text-ldii-navy">{f.value}</span>
@@ -251,7 +251,7 @@ function FocusStrip() {
               <Link to={`/international-focus#${a.slug}`} className="group block rounded-2xl overflow-hidden border border-gray-200 hover:shadow-xl transition-shadow h-full">
                 <div className="relative">
                   <img src={photo(a.image, 700, 440)} alt={a.imageAlt} loading="lazy" className="w-full aspect-[16/10] object-cover" />
-                  <span className="absolute top-4 left-4 w-11 h-11 rounded-full bg-white/95 flex items-center justify-center text-tech-teal-800 text-xl" aria-hidden="true">
+                  <span className="absolute top-4 start-4 w-11 h-11 rounded-full bg-white/95 flex items-center justify-center text-tech-teal-800 text-xl" aria-hidden="true">
                     <i className={a.icon} />
                   </span>
                 </div>

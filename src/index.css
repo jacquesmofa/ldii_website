@@ -4,7 +4,7 @@
 
 @layer base {
   h1, h2, h3, .font-display {
-    font-family: 'Source Serif 4', Georgia, serif;
+    font-family: 'Source Serif 4', var(--script-serif, Georgia), serif;
     letter-spacing: -0.01em;
   }
   html { scroll-behavior: smooth; }
@@ -70,3 +70,24 @@
 
 /* Never let a decorative element widen the page on phones */
 html, body { overflow-x: clip; }
+
+/* Languages: each language build loads only its own script font (virtual:lang-fonts). Latin letters
+   (names, numbers) stay in the LDII fonts; the script's letters fall through to the font below. */
+html[lang="zh-Hans"] { --script-sans: "Noto Sans SC"; --script-serif: "Noto Sans SC"; }
+html[lang="ja"] { --script-sans: "Noto Sans JP"; --script-serif: "Noto Sans JP"; }
+html[lang="hi"], html[lang="mr"] { --script-sans: "Noto Sans Devanagari"; --script-serif: "Noto Serif Devanagari"; }
+html[lang="bn"] { --script-sans: "Noto Sans Bengali"; --script-serif: "Noto Sans Bengali"; }
+html[lang="te"] { --script-sans: "Noto Sans Telugu"; --script-serif: "Noto Sans Telugu"; }
+html[lang="ar"], html[lang="arz"], html[lang="ur"] { --script-sans: "Noto Naskh Arabic"; --script-serif: "Noto Naskh Arabic"; }
+/* Scripts with tall letters need a little more room between lines; Arabic and CJK never use letter-spacing. */
+html[lang="hi"] body, html[lang="mr"] body, html[lang="bn"] body, html[lang="te"] body, html[lang="ar"] body, html[lang="arz"] body, html[lang="ur"] body { line-height: 1.75; }
+html[lang="ar"] *, html[lang="arz"] *, html[lang="ur"] *, html[lang="zh-Hans"] *, html[lang="ja"] * { letter-spacing: 0 !important; }
+html[lang="ur"] body { line-height: 1.9; }
+
+/* Right-to-left languages (Arabic, Egyptian Arabic, Urdu): arrows point the way the page reads. */
+[dir="rtl"] .ri-arrow-right-line, [dir="rtl"] .ri-arrow-left-line, [dir="rtl"] .ri-arrow-right-s-line,
+[dir="rtl"] .ri-arrow-left-s-line, [dir="rtl"] .ri-arrow-right-s-fill, [dir="rtl"] .ri-arrow-right-up-line { display: inline-block; transform: scaleX(-1); }
+[dir="rtl"] .group:hover .arrow-slide, [dir="rtl"] a:hover > .arrow-slide { transform: translateX(-4px) scaleX(-1); }
+[dir="rtl"] .arrow-slide.ri-arrow-right-line { transform: scaleX(-1); }
+/* Phone numbers, emails and web addresses keep left-to-right order inside right-to-left text. */
+[dir="rtl"] a[href^="tel:"], [dir="rtl"] a[href^="mailto:"] { unicode-bidi: plaintext; direction: ltr; display: inline-block; }

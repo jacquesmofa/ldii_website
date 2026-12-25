@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import copy from '../../content/pages/faq.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/faq.json (editable in the website editors).
 
 interface FAQItem {
@@ -75,7 +76,7 @@ export default function FAQPage() {
                       : 'bg-white text-gray-700 hover:bg-green-50 border border-gray-200'
                   }`}
                 >
-                  {category === 'all' ? 'All Questions' : category}
+                  {category === 'all' ? ui.faq.all : category}
                 </button>
               ))}
             </div>
@@ -90,7 +91,7 @@ export default function FAQPage() {
               >
                 <button
                   onClick={() => toggleFAQ(index)}
-                  className="w-full flex items-center justify-between p-6 text-left hover:bg-gray-50 transition-colors duration-300 border-b-2 border-transparent hover:border-[#3CCB7F]"
+                  className="w-full flex items-center justify-between p-6 text-start hover:bg-gray-50 transition-colors duration-300 border-b-2 border-transparent hover:border-[#3CCB7F]"
                 >
                   <div className="flex-1">
                     <span className="inline-block px-3 py-1 bg-green-100 text-green-700 text-xs font-semibold rounded-full mb-2">
@@ -100,7 +101,7 @@ export default function FAQPage() {
                       {faq.question}
                     </h3>
                   </div>
-                  <div className={`ml-4 transform transition-transform duration-300 ${
+                  <div className={`ms-4 transform transition-transform duration-300 ${
                     openIndex === index ? 'rotate-180' : ''
                   }`}>
                     <i className="ri-arrow-down-s-line text-2xl transition-colors duration-300 ${

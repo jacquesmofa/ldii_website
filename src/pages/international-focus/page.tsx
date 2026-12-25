@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import Eyebrow from '../../components/base/Eyebrow';
 import { INTERNATIONAL, ORG, PHOTOS, photo } from '../../content/ldii';
 import copy from '../../content/pages/international-focus.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/international-focus.json (editable in the website editors).
 
 /** International Focus page: built to the CEO's design brief (hero, how we work, who we bring together, six focus areas, partner band). */
@@ -115,7 +116,7 @@ export default function InternationalFocusPage() {
                       aria-controls={`${a.slug}-more`}
                       onClick={() => setOpen(isOpen ? null : a.slug)}
                     >
-                      {isOpen ? 'Show less' : 'Learn more'}
+                      {isOpen ? ui.common.showLess : ui.common.learnMore}
                       <span className="sr-only">{copy.s4SixFocusAreas.label2}{a.title}</span>
                       <i className={`ri-arrow-down-s-line transition-transform ${isOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
                     </button>

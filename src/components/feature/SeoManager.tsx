@@ -1,6 +1,8 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
+import { LANG_INFO, LANGUAGES, langPrefix } from '@/lib/lang';
 import {
+  SITE_ROOT,
   SITE_NAME,
   SITE_URL,
   SHARE_IMAGE,
@@ -10,6 +12,7 @@ import {
 } from '@/lib/pageSeo';
 import { getPastEvents, getUpcomingEvents, type EventItem } from '@/mocks/eventsData';
 import { ORG } from '@/content/ldii';
+import ui from '@/content/layout/ui.json';
 
 const EVENT_PAGES: Record<string, () => EventItem[]> = {
   '/events': () => [...getUpcomingEvents(), ...getPastEvents()],
@@ -59,6 +62,23 @@ const setPageSchema = (data: unknown) => {
   document.head.appendChild(script);
 };
 
+
+/** The same page in every language (search engines show each visitor their own language). */
+const setAlternates = (pathname: string, known: boolean) => {
+  document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((n) => n.remove());
+  if (!known) return;
+  const tail = pathname === '/' ? '/' : pathname;
+  const add = (hreflang: string, href: string) => {
+    const link = document.createElement('link');
+    link.rel = 'alternate';
+    link.hreflang = hreflang;
+    link.href = href;
+    document.head.appendChild(link);
+  };
+  LANGUAGES.forEach((l) => add(l.htmlLang, `${SITE_ROOT}${langPrefix(l.code)}${tail}`));
+  add('x-default', `${SITE_ROOT}${tail}`);
+};
+
 const INDEXABLE = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1';
 
 const SeoManager = () => {
@@ -68,24 +88,25 @@ const SeoManager = () => {
     const seo = getPageSeo(pathname);
     const known = isKnownPath(pathname);
     const url = `${SITE_URL}${pathname === '/' ? '/' : pathname}`;
+    setAlternates(pathname, known);
 
     // Unknown URLs must never be indexed. Without this, Google crawls a missing
     // path, renders the 404 view and turns it into a sitelink.
     if (!known) {
-      document.title = 'Page Not Found | LDII';
+      document.title = ui.notFound.title;
       setMeta('robots', 'noindex, nofollow');
-      setMeta('description', 'The page you requested could not be found on the LDII website.');
-      setMeta('og:title', 'Page Not Found | LDII', 'property');
+      setMeta('description', ui.notFound.description);
+      setMeta('og:title', ui.notFound.title, 'property');
       setMeta(
         'og:description',
-        'The page you requested could not be found on the LDII website.',
+        ui.notFound.description,
         'property',
       );
       setMeta('og:url', url, 'property');
-      setMeta('twitter:title', 'Page Not Found | LDII');
+      setMeta('twitter:title', ui.notFound.title);
       setMeta(
         'twitter:description',
-        'The page you requested could not be found on the LDII website.',
+        ui.notFound.description,
       );
       document.getElementById('ldii-page-schema')?.remove();
       return;
@@ -114,7 +135,7 @@ const SeoManager = () => {
           name: seo.title,
           description: seo.description,
           url,
-          inLanguage: 'en-CA',
+          inLanguage: LANG_INFO.htmlLang,
           isPartOf: {
             '@type': 'WebSite',
             name: SITE_NAME,

@@ -32,7 +32,7 @@ export default function PrivacyPolicyPage() {
               
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{pageText.informationWeCollect.subheading}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.informationWeCollect.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.informationWeCollect.item}</li>
                 <li>{pageText.informationWeCollect.item2}</li>
                 <li>{pageText.informationWeCollect.item3}</li>
@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
 
               <h3 className="text-2xl font-semibold text-gray-900 mb-4">{pageText.informationWeCollect.subheading2}</h3>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.informationWeCollect.text3}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.informationWeCollect.item8}</li>
                 <li>{pageText.informationWeCollect.item9}</li>
                 <li>{pageText.informationWeCollect.item10}</li>
@@ -65,7 +65,7 @@ export default function PrivacyPolicyPage() {
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.howWeUseYourInformation.text}</p>
               
               <h3 className="text-xl font-semibold text-gray-900 mb-3">{pageText.howWeUseYourInformation.subheading}</h3>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.howWeUseYourInformation.item}</li>
                 <li>{pageText.howWeUseYourInformation.item2}</li>
                 <li>{pageText.howWeUseYourInformation.item3}</li>
@@ -74,7 +74,7 @@ export default function PrivacyPolicyPage() {
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-900 mb-3">{pageText.howWeUseYourInformation.subheading2}</h3>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.howWeUseYourInformation.item6}</li>
                 <li>{pageText.howWeUseYourInformation.item7}</li>
                 <li>{pageText.howWeUseYourInformation.item8}</li>
@@ -83,7 +83,7 @@ export default function PrivacyPolicyPage() {
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-900 mb-3">{pageText.howWeUseYourInformation.subheading3}</h3>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.howWeUseYourInformation.item11}</li>
                 <li>{pageText.howWeUseYourInformation.item12}</li>
                 <li>{pageText.howWeUseYourInformation.item13}</li>
@@ -92,7 +92,7 @@ export default function PrivacyPolicyPage() {
               </ul>
 
               <h3 className="text-xl font-semibold text-gray-900 mb-3">{pageText.howWeUseYourInformation.subheading4}</h3>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.howWeUseYourInformation.item16}</li>
                 <li>{pageText.howWeUseYourInformation.item17}</li>
                 <li>{pageText.howWeUseYourInformation.item18}</li>
@@ -123,7 +123,7 @@ export default function PrivacyPolicyPage() {
             <div>
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{pageText.dataSecurity.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.dataSecurity.text}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.dataSecurity.item}</li>
                 <li>{pageText.dataSecurity.item2}</li>
                 <li>{pageText.dataSecurity.item3}</li>
@@ -164,7 +164,7 @@ export default function PrivacyPolicyPage() {
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{pageText.internationalDataTransfers.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.internationalDataTransfers.text}</p>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.internationalDataTransfers.text2}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.internationalDataTransfers.item}</li>
                 <li>{pageText.internationalDataTransfers.item2}</li>
                 <li>{pageText.internationalDataTransfers.item3}</li>
@@ -186,7 +186,7 @@ export default function PrivacyPolicyPage() {
               <h2 className="text-3xl font-bold text-gray-900 mb-6">{pageText.dataRetention.heading}</h2>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.dataRetention.text}</p>
               <p className="text-gray-700 leading-relaxed mb-4">{pageText.dataRetention.text2}</p>
-              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ml-4">
+              <ul className="list-disc list-inside space-y-2 text-gray-700 mb-6 ms-4">
                 <li>{pageText.dataRetention.item}</li>
                 <li>{pageText.dataRetention.item2}</li>
                 <li>{pageText.dataRetention.item3}</li>

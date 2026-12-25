@@ -1,6 +1,7 @@
 import { Suspense, useEffect } from 'react'
 import { BrowserRouter, useLocation } from 'react-router-dom'
 import { AppRoutes } from './router'
+import { ROUTER_BASENAME } from './lib/lang'
 import Header from './components/feature/Header'
 import Footer from './components/feature/Footer'
 import SeoManager from './components/feature/SeoManager'
@@ -47,7 +48,7 @@ function RevealOnScroll() {
 
 function App() {
   return (
-    <BrowserRouter basename={__BASE_PATH__}>
+    <BrowserRouter basename={ROUTER_BASENAME}>
       <ScrollToTop />
       <RevealOnScroll />
       <SeoManager />

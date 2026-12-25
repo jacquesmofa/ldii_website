@@ -3,29 +3,30 @@ import Eyebrow from '../../components/base/Eyebrow';
 import { NAV } from '../../components/feature/Header';
 import { galleryEvents } from '../../mocks/galleryData';
 import copy from '../../content/pages/sitemap.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/sitemap.json (editable in the website editors).
 
 const MORE = {
-  title: 'Information',
+  title: ui.sitemap.information,
   links: [
-    { name: 'Press Releases', url: '/events/press-releases' },
-    { name: 'Media Inquiries', url: '/contact/media-inquiries' },
-    { name: 'Frequently Asked Questions', url: '/faq' },
-    { name: 'Privacy Policy', url: '/privacy-policy' },
-    { name: 'Terms of Use', url: '/terms-of-service' },
-    { name: 'Accessibility', url: '/accessibility' },
+    { name: ui.sitemap.pressReleases, url: '/events/press-releases' },
+    { name: ui.sitemap.mediaInquiries, url: '/contact/media-inquiries' },
+    { name: ui.sitemap.faq, url: '/faq' },
+    { name: ui.sitemap.privacy, url: '/privacy-policy' },
+    { name: ui.sitemap.terms, url: '/terms-of-service' },
+    { name: ui.sitemap.accessibility, url: '/accessibility' },
   ],
 };
 
 export default function SitemapPage() {
   const sections = [
-    { title: 'Home', links: [{ name: 'Home', url: '/' }] },
+    { title: ui.common.home, links: [{ name: ui.common.home, url: '/' }] },
     ...NAV.map((g) => ({
       title: g.title,
       links: g.items ? g.items.map((i) => ({ name: i.title, url: i.href })) : [{ name: g.title, url: g.href }],
     })),
     {
-      title: 'Photo albums',
+      title: ui.sitemap.photoAlbums,
       links: galleryEvents.filter((e) => e.slug).map((e) => ({ name: e.shortTitle || e.title, url: `/events/gallery/${e.slug}` })),
     },
     MORE,

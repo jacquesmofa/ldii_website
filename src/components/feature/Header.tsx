@@ -2,6 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { ORG } from '../../content/ldii';
 import copy from '../../content/layout/header.json';
+import LanguageMenu from './LanguageMenu';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/layout/header.json (editable in the website editors).
 
 // Logo: LDII's own file on Cloudinary. Replace with the green "LDII" wordmark once it is supplied (see PLACEHOLDERS.md).
@@ -58,11 +60,12 @@ export default function Header() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8 h-9 flex items-center justify-between gap-6">
           <p className="tracking-wide">{ORG.tagline}</p>
           <div className="flex items-center gap-5">
+            <span className="pe-4 border-e border-white/20"><LanguageMenu variant="bar" /></span>
             <a href={`mailto:${ORG.email}`} className="hover:text-white inline-flex items-center gap-1.5"><i className="ri-mail-line text-tech-teal-300" aria-hidden="true" />{ORG.email}</a>
             <a href={ORG.phoneHref} className="hover:text-white inline-flex items-center gap-1.5"><i className="ri-phone-line text-tech-teal-300" aria-hidden="true" />{ORG.phone}</a>
-            <span className="flex items-center gap-3 pl-4 border-l border-white/20">
+            <span className="flex items-center gap-3 ps-4 border-s border-white/20">
               {ORG.socials.map((x) => (
-                <a key={x.label} href={x.href} target="_blank" rel="noopener noreferrer" aria-label={`LDII on ${x.label}`} className="hover:text-tech-teal-300"><i className={x.icon} aria-hidden="true" /></a>
+                <a key={x.label} href={x.href} target="_blank" rel="noopener noreferrer" aria-label={ui.menu.socialOn.replace('{name}', x.label)} className="hover:text-tech-teal-300"><i className={x.icon} aria-hidden="true" /></a>
               ))}
             </span>
           </div>
@@ -71,7 +74,7 @@ export default function Header() {
       <header
         className={`sticky top-0 z-50 bg-white/95 border-b transition-shadow ${scrolled || open ? 'shadow-sm border-gray-200' : 'border-transparent'}`}
       >
-        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-2 bg-white px-3 py-2 rounded text-ldii-navy">{copy.main.link}</a>
+        <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:start-4 focus:top-2 bg-white px-3 py-2 rounded text-ldii-navy">{copy.main.link}</a>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-[72px]">
             <Link to="/" className="flex items-center gap-3 min-w-0" aria-label={`${ORG.short} home`}>
@@ -93,7 +96,7 @@ export default function Header() {
                   >
                     <button
                       type="button"
-                      className={`relative flex items-center gap-1 px-3 h-[72px] text-[15px] font-medium transition-colors after:absolute after:left-3 after:right-3 after:bottom-0 after:h-[3px] after:bg-tech-teal-600 after:origin-left after:transition-transform after:duration-300 ${
+                      className={`relative flex items-center gap-1 px-3 h-[72px] text-[15px] font-medium transition-colors after:absolute after:start-3 after:end-3 after:bottom-0 after:h-[3px] after:bg-tech-teal-600 after:origin-left after:transition-transform after:duration-300 ${
                         isActive(g) ? 'text-tech-teal-800 after:scale-x-100' : 'text-gray-800 hover:text-tech-teal-800 after:scale-x-0 hover:after:scale-x-100'
                       }`}
                       aria-expanded={openGroup === g.title}
@@ -103,7 +106,7 @@ export default function Header() {
                       <i className="ri-arrow-down-s-line" aria-hidden="true" />
                     </button>
                     <div
-                      className={`absolute left-0 top-full w-80 transition ${
+                      className={`absolute start-0 top-full w-80 transition ${
                         openGroup === g.title ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-1'
                       }`}
                     >
@@ -135,21 +138,24 @@ export default function Header() {
               )}
               <Link
                 to="/donate"
-                className="ml-3 inline-flex items-center gap-2 bg-ldii-navy text-white px-5 py-2.5 rounded-[3px] text-[15px] font-semibold hover:bg-tech-teal-800 transition-colors"
+                className="ms-3 inline-flex items-center gap-2 bg-ldii-navy text-white px-5 py-2.5 rounded-[3px] text-[15px] font-semibold hover:bg-tech-teal-800 transition-colors"
               >
                 <i className="ri-heart-3-line" aria-hidden="true" />{copy.main.text}</Link>
             </nav>
 
+            <div className="lg:hidden flex items-center gap-1">
+            <LanguageMenu variant="compact" />
             <button
               type="button"
-              className="lg:hidden w-12 h-12 flex items-center justify-center rounded-lg text-ldii-navy hover:bg-gray-100"
+              className="w-12 h-12 flex items-center justify-center rounded-lg text-ldii-navy hover:bg-gray-100"
               aria-expanded={open}
               aria-controls="mobile-menu"
-              aria-label={open ? 'Close menu' : 'Open menu'}
+              aria-label={open ? ui.menu.close : ui.menu.open}
               onClick={() => setOpen(!open)}
             >
               <i className={`${open ? 'ri-close-line' : 'ri-menu-line'} text-2xl`} aria-hidden="true" />
             </button>
+            </div>
           </div>
         </div>
       </header>
@@ -178,7 +184,7 @@ export default function Header() {
                   {openGroup === g.title && (
                     <div className="pb-2">
                       {g.items.map((i) => (
-                        <Link key={i.href} to={i.href} className="block py-3 pl-4 text-base text-gray-700 rounded-lg hover:bg-ldii-mist">
+                        <Link key={i.href} to={i.href} className="block py-3 ps-4 text-base text-gray-700 rounded-lg hover:bg-ldii-mist">
                           {i.title}
                         </Link>
                       ))}

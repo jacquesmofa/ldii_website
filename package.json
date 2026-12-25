@@ -1,6 +1,13 @@
 {
   "dependencies": {
     "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@fontsource/noto-naskh-arabic": "^5.3.1",
+    "@fontsource/noto-sans-bengali": "^5.3.1",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/noto-sans-jp": "^5.3.2",
+    "@fontsource/noto-sans-sc": "^5.3.2",
+    "@fontsource/noto-sans-telugu": "^5.3.1",
+    "@fontsource/noto-serif-devanagari": "^5.3.1",
     "@fontsource/source-serif-4": "^5.3.1",
     "@stripe/react-stripe-js": "4.0.2",
     "@supabase/supabase-js": "2.57.4",
@@ -39,7 +46,7 @@
   "name": "react",
   "private": true,
   "scripts": {
-    "build": "vite build && node scripts/social-pages.mjs && node scripts/prerender.mjs",
+    "build": "node scripts/build-languages.mjs && node scripts/social-pages.mjs && node scripts/prerender.mjs",
     "dev": "vite",
     "preview": "vite preview",
     "cms:config": "node scripts/cms-config.mjs",

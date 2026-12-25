@@ -88,7 +88,7 @@ function LazyImage({
         </div>
 
         {/* Zoom icon */}
-        <div className="absolute top-3 right-3 w-9 h-9 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-100 scale-75">
+        <div className="absolute top-3 end-3 w-9 h-9 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-100 scale-75">
           <i className="ri-zoom-in-line w-5 h-5 flex items-center justify-center text-gray-800"></i>
         </div>
       </div>

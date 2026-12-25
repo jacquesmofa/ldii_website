@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { submitFormToInbox } from '@/lib/web3forms';
 import copy from '../../content/pages/contact.json';
+import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/pages/contact.json (editable in the website editors).
 
 export default function ContactPage() {
@@ -216,7 +217,7 @@ export default function ContactPage() {
                   id="subject"
                   name="subject"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent pr-8 text-sm"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent pe-8 text-sm"
                 >
                   <option value="">{copy.getInTouchForm.option}</option>
                   <option value="general">{copy.getInTouchForm.option2}</option>
@@ -247,7 +248,7 @@ export default function ContactPage() {
                   disabled={busyForm === 'General Contact Form'}
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors cursor-pointer whitespace-nowrap disabled:opacity-60"
                 >
-                  {busyForm === 'General Contact Form' ? 'Sending...' : 'Send Message'}
+                  {busyForm === 'General Contact Form' ? ui.forms.sending : ui.forms.sendMessage}
                 </button>
               </div>
               {status && status.form === 'General Contact Form' && (
@@ -278,7 +279,7 @@ export default function ContactPage() {
                   <div className="flex items-center mb-3">
                     <h3 className="text-xl font-bold text-gray-900">{office.location}</h3>
                     {index === 0 && (
-                      <span className="ml-3 bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-semibold">{copy.officeLocations.label}</span>
+                      <span className="ms-3 bg-green-100 text-green-800 px-2 py-1 rounded-full text-xs font-semibold">{copy.officeLocations.label}</span>
                     )}
                   </div>
                   <p className="text-green-600 font-medium mb-4">{office.type}</p>
@@ -420,7 +421,7 @@ export default function ContactPage() {
                   id="inquiryType"
                   name="inquiryType"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pr-8 text-sm"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pe-8 text-sm"
                 >
                   <option value="">{copy.mediaInquiriesForm.option}</option>
                   <option value="interview">{copy.mediaInquiriesForm.option2}</option>
@@ -450,7 +451,7 @@ export default function ContactPage() {
                   disabled={busyForm === 'Media Inquiry Form'}
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors cursor-pointer whitespace-nowrap disabled:opacity-60"
                 >
-                  {busyForm === 'Media Inquiry Form' ? 'Sending...' : 'Submit Inquiry'}
+                  {busyForm === 'Media Inquiry Form' ? ui.forms.sending : ui.forms.submitInquiry}
                 </button>
               </div>
               {status && status.form === 'Media Inquiry Form' && (
@@ -535,7 +536,7 @@ export default function ContactPage() {
                   id="partnershipType"
                   name="partnershipType"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pr-8 text-sm"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500 pe-8 text-sm"
                 >
                   <option value="">{copy.partnershipsForm.option}</option>
                   <option value="government">{copy.partnershipsForm.option2}</option>
@@ -566,7 +567,7 @@ export default function ContactPage() {
                   disabled={busyForm === 'Partnership Form'}
                   className="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-colors cursor-pointer whitespace-nowrap disabled:opacity-60"
                 >
-                  {busyForm === 'Partnership Form' ? 'Sending...' : 'Submit Proposal'}
+                  {busyForm === 'Partnership Form' ? ui.forms.sending : ui.forms.submitProposal}
                 </button>
               </div>
               {status && status.form === 'Partnership Form' && (
