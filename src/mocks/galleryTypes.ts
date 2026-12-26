@@ -61,9 +61,15 @@ export interface GalleryEvent {
   videos: GalleryVideo[];  // Array of videos (empty array [] if none)
 }
 /** Same photo at a sensible size and format for the screen (smaller, faster, same look). */
-export const sized = (url: string, width: number): string =>
-  /res\.cloudinary\.com\/[^/]+\/image\/upload\/(?![a-z]{1,2}_)/.test(url)
-    ? url.replace('/image/upload/', `/image/upload/f_auto,q_auto,c_limit,w_${width}/`)
-    : width <= 900 && /^\/media\/ldii\/.+\.webp$/.test(url)
-      ? url.replace(/\.webp$/, '-sm.webp') // repo photos come in two sizes: x.webp (1600px) and x-sm.webp (640px)
-      : url;
+const SITE_BASE = __BASE_PATH__.replace(/\/+$/, '');
+export const sized = (url: string, width: number): string => {
+  if (/res\.cloudinary\.com\/[^/]+\/image\/upload\/(?![a-z]{1,2}_)/.test(url))
+    return url.replace('/image/upload/', `/image/upload/f_auto,q_auto,c_limit,w_${width}/`);
+  if (/^\/media\//.test(url)) {
+    // Repo photos (public/media/…) work under the site's base path too (the GitHub Pages copy lives at /ldii_website/).
+    // Repo gallery photos come in two sizes: x.webp (1600px) and x-sm.webp (640px).
+    const file = width <= 900 && /^\/media\/ldii\/.+\.webp$/.test(url) ? url.replace(/\.webp$/, '-sm.webp') : url;
+    return SITE_BASE + file;
+  }
+  return url;
+};

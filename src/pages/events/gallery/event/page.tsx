@@ -1,4 +1,5 @@
 
+import { sized } from '../../../../mocks/galleryTypes';
 import { useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { galleryEvents } from '../../../../mocks/galleryData';
@@ -84,7 +85,7 @@ export default function GalleryEventPage() {
       <section className="relative py-20 overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${event.images[0]?.url})` }}
+          style={{ backgroundImage: `url(${sized(event.images[0]?.url ?? '', 1800)})` }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A1E3D]/85 via-[#0A1E3D]/75 to-[#0A1E3D]/85"></div>
         <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center">

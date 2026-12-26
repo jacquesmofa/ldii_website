@@ -24,7 +24,7 @@ interface MediaProviderProps {
 
 export function MediaProvider({
   children,
-  manifestUrl = '/media/site-assets.json'
+  manifestUrl = `${__BASE_PATH__.replace(/\/+$/, '')}/media/site-assets.json`
 }: MediaProviderProps) {
   const [assets, setAssets] = useState<MediaAssets>(defaultAssets);
   const [loading, setLoading] = useState<boolean>(true);
