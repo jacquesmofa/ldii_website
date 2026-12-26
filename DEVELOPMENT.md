@@ -75,3 +75,18 @@ Connects African missions, ministries and chambers of mines with Northern Ontari
 - An album in `src/content/gallery.json` can have `story` (list of paragraphs), shown above its photos. First use: `first-nations-partners-dinner-sudbury-2026` (also the newest post in `news-posts.json`). Text is the president's press write-up (5 Dec 2026): 24 November 2026, Toronto. Four photos only, by his request. The web address keeps "sudbury" so shared links keep working.
 - A post whose `link` starts with `/` opens on the site, not in a new tab.
 - A news post can carry `photos` (list of {src, alt}, Cloudinary links), shown as a row under the summary. Clicking the main photo or a small one opens the full-screen viewer (same as the gallery), never a new tab.
+
+## Languages (22): added 26 Dec 2026
+English plus 21 translations (Ethnologue 2025 top 20, plus Bulgarian and Swahili): zh hi es ar fr bn pt ru id ur de ja pcm arz mr vi te ha tr bg sw.
+- Addresses: English at `/…`, every other language at `/<code>/…` (e.g. `/fr/about`). The language menu (globe) keeps the visitor on the same page.
+- How it works: `scripts/build-languages.mjs` builds the site once per language. `scripts/vite-language.mjs` swaps every visitor text in
+  `src/content/**` for its translation from `translations/<code>.json` (a phrase book: English text → translation). Components never change.
+  Shared program files live in `out/assets/`; `social-pages.mjs` and `prerender.mjs` write every page in every language, with hreflang and one sitemap.
+- What is translated: `scripts/i18n-core.mjs` (`isTranslatable`). Links, emails, phones, icons, ids, dates are never translated. Names stay in Latin script.
+- Right-to-left: ar, arz, ur (`dir="rtl"`). Use start/end classes (`ms-`, `pe-`, `start-0`, `text-start`), never left/right, in new code.
+- Fonts: each language loads only its script's Noto font (`FONTS` in `vite-language.mjs`); Hausa uses Noto for ɓ ɗ ƙ.
+- Fixed words (buttons, "Sending…", countdown): `src/content/layout/ui.json`. Never hard-code visitor text in a component.
+- New or changed English text: the live-update workflow runs `scripts/translate-sync.mjs` first (MyMemory, free; or Azure/Google if a key secret is set),
+  adds the missing translations and saves them back to the repo. Existing translations are never overwritten, so a corrected translation
+  in `translations/<code>.json` stays. Nigerian Pidgin has no machine translation: new texts show in English until translated by hand.
+- First full translation (Dec 2026) was done by hand-checked AI translation in parts (`scripts/i18n-prepare.mjs`, `i18n-check.mjs`, `i18n-merge.mjs`).

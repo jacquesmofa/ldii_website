@@ -81,12 +81,12 @@ export default function Header() {
               <img src={LOGO} alt="" width={48} height={48} className="w-12 h-12 rounded-full flex-shrink-0" />
               <span className="min-w-0">
                 <span className="block font-display text-2xl font-bold leading-none text-ldii-navy tracking-tight">{copy.main.label}</span>
-                <span className="hidden sm:block text-[11px] leading-tight text-gray-600 mt-1 max-w-[230px]">{ORG.name}</span>
+                <span className="hidden sm:block lg:hidden xl:block text-[11px] leading-tight text-gray-600 mt-1 max-w-[230px]">{ORG.name}</span>
               </span>
             </Link>
 
             <nav className="hidden lg:flex items-center gap-1" aria-label={copy.main.ariaLabel}>
-              {NAV.map((g) =>
+              {NAV.map((g, gi) =>
                 g.items ? (
                   <div
                     key={g.title}
@@ -96,7 +96,7 @@ export default function Header() {
                   >
                     <button
                       type="button"
-                      className={`relative flex items-center gap-1 px-3 h-[72px] text-[15px] font-medium transition-colors after:absolute after:start-3 after:end-3 after:bottom-0 after:h-[3px] after:bg-tech-teal-600 after:origin-left after:transition-transform after:duration-300 ${
+                      className={`relative flex items-center gap-1 px-2.5 xl:px-3 h-[72px] text-[14px] xl:text-[15px] whitespace-nowrap font-medium transition-colors after:absolute after:start-3 after:end-3 after:bottom-0 after:h-[3px] after:bg-tech-teal-600 after:origin-left after:transition-transform after:duration-300 ${
                         isActive(g) ? 'text-tech-teal-800 after:scale-x-100' : 'text-gray-800 hover:text-tech-teal-800 after:scale-x-0 hover:after:scale-x-100'
                       }`}
                       aria-expanded={openGroup === g.title}
@@ -106,7 +106,7 @@ export default function Header() {
                       <i className="ri-arrow-down-s-line" aria-hidden="true" />
                     </button>
                     <div
-                      className={`absolute start-0 top-full w-80 transition ${
+                      className={`absolute ${gi >= NAV.length - 2 ? 'end-0' : 'start-0'} top-full w-80 transition ${
                         openGroup === g.title ? 'opacity-100 visible translate-y-0' : 'opacity-0 invisible -translate-y-1'
                       }`}
                     >
@@ -129,7 +129,7 @@ export default function Header() {
                     key={g.title}
                     to={g.href}
                     className={({ isActive: a }) =>
-                      `px-3 py-2 rounded-md text-[15px] font-medium transition-colors ${a ? 'text-tech-teal-800' : 'text-gray-800 hover:text-tech-teal-800'}`
+                      `px-2.5 xl:px-3 py-2 rounded-md text-[14px] xl:text-[15px] whitespace-nowrap font-medium transition-colors ${a ? 'text-tech-teal-800' : 'text-gray-800 hover:text-tech-teal-800'}`
                     }
                   >
                     {g.title}
@@ -138,7 +138,7 @@ export default function Header() {
               )}
               <Link
                 to="/donate"
-                className="ms-3 inline-flex items-center gap-2 bg-ldii-navy text-white px-5 py-2.5 rounded-[3px] text-[15px] font-semibold hover:bg-tech-teal-800 transition-colors"
+                className="ms-3 inline-flex items-center gap-2 whitespace-nowrap bg-ldii-navy text-white px-4 xl:px-5 py-2.5 rounded-[3px] text-[15px] font-semibold hover:bg-tech-teal-800 transition-colors"
               >
                 <i className="ri-heart-3-line" aria-hidden="true" />{copy.main.text}</Link>
             </nav>

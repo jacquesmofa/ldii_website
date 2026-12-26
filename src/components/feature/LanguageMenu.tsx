@@ -66,14 +66,12 @@ export default function LanguageMenu({ variant }: { variant: 'bar' | 'compact' }
                 <a
                   href={hrefIn(l.code, pathname, search, hash)}
                   hrefLang={l.htmlLang}
-                  lang={l.htmlLang}
-                  dir={l.dir}
                   aria-current={current ? 'true' : undefined}
                   className={`flex items-start justify-between gap-2 rounded-[3px] px-3 py-2.5 ${current ? 'bg-ldii-mist' : 'hover:bg-ldii-mist'}`}
                 >
                   <span className="min-w-0">
-                    <span className={`block text-[15px] leading-tight ${current ? 'font-semibold text-tech-teal-800' : 'font-medium text-ldii-navy'}`}>{l.name}</span>
-                    <span className="block text-xs text-gray-600 mt-0.5" lang="en" dir="ltr">{l.english}</span>
+                    <span lang={l.htmlLang} dir={l.dir} className={`block text-start text-[15px] leading-tight ${current ? 'font-semibold text-tech-teal-800' : 'font-medium text-ldii-navy'}`}>{l.name}</span>
+                    <span className="block text-start text-xs text-gray-600 mt-0.5" lang="en">{l.english}</span>
                   </span>
                   {current && <i className="ri-check-line text-tech-teal-800 mt-0.5" aria-hidden="true" />}
                 </a>

@@ -58,9 +58,10 @@
 
 /* Quiet anti-spam guard field used by the enquiry and subscription forms */
 .form-guard {
+  /* Clipped in place (not pushed 9999px aside), so right-to-left pages get no sideways scroll. */
   position: absolute;
-  left: -9999px;
-  top: auto;
+  inset-inline-start: 0;
+  clip-path: inset(50%);
   width: 1px;
   height: 1px;
   overflow: hidden;

@@ -19,7 +19,7 @@ export default function Breadcrumbs() {
             <li key={c.path} className="flex items-center gap-2">
               {i > 0 && <i className="ri-arrow-right-s-line text-gray-400" aria-hidden="true" />}
               {linkable ? (
-                <Link to={c.path} className="hover:text-tech-teal-800 link-line">{c.name}</Link>
+                <Link to={REDIRECTS[c.path] || c.path} className="hover:text-tech-teal-800 link-line">{c.name}</Link>
               ) : (
                 <span className={last ? 'font-semibold text-ldii-navy' : ''} aria-current={last ? 'page' : undefined}>{c.name}</span>
               )}
