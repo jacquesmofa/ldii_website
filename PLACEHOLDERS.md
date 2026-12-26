@@ -96,3 +96,7 @@ Open:
 - **Left out of the fruit-tree album:** two group photos in front of "Maasai Mara University" (Kenya), which does not match "Eastern Uganda" (`…11.19.55_10_pc9kbc`, `…11.19.56_omvrlv`); a duplicate of the 2020 signature board; and the CCAEA logo (not an event photo). Add back with the right album once confirmed.
 - **Food summit location**: shown as "East Africa". Confirm the city and country.
 - The three albums are in the gallery only; they are not in the Past Events list because that list needs a date.
+
+## Photo removed because the file no longer exists (26 Dec 2026)
+- Gallery, album "2nd International Post-COVID-19 Conference": "Speaker at the 2nd International Post-COVID-19 Conference · Brampton, September 2025"
+  (`crop2026_speaker_mpjaow.jpg` on Cloudinary returns "not found"). Re-upload the photo to Cloudinary and add it back to the album to restore it.
