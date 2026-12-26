@@ -8,7 +8,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { OTHER_LANGS, bookPath, readBook, translationsDir } from './i18n-core.mjs';
+import { OTHER_LANGS, bookPath, englishTexts, readBook, translationsDir } from './i18n-core.mjs';
 
 const work = path.join(translationsDir, 'work');
 const source = JSON.parse(fs.readFileSync(path.join(work, 'source.json'), 'utf8'));
@@ -29,8 +29,11 @@ for (const l of OTHER_LANGS) {
     book[u.en] = lead + t.trim() + tail;
     n++;
   }
+  // Small additions translated after the parts were cut (translations/work/extras.json: { english: { code: text } }).
+  const extrasFile = path.join(work, 'extras.json');
+  if (fs.existsSync(extrasFile)) for (const [en, byLang] of Object.entries(JSON.parse(fs.readFileSync(extrasFile, 'utf8')))) if (byLang[l.code]) book[en] = byLang[l.code];
   // Same order as the English pages, so a person correcting a translation finds things in page order.
-  const order = new Map(source.map((u, i) => [u.en, i]));
+  const order = new Map([...englishTexts().keys()].map((t, i) => [t, i]));
   const sorted = Object.fromEntries(Object.entries(book).sort((a, b) => (order.get(a[0]) ?? 1e9) - (order.get(b[0]) ?? 1e9)));
   fs.writeFileSync(bookPath(l.code), JSON.stringify(sorted, null, 1) + '\n');
   console.log(`${l.code.padEnd(4)} ${n}/${source.length} texts`);

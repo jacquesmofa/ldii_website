@@ -53,7 +53,7 @@ export function isTranslatable(key, value) {
   if (/^[\w.+-]+@[\w-]+\.[\w.-]+$/.test(v)) return false; // email
   if (/^\+?[\d\s().-]{7,}$/.test(v)) return false; // phone
   if (/^\d{4}-\d{2}(-\d{2})?([T ][\d:.]+Z?)?$/.test(v)) return false; // ISO date
-  if (/^[a-z0-9_]+(?:[-_][a-z0-9]+)*$/.test(v)) return false; // id / slug / sentinel such as "all"
+  if (v === value && /^[a-z0-9_]+(?:[-_][a-z0-9]+)*$/.test(v)) return false; // id / slug / sentinel such as "all" (a word with spaces around it is text: " collections")
   if (/^[A-Z0-9]{2,5}$/.test(v)) return false; // short codes: PDF, LDII, IGAD (names stay)
   if (/\.(jpe?g|png|webp|gif|svg|pdf|mp4|m3u8)(\?|$)/i.test(v)) return false;
   if (MACHINE_KEYS.has(key)) return false;
