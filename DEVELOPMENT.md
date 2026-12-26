@@ -90,3 +90,9 @@ English plus 21 translations (Ethnologue 2025 top 20, plus Bulgarian and Swahili
   adds the missing translations and saves them back to the repo. Existing translations are never overwritten, so a corrected translation
   in `translations/<code>.json` stays. Nigerian Pidgin has no machine translation: new texts show in English until translated by hand.
 - First full translation (Dec 2026) was done by hand-checked AI translation in parts (`scripts/i18n-prepare.mjs`, `i18n-check.mjs`, `i18n-merge.mjs`).
+
+## Repo photos from the OTTAWA TRIP archive (26 Dec 2026)
+- 129 edited photos from Jacques' archive (F:\OTTAWA TRIP) live in `public/media/ldii/gallery/<album>/` as `ldii-NNN.webp` (1600px) + `ldii-NNN-sm.webp` (640px). `sized()` in `src/mocks/galleryTypes.ts` serves the `-sm` file for grid previews.
+- Added to albums: 2nd Post-COVID Conference (+76), Diplomatic Missions & Partner Meetings (+23). New albums: `ottawa-visit-july-2025`, `brampton-board-of-trade-2025`, `brampton-city-hall-2025`.
+- Edits: white balance (hotel-light yellow reduced, some warmth kept), brighten-only exposure, light contrast and sharpening. Jacques' own edited files (TREATED PICCSS LDII) were only resized.
+- New photos for an album: same two sizes, same folder pattern, then add `{url, title, width, height}` entries in `gallery.json`.

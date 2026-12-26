@@ -100,3 +100,8 @@ Open:
 ## Photo removed because the file no longer exists (26 Dec 2026)
 - Gallery, album "2nd International Post-COVID-19 Conference": "Speaker at the 2nd International Post-COVID-19 Conference · Brampton, September 2025"
   (`crop2026_speaker_mpjaow.jpg` on Cloudinary returns "not found"). Re-upload the photo to Cloudinary and add it back to the album to restore it.
+
+## Photo captions to confirm (26 Dec 2026)
+- Embassy and mission photos (Ottawa, July 2025; "Diplomatic Missions & Partner Meetings") say "a diplomatic mission" / "an embassy": confirm which countries so captions can name them.
+- `brampton-city-hall-2025`: name of the May 2025 event at Brampton City Hall (outdoor ceremony with a podium and flag pole).
+- One photo of an outdoor community event (August 2025, conference planning album): confirm the event.

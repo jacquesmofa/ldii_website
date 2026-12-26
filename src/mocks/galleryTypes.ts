@@ -64,4 +64,6 @@ export interface GalleryEvent {
 export const sized = (url: string, width: number): string =>
   /res\.cloudinary\.com\/[^/]+\/image\/upload\/(?![a-z]{1,2}_)/.test(url)
     ? url.replace('/image/upload/', `/image/upload/f_auto,q_auto,c_limit,w_${width}/`)
-    : url;
+    : width <= 900 && /^\/media\/ldii\/.+\.webp$/.test(url)
+      ? url.replace(/\.webp$/, '-sm.webp') // repo photos come in two sizes: x.webp (1600px) and x-sm.webp (640px)
+      : url;
