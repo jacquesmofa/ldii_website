@@ -27,7 +27,6 @@ export default function AboutPage() {
           <aside className="lg:col-span-5 space-y-6">
             <figure>
               <img src={photo(PHOTOS.opening.id, 900, 640)} alt={PHOTOS.opening.alt} loading="lazy" className="w-full rounded-3xl aspect-[45/32] object-cover" />
-              <figcaption className="mt-2 text-sm text-gray-600">{PHOTOS.opening.alt}.</figcaption>
             </figure>
             <div className="rounded-3xl bg-ldii-mist p-8">
               <h2 className="font-display text-2xl font-semibold text-ldii-navy">{copy.main.heading}</h2>

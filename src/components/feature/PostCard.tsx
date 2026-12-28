@@ -98,7 +98,7 @@ export default function PostCard({ post, wide = false, defaultOpen = false }: { 
         </div>
       </div>
       {viewer !== null && viewerImages.length > 0 && (
-        <Lightbox images={viewerImages} currentIndex={viewer} onClose={() => setViewer(null)} onNavigate={setViewer} />
+        <Lightbox title={post.title} images={viewerImages} currentIndex={viewer} onClose={() => setViewer(null)} onNavigate={setViewer} />
       )}
     </article>
   );

@@ -1,9 +1,11 @@
-import { useState, useEffect, useCallback, useRef } from 'react';
+import { useState, useEffect, useCallback } from 'react';
 import { sized } from '../../../../mocks/galleryTypes';
 import type { GalleryImage } from '../../../../mocks/galleryData';
 import ui from '@/content/layout/ui.json';
 
 interface LightboxProps {
+  /** The event's title, shown under the photo. */
+  title?: string;
   images: GalleryImage[];
   currentIndex: number;
   onClose: () => void;
@@ -23,7 +25,7 @@ interface LightboxProps {
  *   • Prev/Next arrow buttons on screen
  *   • Counter showing current position
  *   • Loading spinner while image loads
- *   • Auto-hiding caption (shows for 4s, then fades out — hover to reveal)
+ *   • The event's title and a counter (no label per photo)
  *
  * You don't need to edit this file. The gallery page controls it via props.
  * ============================================================================
@@ -33,29 +35,9 @@ export default function Lightbox({
   currentIndex,
   onClose,
   onNavigate,
+  title,
 }: LightboxProps) {
   const [loaded, setLoaded] = useState(false);
-
-  /** captionVisible controls whether the bottom caption is visible */
-  const [captionVisible, setCaptionVisible] = useState(true);
-
-  /** Timer ref for the auto-hide caption feature */
-  const captionTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
-
-  /** ── Auto-hide caption after 4 seconds ── */
-  const resetCaptionTimer = useCallback(() => {
-    setCaptionVisible(true);
-    if (captionTimerRef.current) clearTimeout(captionTimerRef.current);
-    captionTimerRef.current = setTimeout(() => setCaptionVisible(false), 4000);
-  }, []);
-
-  // Reset timer when lightbox first opens or image changes
-  useEffect(() => {
-    resetCaptionTimer();
-    return () => {
-      if (captionTimerRef.current) clearTimeout(captionTimerRef.current);
-    };
-  }, [currentIndex, resetCaptionTimer]);
 
   // Navigate to the previous image (with wrap‑around)
   const handlePrev = useCallback(() => {
@@ -175,26 +157,11 @@ export default function Lightbox({
           />
         </div>
 
-        {/*
-          Caption — auto-hides after 4 seconds via the captionTimerRef.
-          Hovering over the image area re-shows it (handled by the onMouseEnter
-          on the outer container below).
-        */}
-        <div
-          className="mt-4 text-center transition-all duration-500"
-          onMouseEnter={resetCaptionTimer}
-          style={{
-            opacity: captionVisible ? 1 : 0,
-            transform: captionVisible ? 'translateY(0)' : 'translateY(8px)',
-            pointerEvents: captionVisible ? 'auto' : 'none',
-          }}
-        >
-          <h3 className="text-white font-semibold text-lg leading-snug">{image.title}</h3>
-          {/* Hint text for user about the hover interaction */}
-          <p className="text-white/40 text-xs mt-2">
-            Hover image to reveal title · {currentIndex + 1} / {images.length}
-          </p>
-        </div>
+        {/* No label per photo: the event's title says what the pictures are about. */}
+        <p className="mt-4 text-center text-white/60 text-sm">
+          {title && <span className="text-white font-semibold">{title} · </span>}
+          {currentIndex + 1} / {images.length}
+        </p>
       </div>
     </div>
   );

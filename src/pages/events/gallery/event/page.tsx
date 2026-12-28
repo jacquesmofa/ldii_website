@@ -285,6 +285,7 @@ export default function GalleryEventPage() {
       {/* Lightbox */}
       {lightboxIndex !== null && (
         <Lightbox
+          title={event.shortTitle || event.title}
           images={event.images}
           currentIndex={lightboxIndex}
           onClose={() => setLightboxIndex(null)}

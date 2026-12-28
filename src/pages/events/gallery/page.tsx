@@ -55,10 +55,6 @@ const GalleryPage = () => {
   const [activeCategory, setActiveCategory] = useState<string>(galleryEvents[0]?.slug ?? '');
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState(0);
-  const [showGridTitles, setShowGridTitles] = useState(true);
-  const [showLightboxCaption, setShowLightboxCaption] = useState(true);
-  const [hoveredId, setHoveredId] = useState<string | null>(null);
-  const captionTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const gridRef = useRef<HTMLDivElement>(null);
 
   /* ─── FILTERED IMAGES for current category view ─── */
@@ -69,10 +65,7 @@ const GalleryPage = () => {
   const enterCategory = useCallback((catId: string) => {
     setActiveCategory(catId);
     setViewMode('category');
-    setShowGridTitles(true);
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    const timer = setTimeout(() => setShowGridTitles(false), 4000);
-    return () => clearTimeout(timer);
   }, []);
 
   /* ─── SWITCH BACK TO OVERVIEW LANDING ─── */
@@ -81,25 +74,6 @@ const GalleryPage = () => {
     setLightboxOpen(false);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
-
-  /* ─── AUTO-HIDE grid titles after 4 seconds ─── */
-  useEffect(() => {
-    if (viewMode !== 'category') return;
-    setShowGridTitles(true);
-    const timer = setTimeout(() => setShowGridTitles(false), 4000);
-    return () => clearTimeout(timer);
-  }, [viewMode, activeCategory]);
-
-  /* ─── AUTO-HIDE lightbox caption after 4 seconds ─── */
-  useEffect(() => {
-    if (!lightboxOpen) return;
-    setShowLightboxCaption(true);
-    if (captionTimerRef.current) clearTimeout(captionTimerRef.current);
-    captionTimerRef.current = setTimeout(() => setShowLightboxCaption(false), 4000);
-    return () => {
-      if (captionTimerRef.current) clearTimeout(captionTimerRef.current);
-    };
-  }, [lightboxOpen, lightboxIndex]);
 
   /* ─── KEYBOARD NAVIGATION (lightbox) ─── */
   useEffect(() => {
@@ -138,12 +112,6 @@ const GalleryPage = () => {
 
   const goPrev = () => {
     setLightboxIndex(prev => (prev - 1 + categoryImages.length) % categoryImages.length);
-  };
-
-  const resetCaptionTimer = () => {
-    setShowLightboxCaption(true);
-    if (captionTimerRef.current) clearTimeout(captionTimerRef.current);
-    captionTimerRef.current = setTimeout(() => setShowLightboxCaption(false), 4000);
   };
 
   const selectedItem = categoryImages[lightboxIndex];
@@ -312,9 +280,6 @@ const GalleryPage = () => {
                               className="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105"
                             />
                             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-                            <div className="absolute bottom-0 start-0 end-0 p-3 translate-y-2 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500">
-                              <p className="text-white font-semibold text-sm truncate">{item.title}</p>
-                            </div>
                           </div>
                         </motion.div>
                       ))}
@@ -399,16 +364,9 @@ const GalleryPage = () => {
               <span className="text-sm text-white/60 font-medium">
                 {lightboxIndex + 1} <span className="text-white/30">/</span> {categoryImages.length}
               </span>
-              <span className="hidden sm:inline text-sm text-white/40">{selectedItem.title}</span>
+              <span className="hidden sm:inline text-sm text-white/40">{categoryName}</span>
             </div>
             <div className="flex items-center gap-2">
-              <button
-                onClick={(e) => { e.stopPropagation(); setShowLightboxCaption(p => !p); }}
-                className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors cursor-pointer"
-                title={copy.topBar.title}
-              >
-                <i className={`${showLightboxCaption ? 'ri-chat-off-line' : 'ri-chat-1-line'} text-lg w-5 h-5 flex items-center justify-center`}></i>
-              </button>
               <button
                 onClick={(e) => { e.stopPropagation(); closeLightbox(); }}
                 className="w-10 h-10 flex items-center justify-center rounded-full bg-white/10 hover:bg-white/20 transition-colors cursor-pointer"
@@ -421,7 +379,6 @@ const GalleryPage = () => {
           {/* Image area with click zones */}
           <div
             className="flex-1 flex items-center justify-center px-4 md:px-16 relative overflow-hidden"
-            onMouseMove={resetCaptionTimer}
           >
             {/* Left click zone */}
             <div
@@ -465,19 +422,7 @@ const GalleryPage = () => {
               <i className="ri-arrow-right-s-line text-2xl md:text-3xl w-6 h-6 flex items-center justify-center"></i>
             </button>
           </div>
-
-          {/* Caption — auto-fades after 4 seconds */}
-          <div
-            className={`shrink-0 px-6 py-5 text-center transition-opacity duration-700 ${
-              showLightboxCaption ? 'opacity-100' : 'opacity-0'
-            }`}
-          >
-            <h3 className="text-lg md:text-xl font-bold text-white mb-1">{selectedItem.title}</h3>
-            <p className="text-sm text-gray-400 max-w-2xl mx-auto leading-relaxed">{selectedItem.description}</p>
-            <p className="text-xs text-green-500 mt-2 font-medium uppercase tracking-wider">
-              {categoryName}
-            </p>
-          </div>
+          <div className="shrink-0 py-4" aria-hidden="true" />
         </div>
       )}
     </div>
