@@ -10,3 +10,7 @@ Options -Indexes
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
 </IfModule>
+# Nothing in this folder may ever run as a program
+<FilesMatch "\.(php|php[0-9]|phtml|cgi|pl)$">
+  Require all denied
+</FilesMatch>
