@@ -96,3 +96,7 @@ English plus 21 translations (Ethnologue 2025 top 20, plus Bulgarian and Swahili
 - Added to albums: 2nd Post-COVID Conference (+76), Diplomatic Missions & Partner Meetings (+23). New albums: `ottawa-visit-july-2025`, `brampton-board-of-trade-2025`, `brampton-city-hall-2025`.
 - Edits: white balance (hotel-light yellow reduced, some warmth kept), brighten-only exposure, light contrast and sharpening. Jacques' own edited files (TREATED PICCSS LDII) were only resized.
 - New photos for an album: same two sizes, same folder pattern, then add `{url, title, width, height}` entries in `gallery.json`.
+
+## Photos refused by the server (29 Dec 2026)
+- `public/media/.htaccess` held a template "hotlink protection" for `yourdomain.com`: every photo in `/media/` answered 403 when a page asked for it, although it opened when typed in the address bar. Replaced by a file without that rule. Never add hotlink protection here.
+- To check photos, test them from a page of the live site, not only by opening their address.
