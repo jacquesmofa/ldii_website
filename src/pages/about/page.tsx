@@ -106,7 +106,7 @@ export default function AboutPage() {
               <li className="flex gap-3"><i className="ri-mail-line text-tech-teal-800 mt-0.5" aria-hidden="true" /><a href={`mailto:${ORG.email}`} className="hover:text-ldii-navy">{ORG.email}</a></li>
             </ul>
           </div>
-          <img src={photo('WhatsApp_Image_2026-10-19_at_10.53.33_iqycrq', 900, 600)} alt={copy.main.imageAlt} loading="lazy" className="w-full rounded-3xl aspect-[3/2] object-cover" />
+          <img src={photo('/media/photos/whatsapp-image-2026-10-19-at-10-53-33-iqycrq.webp', 900, 600)} alt={copy.main.imageAlt} loading="lazy" className="w-full rounded-3xl aspect-[3/2] object-cover" />
         </div>
       </section>
     </>

@@ -12,7 +12,7 @@ export default function PastEventsPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
           style={{
-            backgroundImage: `url(https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1920,h_800,q_auto,f_auto/WhatsApp_Image_2026-05-25_at_3.59.39_PM_k4yy3g.jpg)`
+            backgroundImage: `url(/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-k4yy3g-1920x800.webp)`
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A1E3D]/80 via-[#0A1E3D]/70 to-[#0A1E3D]/80"></div>
@@ -189,7 +189,7 @@ export default function PastEventsPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
           style={{
-            backgroundImage: `url(https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1920,h_800,q_auto,f_auto/WhatsApp_Image_2026-05-25_at_3.59.39_PM_k4yy3g.jpg)`
+            backgroundImage: `url(/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-k4yy3g-1920x800.webp)`
           }}
         />
         <div className="absolute inset-0 bg-[#0A1E3D]/80"></div>

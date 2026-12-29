@@ -4,7 +4,7 @@
 # "Sign In with GitHub" runs on our own server: public/api/auth.php + callback.php.
 # "Sign In Using Access Token": fine-grained token for jacquesmofa/ldii_website (Contents: read and write).
 site_url: "https://ldiinitiatives.org"
-logo_url: "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_160,h_160,q_auto,f_auto/v1781702619/Circular_LDII_bewv0j.png"
+logo_url: "/media/brand/circular-ldii-bewv0j-192.png"
 backend:
   name: "github"
   repo: "jacquesmofa/ldii_website"
@@ -388,7 +388,7 @@ collections:
                   - name: "src"
                     label: "Video file address (.mp4)"
                     required: false
-                    widget: "image"
+                    widget: "string"
       - name: "partners"
         label: "Partners"
         file: "src/content/partners.json"

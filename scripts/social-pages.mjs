@@ -54,7 +54,10 @@ function seoFor(lang) {
 
 const esc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 // Editor uploads are saved as /media/uploads/x.jpg: share pictures must be full addresses.
-const abs = (u) => (u && !/^https?:\/\//.test(u) ? `${siteUrl}/${u.replace(/^\/+/, '')}` : u);
+// Photos of this repository have a 1200 x 630 copy for share previews: public/media/share/<same name>.jpg
+const share = (u) => (u && /^\/media\/photos\/.+\.webp$/.test(u) ? u.replace('/media/photos/', '/media/share/').replace(/\.webp$/, '.jpg') : u);
+const abs = (v) => { const u = share(v); return absolute(u); };
+const absolute = (u) => (u && !/^https?:\/\//.test(u) ? `${siteUrl}/${u.replace(/^\/+/, '')}` : u);
 const urlFor = (p, code = 'en') => `${siteUrl}${prefix(code)}${p === '/' ? '/' : '/' + p.replace(/^\/+|\/+$/g, '')}`;
 const imgType = (u) => (/\.png($|\?)|f_png/.test(u) ? 'image/png' : /\.webp($|\?)|f_webp/.test(u) ? 'image/webp' : 'image/jpeg');
 

@@ -66,7 +66,7 @@ export default function PartnersPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
           style={{
-            backgroundImage: `url(https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1920,h_800,q_auto,f_auto/untitled-6585_1_cnqwkm.jpg)`
+            backgroundImage: `url(/media/photos/untitled-6585-1-cnqwkm-1920x800.webp)`
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A1E3D]/80 via-[#0A1E3D]/70 to-[#0A1E3D]/80"></div>

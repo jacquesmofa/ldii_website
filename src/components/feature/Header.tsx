@@ -7,7 +7,7 @@ import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/layout/header.json (editable in the website editors).
 
 // Logo: LDII's own file on Cloudinary. Replace with the green "LDII" wordmark once it is supplied (see PLACEHOLDERS.md).
-const LOGO = 'https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_160,h_160,q_auto,f_auto/v1781702619/Circular_LDII_bewv0j.png';
+const LOGO = '/media/photos/circular-ldii-bewv0j-160x160.webp';
 
 type Item = { title: string; href: string; note?: string };
 type Group = { title: string; href: string; items?: Item[] };

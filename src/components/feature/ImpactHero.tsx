@@ -3,7 +3,7 @@ import copy from '../../content/pages/impact.json';
 // Text, images and links: src/content/pages/impact.json (editable in the website editors).
 
 const HERO_PHOTO =
-  'https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1920,h_800,q_auto,f_auto/General_aiu2gv.jpg';
+  '/media/photos/general-aiu2gv-1920x800.webp';
 
 /** Navy hero with a real LDII photograph, shared by the Impact pages. */
 export function ImpactHero({ title, children, photo = HERO_PHOTO }: { title: string; children?: ReactNode; photo?: string }) {

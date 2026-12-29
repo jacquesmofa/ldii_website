@@ -152,7 +152,7 @@ function TwoProgrammes() {
       text: copy.twoAreas.local.text,
       href: '/local-programmes',
       cta: copy.twoAreas.local.cta,
-      img: photo('Brampton_counci_kryhsj', 1100, 760),
+      img: photo('/media/photos/brampton-counci-kryhsj.webp', 1100, 760),
       alt: PHOTOS.brampton.alt,
     },
     {

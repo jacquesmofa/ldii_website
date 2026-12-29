@@ -16,19 +16,19 @@
   ],
   "icons": [
     {
-      "src": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_192,h_192,f_png,q_auto/v1781702619/Circular_LDII_bewv0j.png",
+      "src": "/media/brand/circular-ldii-bewv0j-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_512,h_512,f_png,q_auto/v1781702619/Circular_LDII_bewv0j.png",
+      "src": "/media/brand/circular-ldii-bewv0j-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://res.cloudinary.com/dzppzxpad/image/upload/c_pad,w_512,h_512,b_white,f_png,q_auto/v1781702619/Circular_LDII_bewv0j.png",
+      "src": "/media/brand/circular-ldii-bewv0j-512-pad-white.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

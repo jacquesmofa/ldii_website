@@ -7,7 +7,7 @@ import copy from '../../content/layout/footer.json';
 import ui from '@/content/layout/ui.json';
 // Text, images and links: src/content/layout/footer.json (editable in the website editors).
 
-const LOGO = 'https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_160,h_160,q_auto,f_auto/v1781702619/Circular_LDII_bewv0j.png';
+const LOGO = '/media/photos/circular-ldii-bewv0j-160x160.webp';
 
 export default function Footer() {
   const [sending, setSending] = useState(false);

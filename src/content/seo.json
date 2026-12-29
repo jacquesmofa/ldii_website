@@ -2,7 +2,7 @@
   "site": {
     "name": "Livelihood Development International Initiatives (LDII)",
     "url": "https://ldiinitiatives.org",
-    "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-05-25_at_3.59.39_PM_k4yy3g.jpg",
+    "image": "/media/share/whatsapp-image-2026-05-25-at-3-59-39-pm-k4yy3g-1200x630.jpg",
     "imageAlt": "Group photo, 1st International Post-COVID Conference, Toronto, July 2024",
     "locale": "en_CA"
   },
@@ -12,119 +12,119 @@
       "title": "LDII | Local Impact, Global Partnerships",
       "description": "LDII is a Canadian not-for-profit organization with a social enterprise, strengthening communities in Canada and building partnerships with the Global South.",
       "label": "Home",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-05-25_at_3.59.39_PM_k4yy3g.jpg"
+      "image": "/media/share/whatsapp-image-2026-05-25-at-3-59-39-pm-k4yy3g-1200x630.jpg"
     },
     {
       "path": "/about",
       "title": "About LDII | Canadian Not-for-Profit Organization",
       "description": "Who LDII is: a Canadian not-for-profit organization with a social enterprise that strengthens communities at home and builds practical partnerships across the Global North and South.",
       "label": "About",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-10-19_at_18.42.29oilk_dd4872.jpg"
+      "image": "/media/share/whatsapp-image-2026-10-19-at-18-42-29oilk-dd4872-1200x630.jpg"
     },
     {
       "path": "/about/who-we-are/president-profile",
       "title": "Ronald Lwabaayi, President | LDII",
       "description": "Ronald Lwabaayi, President of LDII: his background, his leadership and the partnership approach that shapes LDII’s local and international work.",
       "label": "Our President",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/president_LDII_xjy7xj.jpg"
+      "image": "/media/share/president-ldii-xjy7xj-1200x630.jpg"
     },
     {
       "path": "/international-focus",
       "title": "International Focus | LDII Global North–South",
       "description": "How LDII builds partnerships between Canada and the Global South: climate, mining, trade, health, food security and investment, grounded in shared benefit.",
       "label": "International Focus",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/untitled-6588_1_pr49ja.jpg"
+      "image": "/media/share/untitled-6588-1-pr49ja-1200x630.jpg"
     },
     {
       "path": "/local-programmes",
       "title": "Local Programmes in Canada | LDII",
       "description": "Newcomer settlement and housing, youth employment, youth safety, education and mental health, community partnerships and seniors’ wellbeing across Canada.",
       "label": "Local Programmes",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/Brampton_counci_kryhsj.jpg"
+      "image": "/media/share/brampton-counci-kryhsj-1200x630.jpg"
     },
     {
       "path": "/programs/mining-technology-exchange",
       "title": "Global South–Canada Mining & Technology Mission | LDII",
       "description": "Every June, delegations from across the Global South visit Greater Sudbury’s mining ecosystem and the Canadian Mining Expo in Timmins. Co-hosted by LDII.",
       "label": "Mining & Technology Mission",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-11-12_at_19.43.20_7_rimlmd.jpg"
+      "image": "/media/share/whatsapp-image-2026-11-12-at-19-43-20-7-rimlmd-1200x630.jpg"
     },
     {
       "path": "/impact",
       "title": "Our Impact | Conferences and Engagements | LDII",
       "description": "The conferences, delegations and diplomatic engagements LDII has delivered between Africa and Canada, each documented with real photographs.",
       "label": "Our Impact",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/General_aiu2gv.jpg"
+      "image": "/media/share/general-aiu2gv-1200x630.jpg"
     },
     {
       "path": "/events",
       "title": "Events | LDII Conferences and Delegations",
       "description": "Upcoming and past LDII events: the International Post-COVID conferences, diplomatic engagements and the annual Global South mining mission to Sudbury.",
       "label": "Events",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/General_aiu2gv.jpg"
+      "image": "/media/share/general-aiu2gv-1200x630.jpg"
     },
     {
       "path": "/events/upcoming",
       "title": "Upcoming Events | LDII",
       "description": "What LDII is preparing next, including the annual Global South mining mission to Greater Sudbury and Timmins (first week of June 2027).",
       "label": "Upcoming Events",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-11-12_at_19.43.20_7_rimlmd.jpg"
+      "image": "/media/share/whatsapp-image-2026-11-12-at-19-43-20-7-rimlmd-1200x630.jpg"
     },
     {
       "path": "/events/past",
       "title": "Past Events | LDII",
       "description": "Past LDII events, from the 2023 COVID-19 remembrance parade to the Post-COVID conferences in Toronto and Brampton and 2026 diplomatic engagements.",
       "label": "Past Events",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-05-25_at_3.59.39_PM_k4yy3g.jpg"
+      "image": "/media/share/whatsapp-image-2026-05-25-at-3-59-39-pm-k4yy3g-1200x630.jpg"
     },
     {
       "path": "/events/news",
       "title": "News & Media | LDII",
       "description": "News about LDII from IGAD, the African Union Sixth Region Global and the High Commission of Kenya, plus the story of Toronto’s COVID-19 remembrance parade.",
       "label": "News & Media",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-10-19_at_18.38.57_9_qa73aa.jpg"
+      "image": "/media/share/whatsapp-image-2026-10-19-at-18-38-57-9-qa73aa-1200x630.jpg"
     },
     {
       "path": "/events/press-releases",
       "title": "Press Releases | LDII",
       "description": "Official LDII press releases on the International Post-COVID conferences and the organisation’s programme of engagements, with media contact details.",
       "label": "Press Releases",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/General_aiu2gv.jpg"
+      "image": "/media/share/general-aiu2gv-1200x630.jpg"
     },
     {
       "path": "/events/gallery",
       "title": "Gallery | LDII in Pictures",
       "description": "Photo and video albums from LDII conferences, delegations and diplomatic engagements in Toronto, Brampton, Greater Sudbury and beyond.",
       "label": "Gallery",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/untitled-6588_1_pr49ja.jpg"
+      "image": "/media/share/untitled-6588-1-pr49ja-1200x630.jpg"
     },
     {
       "path": "/partners",
       "title": "Partner With LDII",
       "description": "Universities, governments, businesses and community organisations: explore how to partner with LDII, and meet the organisations behind our engagements.",
       "label": "Partner With Us",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/Brampton_Board_of_Trade_noll70.jpg"
+      "image": "/media/share/brampton-board-of-trade-noll70-1200x630.jpg"
     },
     {
       "path": "/donate",
       "title": "Donate to LDII",
       "description": "Support LDII’s conferences, exchanges and community programmes for youth, newcomers, families and seniors in Canada and internationally.",
       "label": "Donate",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-11-12_at_19.43.17_k9kxst.jpg"
+      "image": "/media/share/whatsapp-image-2026-11-12-at-19-43-17-k9kxst-1200x630.jpg"
     },
     {
       "path": "/contact",
       "title": "Contact LDII | Toronto Headquarters",
       "description": "Contact LDII at 3701 Chesswood Drive, Unit 315, Toronto, by email at admin@ldiinitiatives.org or by phone at +1 647 656 3026.",
       "label": "Contact",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-10-19_at_10.53.33_iqycrq.jpg"
+      "image": "/media/share/whatsapp-image-2026-10-19-at-10-53-33-iqycrq-1200x630.jpg"
     },
     {
       "path": "/contact/media-inquiries",
       "title": "Media Inquiries | LDII",
       "description": "Press and media contact for LDII: interviews, photographs and information about our conferences, delegations and community programmes.",
       "label": "Media Inquiries",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-10-19_at_18.38.57_11_t5syke.jpg"
+      "image": "/media/share/whatsapp-image-2026-10-19-at-18-38-57-11-t5syke-1200x630.jpg"
     },
     {
       "path": "/privacy-policy",
@@ -161,77 +161,77 @@
       "title": "1st International Post-COVID Conference | LDII",
       "description": "Photographs from 1st International Post-COVID Conference, an LDII engagement. Open the album to browse every photo full size.",
       "label": "1st International Post-COVID Conference",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-05-25_at_4.02.47_PM_blxfxa.jpg"
+      "image": "/media/share/whatsapp-image-2026-05-25-at-4-02-47-pm-blxfxa-1200x630.jpg"
     },
     {
       "path": "/events/gallery/2nd-international-post-covid-conference-brampton-2025",
       "title": "2nd International Post-COVID-19 Conference | LDII",
       "description": "Photographs from 2nd International Post-COVID-19 Conference, an LDII engagement. Open the album to browse every photo full size.",
       "label": "2nd International Post-COVID-19 Conference",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/2nd_Post_covid_cvdox1.jpg"
+      "image": "/media/share/2nd-post-covid-cvdox1-1200x630.jpg"
     },
     {
       "path": "/events/gallery/angola-diplomatic-engagement-2025",
       "title": "Angola Diplomatic Engagement, 2025 | LDII Gallery",
       "description": "Photos from LDII’s 2025 diplomatic engagement with representatives of Angola in Canada.",
       "label": "Angola Diplomatic Engagement",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/Angola_Diplomatic_Engagement_ypufxv.jpg"
+      "image": "/media/share/angola-diplomatic-engagement-ypufxv-1200x630.jpg"
     },
     {
       "path": "/events/gallery/conference-planning-behind-the-scenes",
       "title": "Diplomatic Missions & Partner Meetings | LDII Gallery",
       "description": "Working sessions with diplomatic missions and partner organisations in Ontario, including the Senegalese mission, July 2025.",
       "label": "Conference Planning & Behind the Scenes",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/PSX_20250726_005744_m8jl0j.jpg"
+      "image": "/media/share/psx-20250726-005744-m8jl0j-1200x630.jpg"
     },
     {
       "path": "/events/gallery/canada-south-africa-economic-outlook-2026",
       "title": "Canada–South Africa Economic Outlook, Nov 2026 | LDII Gallery",
       "description": "Photos from the Canada and South Africa economic outlook session, November 2026: trade opportunity and the road to market access.",
       "label": "Canada and South Africa: Economic Outlook, Trade Opportunity and the Road to Market Access",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/untitled-6585_1_cnqwkm.jpg"
+      "image": "/media/share/untitled-6585-1-cnqwkm-1200x630.jpg"
     },
     {
       "path": "/events/gallery/diplomatic-engagements-partnerships",
       "title": "Diplomatic Engagements | LDII Gallery",
       "description": "Photos of LDII meetings with diplomatic missions and delegations in Canada, including the High Commissions of Kenya and South Africa.",
       "label": "Diplomatic Engagements & Strategic Partnerships",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/HE_Ambassador_OF_KENYA_slpwkj.jpg"
+      "image": "/media/share/he-ambassador-of-kenya-slpwkj-1200x630.jpg"
     },
     {
       "path": "/events/gallery/first-nations-partners-dinner-sudbury-2026",
       "title": "First Nations and Diplomatic Partners Dinner, Toronto | LDII",
       "description": "LDII co-hosted Wahnapitae First Nation, Atikameksheng Anishnawbek, Technica Mining and the consulates of South Africa and Angola in Toronto on 24 November 2026.",
       "label": "First Nations and Diplomatic Partners Dinner",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1796441836/WhatsApp_Image_2026-12-04_at_22.29.53_2_f0luaq.jpg"
+      "image": "/media/share/whatsapp-image-2026-12-04-at-22-29-53-2-f0luaq-1200x630.jpg"
     },
     {
       "path": "/events/gallery/greater-sudbury-mining-ecosystem-2026",
       "title": "Greater Sudbury Mining Ecosystem, Nov 2026 | LDII Gallery",
       "description": "Photographs from Trip to the Mining Capital of Canada: the Greater Sudbury Mining Ecosystem, an LDII engagement. Open the album to browse every photo full size.",
       "label": "Trip to the Mining Capital of Canada: the Greater Sudbury Mining Ecosystem",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/WhatsApp_Image_2026-11-12_at_19.43.21_oegqfu.jpg"
+      "image": "/media/share/whatsapp-image-2026-11-12-at-19-43-21-oegqfu-1200x630.jpg"
     },
     {
       "path": "/events/gallery/brampton-mayor-sankofa-royale-awards-2025",
       "title": "With the Mayor of Brampton, Sankofa Royale Awards 2025 | LDII",
       "description": "LDII at the Sankofa Royale Awards ceremony 2025 with the Mayor of Brampton, Patrick Brown, and CAWAP CEO Rev. Irine Ashu.",
       "label": "With the Mayor of Brampton",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1795398381/VIKI8551_Custom_lenru0.jpg"
+      "image": "/media/share/viki8551-custom-lenru0-1200x630.jpg"
     },
     {
       "path": "/events/gallery/food-security-summit-ccaea",
       "title": "Food Security Summit with CCAEA | LDII Gallery",
       "description": "The Food Security Summit, in partnership with Climate Change Action East Africa, launching the Food Security Project in Global South countries.",
       "label": "Food Security Summit",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1795393142/WhatsApp_Image_2026-11-15_at_11.19.53_6_qxkoli.jpg"
+      "image": "/media/share/whatsapp-image-2026-11-15-at-11-19-53-6-qxkoli-1200x630.jpg"
     },
     {
       "path": "/events/gallery/fruit-tree-planting-eastern-uganda",
       "title": "Fruit Tree Planting in Eastern Uganda | LDII Gallery",
       "description": "Planting fruit trees with school children in Eastern Uganda, with Climate Change Action East Africa, the Institute of Bankers and Stanbic Bank Uganda.",
       "label": "Fruit Tree Planting",
-      "image": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1200,h_630,q_auto:good,f_jpg/v1795393397/WhatsApp_Image_2026-11-15_at_11.19.55_5_dtuktp.jpg"
+      "image": "/media/share/whatsapp-image-2026-11-15-at-11-19-55-5-dtuktp-1200x630.jpg"
     }
   ]
 }

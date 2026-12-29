@@ -12,6 +12,7 @@ import newsPostsRaw from './news-posts.json';
 import miningMissionRaw from './mining-mission.json';
 
 import { normalize } from './normalize';
+import { sized } from '@/mocks/galleryTypes';
 
 const site = normalize(siteRaw);
 const about = normalize(aboutRaw);
@@ -28,6 +29,8 @@ const CLOUD = 'https://res.cloudinary.com/dzppzxpad/image/upload/';
  */
 export const photo = (src: string, w = 1200, h?: number, gravity = 'auto') => {
   if (!src) return '';
+  // Photos kept in this repository: small copy up to 900 px, full copy above.
+  if (src.startsWith('/media/')) return sized(src, w);
   const id = src.startsWith(CLOUD) ? src.slice(CLOUD.length) : src;
   if (/^(https?:)?\/\//.test(id) || id.startsWith('/')) return id;
   return `${CLOUD}${h ? `c_fill,g_${gravity},w_${w},h_${h}` : `c_limit,w_${w}`},q_auto,f_auto/${id}`;

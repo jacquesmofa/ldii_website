@@ -12,7 +12,7 @@ export default function PressReleasesPage() {
         <div 
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
           style={{
-            backgroundImage: `url(https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1920,h_800,q_auto,f_auto/WhatsApp_Image_2026-10-19_at_18.38.57_6_y08aaz.jpg)`
+            backgroundImage: `url(/media/photos/whatsapp-image-2026-10-19-at-18-38-57-6-y08aaz-1920x800.webp)`
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A1E3D]/80 via-[#0A1E3D]/70 to-[#0A1E3D]/80"></div>

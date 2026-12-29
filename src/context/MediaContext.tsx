@@ -6,10 +6,10 @@ const MediaContext = createContext<MediaContextType | undefined>(undefined);
 // Default fallback assets (current hard‑coded values)
 const defaultAssets: MediaAssets = {
   branding: {
-    logo_main: 'https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1781702619/Circular_LDII_bewv0j.png',
-    logo_white: 'https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1781702619/Circular_LDII_bewv0j.png',
-    favicon: 'https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_192,h_192,f_png,q_auto/v1781702619/Circular_LDII_bewv0j.png',
-    apple_touch_icon: 'https://res.cloudinary.com/dzppzxpad/image/upload/c_pad,w_180,h_180,b_white,f_png,q_auto/v1781702619/Circular_LDII_bewv0j.png'
+    logo_main: '/media/photos/circular-ldii-bewv0j.webp',
+    logo_white: '/media/photos/circular-ldii-bewv0j.webp',
+    favicon: '/media/brand/circular-ldii-bewv0j-192.png',
+    apple_touch_icon: '/media/brand/circular-ldii-bewv0j-180-pad-white.png'
   },
   documents: {},
   // Fixed syntax error – provide a valid empty object as the default value

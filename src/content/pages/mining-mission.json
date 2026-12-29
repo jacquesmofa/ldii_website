@@ -159,7 +159,7 @@
     }
   ],
   "hero": {
-    "backgroundImage": "https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_auto,w_1920,h_800,q_auto,f_auto/WhatsApp_Image_2026-11-12_at_19.43.21_oegqfu.jpg",
+    "backgroundImage": "/media/photos/whatsapp-image-2026-11-12-at-19-43-21-oegqfu-1920x800.webp",
     "label": "The Annual Global South Mining Mission to Greater Sudbury · First week of June 2027",
     "title": "Global South–Canada Mining & Technology Transfer Mission",
     "text": "Every June, government and industry delegations from across the Global South come to Greater Sudbury, home to one of the world’s leading mining ecosystems. Over several days, delegates tour working mines and visit equipment and service suppliers, technology developers and research institutions. They meet the people behind them."
@@ -175,11 +175,11 @@
   },
   "deliveryPartners": {
     "url": "https://www.thrivetours.ca/",
-    "image": "https://res.cloudinary.com/dzppzxpad/image/upload/f_auto,q_auto,w_360/v1792410688/logo-2026_thrive_tours_kbecbo.webp",
+    "image": "/media/photos/logo-2026-thrive-tours-kbecbo.webp",
     "imageAlt": "Thrive Tours logo",
     "label": "Co-host",
     "text": "An Indigenous-led experiential tourism and education company based at Batchewana First Nation. Thrive Tours designs and hosts experiential programmes for universities, international groups and visiting delegations, and brings the First Nations relationships and treaty knowledge at the heart of responsible mining in Northern Ontario.",
-    "image2": "https://res.cloudinary.com/dzppzxpad/image/upload/q_auto/f_auto/v1781702619/Circular_LDII_bewv0j.png",
+    "image2": "/media/photos/circular-ldii-bewv0j.webp",
     "imageAlt2": "LDII logo",
     "label2": "Co-host",
     "text2": "A Canadian not-for-profit organization with a social enterprise that facilitates technology transfer from the Global North to the Global South. LDII works directly with diplomatic missions of Global South countries, ministries responsible for mining, and chambers of mines to build practical, lasting partnerships."

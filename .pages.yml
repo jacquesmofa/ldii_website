@@ -297,7 +297,7 @@ content:
                 type: "image"
               - name: "src"
                 label: "Video file address (.mp4)"
-                type: "image"
+                type: "string"
   - name: "partners"
     label: "Partners"
     type: "file"

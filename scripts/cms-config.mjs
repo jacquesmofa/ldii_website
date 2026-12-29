@@ -156,7 +156,7 @@ const sveltiaYml =
   header('Sveltia CMS at https://ldiinitiatives.org/admin/ — editor for people with a GitHub account.\n# "Sign In with GitHub" runs on our own server: public/api/auth.php + callback.php.\n# "Sign In Using Access Token": fine-grained token for jacquesmofa/ldii_website (Contents: read and write).') +
   yaml({
     site_url: 'https://ldiinitiatives.org',
-    logo_url: 'https://res.cloudinary.com/dzppzxpad/image/upload/c_fill,g_center,w_160,h_160,q_auto,f_auto/v1781702619/Circular_LDII_bewv0j.png',
+    logo_url: '/media/brand/circular-ldii-bewv0j-192.png',
     backend: { name: 'github', repo: 'jacquesmofa/ldii_website', branch: 'main', base_url: 'https://ldiinitiatives.org', auth_endpoint: 'api/auth.php' },
     media_folder: 'public/media/uploads',
     public_folder: '/media/uploads',

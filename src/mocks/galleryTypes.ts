@@ -4,39 +4,16 @@
  * src/mocks/galleryTypes.ts
  * ============================================================================
  *
- * This file contains the TypeScript type definitions (interfaces) and the
- * Cloudinary URL helper function used across ALL gallery event files.
- *
- * YOU DO NOT NEED TO MODIFY THIS FILE when adding new images or events.
- * Just use the 'cld()' helper in your event files.
+ * Types of the gallery albums, and the picture sizing helper.
+ * Photos live in this repository: public/media/photos/ and public/media/ldii/ (x.webp + x-sm.webp).
  * ============================================================================
  */
-
-// ============================================================
-// HELPER FUNCTION: Build Cloudinary Image URLs
-// ============================================================
-// Every image URL follows this pattern:
-// https://res.cloudinary.com/dzppzxpad/image/upload/[public_id].jpg
-//
-// When you upload a new image to Cloudinary, find its "Public ID" in the
-// Cloudinary dashboard and pass it to this function.
-// The .jpg extension is added automatically.
-//
-// EXAMPLE:
-//   cld('my_photo_name')  →  'https://res.cloudinary.com/dzppzxpad/image/upload/my_photo_name.jpg'
-//
-// For PNG images, add the format:
-//   cld('my_logo', 'png')  →  'https://res.cloudinary.com/dzppzxpad/image/upload/my_logo.png'
-// ============================================================
-export const cld = (publicId: string, format: string = 'jpg') =>
-  `https://res.cloudinary.com/dzppzxpad/image/upload/${publicId}.${format}`;
-
 
 // ============================================================
 // INTERFACES (Type definitions - do not modify)
 // ============================================================
 export interface GalleryImage {
-  url: string;      // Full Cloudinary image URL
+  url: string;      // /media/photos/x.webp, or a full address
   title: string;    // Caption shown below the photo and in lightbox
   width: number;    // Width ratio for masonry grid layout
   height: number;   // Height ratio for masonry grid layout
@@ -44,8 +21,8 @@ export interface GalleryImage {
 
 export interface GalleryVideo {
   title: string;      // Video caption
-  thumbnail: string; // Video thumbnail URL (also from Cloudinary)
-  src?: string;      // The video file (Cloudinary .mp4). Without it only the thumbnail shows.
+  thumbnail: string; // Video thumbnail URL 
+  src?: string;      // The video file (/media/video/x.mp4). Without it only the thumbnail shows.
 }
 
 export interface GalleryEvent {
@@ -68,7 +45,7 @@ export const sized = (url: string, width: number): string => {
   if (/^\/media\//.test(url)) {
     // Repo photos (public/media/…) work under the site's base path too (the GitHub Pages copy lives at /ldii_website/).
     // Repo gallery photos come in two sizes: x.webp (1600px) and x-sm.webp (640px).
-    const file = width <= 900 && /^\/media\/ldii\/.+\.webp$/.test(url) ? url.replace(/\.webp$/, '-sm.webp') : url;
+    const file = width <= 900 && /^\/media\/(?:ldii|photos)\/.+\.webp$/.test(url) ? url.replace(/\.webp$/, '-sm.webp') : url;
     return SITE_BASE + file;
   }
   return url;

@@ -38,6 +38,8 @@ jobs:
           for f in $(find out -name '*.html' -not -path 'out/admin/*'); do sed -i 's#<head>#<head><meta name="robots" content="noindex, nofollow">#' "$f"; done
           cp out/index.html out/404.html
           rm -rf out/api out/admin out/.htaccess
+          # Pictures written directly in the pages live under /ldii_website/ on this copy
+          grep -rlE '/media/(photos|brand|share|video)/' out --include='*.js' --include='*.css' --include='*.html' | xargs -r sed -i -E "s#([\"'\`(])/media/(photos|brand|share|video)/#\1/ldii_website/media/\2/#g"
           touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v4
         with:
