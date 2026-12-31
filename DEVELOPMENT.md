@@ -97,6 +97,7 @@ English plus 21 translations (Ethnologue 2025 top 20, plus Bulgarian and Swahili
 - Edits: white balance (hotel-light yellow reduced, some warmth kept), brighten-only exposure, light contrast and sharpening. Jacques' own edited files (TREATED PICCSS LDII) were only resized.
 - Gallery page (31 Dec 2026, owner's decision): `/events/gallery` is a regular grid of equal 4:3 tiles in full rows (8 or 4 per album, "+N" on the last); every tile opens the album page, where all photos stand in masonry at their own shape. Swipe, arrows and keys in the viewer.
 - Diplomatic Engagements holds one part per country (`groups` in `gallery.json`; each photo has `group` and `caption`, e.g. "Kenyan Diplomatic Engagement"). It is the only album with captions on the photos. New country: add it to `groups`, give its photos the same `group`, and add the country and caption to `translations/*.json`. Countries come from the flags, coats of arms and signs in the photos or from the owner, never from a person's looks. The old Angola album address redirects to `#angola`.
+- Camera originals: Jacques' computer, `Desktop/Websites/LDII photos` (New folder = RAW and JPG by visit; "web ready" = compressed copies). `ldii-140` to `ldii-190` came from there on 31 Dec 2026.
 - No photo twice: a copy is removed and the clearest one kept. First photo of an album = its cover; `focus` moves the visible part of a tile (posters).
 - New photos for an album: same two sizes, same folder pattern, then add `{url, title, width, height}` entries in `gallery.json`.
 

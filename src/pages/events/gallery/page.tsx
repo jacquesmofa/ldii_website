@@ -6,7 +6,7 @@ import copy from '../../../content/pages/gallery.json';
 // Text, images and links: src/content/pages/gallery.json. Albums and photos: src/content/gallery.json.
 
 /**
- * GALLERY PAGE: every album is a row of equal tiles in full lines (4 or 8 photos), so the page
+ * GALLERY PAGE: every album is a row of equal tiles in full lines (4 or 8 photos, or as many full lines as an album in parts needs), so the page
  * reads as one regular grid whatever the shape of the photos. A tile, the title or "View All"
  * opens the album at /events/gallery/<slug>, where all its photos stand in masonry at their own shape.
  */
@@ -17,7 +17,8 @@ const total = albums.reduce((n, e) => n + e.images.length, 0);
 const preview = (e: GalleryEvent): GalleryImage[] => {
   const first = (e.groups || []).map((g) => e.images.find((i) => i.group === g.id)).filter((i): i is GalleryImage => Boolean(i));
   const photos = [...first, ...e.images.filter((i) => !first.includes(i))];
-  return photos.slice(0, photos.length >= 8 ? 8 : 4);
+  const lines = first.length > 4 ? Math.ceil(first.length / 4) : photos.length >= 8 ? 2 : 1;
+  return photos.slice(0, lines * 4);
 };
 
 const GalleryPage = () => (
@@ -79,10 +80,10 @@ const GalleryPage = () => (
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                     style={{ objectPosition: p.focus || (p.height > p.width ? '50% 22%' : '50% 40%') }}
                   />
-                  {p.caption && (
+                  {p.caption && !(more > 0 && i === photos.length - 1 && i >= (e.groups?.length ?? 0)) && (
                     <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0A1E3D] via-[#0A1E3D]/75 to-transparent px-3 pb-2.5 pt-10 text-[13px] md:text-sm font-semibold leading-snug text-white">{p.caption}</span>
                   )}
-                  {!p.caption && more > 0 && i === photos.length - 1 && (
+                  {more > 0 && i === photos.length - 1 && i >= (e.groups?.length ?? 0) && (
                     <span className="absolute inset-0 flex items-center justify-center bg-[#0A1E3D]/60 text-2xl md:text-3xl font-bold text-white" aria-hidden="true">+{more}</span>
                   )}
                 </Link>
