@@ -159,6 +159,10 @@ export const FIELD_HINTS = {
   year: { label: 'Year' },
   width: { label: 'Shape: width', description: 'Landscape 1200 × 900, portrait 900 × 1200. Leave empty for landscape.' },
   height: { label: 'Shape: height' },
+  caption: { label: 'Caption on the photo', description: 'Only for photos that need one, e.g. Kenyan Diplomatic Engagement.' },
+  group: { label: 'Part of the album', description: 'The id of one of the parts of this album, e.g. kenya.' },
+  groups: { label: 'Parts of the album (one per country)' },
+  focus: { label: 'Part of the photo to keep visible in the equal tiles', description: 'e.g. 50% 57%. Leave empty for normal photos.' },
   // partners
   name: { label: 'Name' },
   role: { label: 'Role' },

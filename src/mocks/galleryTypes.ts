@@ -14,9 +14,12 @@
 // ============================================================
 export interface GalleryImage {
   url: string;      // /media/photos/x.webp, or a full address
-  title: string;    // Caption shown below the photo and in lightbox
+  title: string;    // Description for screen readers and Google
   width: number;    // Width ratio for masonry grid layout
   height: number;   // Height ratio for masonry grid layout
+  caption?: string; // Shown on the photo (Diplomatic Engagements: "Kenyan Diplomatic Engagement")
+  group?: string;   // The part of the album it belongs to: an id of the album's `groups`
+  focus?: string;   // Which part stays visible in the equal tiles of the gallery page, e.g. "50% 57%"
 }
 
 export interface GalleryVideo {
@@ -34,6 +37,7 @@ export interface GalleryEvent {
   location: string;    // City, Country
   description: string;
   story?: string[];   // Optional story paragraphs shown above the photos
+  groups?: { id: string; name: string }[]; // Parts of the album, in order (one per country)
   images: GalleryImage[];  // Array of all photos for this event
   videos: GalleryVideo[];  // Array of videos (empty array [] if none)
 }

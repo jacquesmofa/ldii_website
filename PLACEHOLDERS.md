@@ -105,3 +105,7 @@ Open:
 - Embassy and mission photos (Ottawa, July 2025; "Diplomatic Missions & Partner Meetings") say "a diplomatic mission" / "an embassy": confirm which countries so captions can name them.
 - `brampton-city-hall-2025`: name of the May 2025 event at Brampton City Hall (outdoor ceremony with a podium and flag pole).
 - One photo of an outdoor community event (August 2025, conference planning album): confirm the event.
+
+## Diplomatic photos to place (31 Dec 2026)
+- Which country, or stay where they are: the Hilton meeting with the Uganda flag on screen (Missions & Meetings), the delegation outdoors and the embassy building (Ottawa Visit), the seated office meeting, the handshake in a lobby, the two photos with the conference banners (Missions & Meetings).
+- Burkina Faso and DR Congo: no photo found yet.

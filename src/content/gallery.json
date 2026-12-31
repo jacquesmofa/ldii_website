@@ -244,38 +244,38 @@
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-19-5-i97tym.webp",
           "title": "Looking at mining equipment",
-          "width": 1152,
-          "height": 2048
+          "width": 900,
+          "height": 1600
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-19-1-wq2skj.webp",
           "title": "Meeting around the table",
-          "width": 2048,
-          "height": 1152
+          "width": 1600,
+          "height": 900
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-18-8-nnzhed.webp",
           "title": "Presentation of a gift",
-          "width": 2048,
-          "height": 1152
+          "width": 1600,
+          "height": 900
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-18-5-laqqn2.webp",
           "title": "Exchange of gifts outdoors",
-          "width": 2048,
-          "height": 1152
+          "width": 1600,
+          "height": 900
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-18-3-hj6x8u.webp",
           "title": "Group photo outdoors",
-          "width": 2048,
-          "height": 1152
+          "width": 1600,
+          "height": 900
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-17-k9kxst.webp",
           "title": "Delegates at a reception",
-          "width": 1152,
-          "height": 2048
+          "width": 900,
+          "height": 1600
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-17-2-pi4oqq.webp",
@@ -286,8 +286,8 @@
         {
           "url": "/media/photos/whatsapp-image-2026-11-12-at-19-43-17-1-keufdu.webp",
           "title": "Group photo at a dinner meeting",
-          "width": 2048,
-          "height": 1152
+          "width": 1600,
+          "height": 900
         }
       ],
       "videos": [
@@ -440,12 +440,6 @@
           "height": 466
         },
         {
-          "url": "/media/photos/untitled-6583-1-bcqzkn.webp",
-          "title": "Group photo of seminar participants",
-          "width": 1024,
-          "height": 466
-        },
-        {
           "url": "/media/photos/untitled-6590-1-dkwjna.webp",
           "title": "Delegates talking after the session",
           "width": 1024,
@@ -473,6 +467,500 @@
       "videos": []
     },
     {
+      "slug": "diplomatic-engagements-partnerships",
+      "title": "Diplomatic Engagements",
+      "shortTitle": "Diplomatic Engagements",
+      "year": "2024–2026",
+      "date": "2024–2026",
+      "location": "Canada & International",
+      "description": "LDII’s diplomatic engagements with Angola, Congo, Gabon, Kenya, Nigeria, Senegal, South Africa and Uganda, among other missions in Canada.",
+      "images": [
+        {
+          "url": "/media/photos/angola-diplomatic-engagement-3-y20i5v.webp",
+          "title": "Angolan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Angolan Diplomatic Engagement",
+          "group": "angola"
+        },
+        {
+          "url": "/media/photos/angola-diplomatic-engagement-ypufxv.webp",
+          "title": "Angolan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Angolan Diplomatic Engagement",
+          "group": "angola"
+        },
+        {
+          "url": "/media/photos/angola-diplomatic-engagement-2-jmvzbi.webp",
+          "title": "Angolan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Angolan Diplomatic Engagement",
+          "group": "angola"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-092.webp",
+          "title": "Congolese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1081,
+          "caption": "Congolese Diplomatic Engagement",
+          "group": "congo"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-093.webp",
+          "title": "Congolese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1094,
+          "caption": "Congolese Diplomatic Engagement",
+          "group": "congo"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-102.webp",
+          "title": "Congolese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Congolese Diplomatic Engagement",
+          "group": "congo"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-103.webp",
+          "title": "Congolese Diplomatic Engagement",
+          "width": 1067,
+          "height": 1600,
+          "caption": "Congolese Diplomatic Engagement",
+          "group": "congo"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-090.webp",
+          "title": "Gabonese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Gabonese Diplomatic Engagement",
+          "group": "gabon"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-091.webp",
+          "title": "Gabonese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1020,
+          "caption": "Gabonese Diplomatic Engagement",
+          "group": "gabon"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-089.webp",
+          "title": "Gabonese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1099,
+          "caption": "Gabonese Diplomatic Engagement",
+          "group": "gabon"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-105.webp",
+          "title": "Gabonese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Gabonese Diplomatic Engagement",
+          "group": "gabon"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-35-2-hfkaqv.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-52-07mnmb-pd2gbi.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 868,
+          "height": 1070,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-jp6zsm.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-6-h0apkr.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-3-capvso.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-6-w42eol.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-4-lflfjr.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-1-ihefg8.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-7-dfleyh.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-3-pl12xf.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-1-khmwog.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-2-ugpwhp.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-4-qqin8e.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 1600,
+          "height": 900,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-5-lsdqfd.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 901,
+          "height": 1600,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-2-ykaz0x.webp",
+          "title": "Kenyan Diplomatic Engagement",
+          "width": 901,
+          "height": 1600,
+          "caption": "Kenyan Diplomatic Engagement",
+          "group": "kenya"
+        },
+        {
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-122.webp",
+          "title": "Nigerian Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Nigerian Diplomatic Engagement",
+          "group": "nigeria"
+        },
+        {
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-123.webp",
+          "title": "Nigerian Diplomatic Engagement",
+          "width": 1067,
+          "height": 1600,
+          "caption": "Nigerian Diplomatic Engagement",
+          "group": "nigeria"
+        },
+        {
+          "url": "/media/photos/psx-20250726-041138-qirydd.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-035940-umksxu.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-042335-bpxbk9.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1217,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-041456-1-zconpt.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-042018-doox1t.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-088.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-042149-lqvmhm.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-041639-syxmy3.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-099.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-100.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-043430-cf2qwm.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1067,
+          "height": 1600,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-043944-xejquc.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1034,
+          "height": 1600,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-044621-1-cj2ur5.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-101.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-005744-m8jl0j.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-034738-fdedeu.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-034927-qjf4hu.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-098.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1067,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-035110-ggtre1.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 926,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/psx-20250726-035355-lkupcq.webp",
+          "title": "Senegalese Diplomatic Engagement",
+          "width": 1600,
+          "height": 1039,
+          "caption": "Senegalese Diplomatic Engagement",
+          "group": "senegal"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-48-54mnjb-w0hjti.webp",
+          "title": "South African Diplomatic Engagement",
+          "width": 1600,
+          "height": 1200,
+          "caption": "South African Diplomatic Engagement",
+          "group": "south-africa"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-48-54mkjn-knn9oc.webp",
+          "title": "South African Diplomatic Engagement",
+          "width": 1600,
+          "height": 1200,
+          "caption": "South African Diplomatic Engagement",
+          "group": "south-africa"
+        },
+        {
+          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-075.webp",
+          "title": "Ugandan Diplomatic Engagement",
+          "width": 1600,
+          "height": 950,
+          "caption": "Ugandan Diplomatic Engagement",
+          "group": "uganda"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-45-pm-fg3u3m.webp",
+          "title": "Ugandan Diplomatic Engagement",
+          "width": 1600,
+          "height": 1066,
+          "caption": "Ugandan Diplomatic Engagement",
+          "group": "uganda"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-46-pm-1-onfuyb.webp",
+          "title": "Ugandan Diplomatic Engagement",
+          "width": 1600,
+          "height": 1066,
+          "caption": "Ugandan Diplomatic Engagement",
+          "group": "uganda"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-45-pm-1-weatol.webp",
+          "title": "Ugandan Diplomatic Engagement",
+          "width": 1600,
+          "height": 1084,
+          "caption": "Ugandan Diplomatic Engagement",
+          "group": "uganda"
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-069.webp",
+          "title": "Ugandan Diplomatic Engagement",
+          "width": 1600,
+          "height": 1086,
+          "caption": "Ugandan Diplomatic Engagement",
+          "group": "uganda"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-46-pm-2-cduqgn.webp",
+          "title": "Ugandan Diplomatic Engagement",
+          "width": 1600,
+          "height": 1045,
+          "caption": "Ugandan Diplomatic Engagement",
+          "group": "uganda"
+        }
+      ],
+      "videos": [],
+      "groups": [
+        {
+          "id": "angola",
+          "name": "Angola"
+        },
+        {
+          "id": "congo",
+          "name": "Congo"
+        },
+        {
+          "id": "gabon",
+          "name": "Gabon"
+        },
+        {
+          "id": "kenya",
+          "name": "Kenya"
+        },
+        {
+          "id": "nigeria",
+          "name": "Nigeria"
+        },
+        {
+          "id": "senegal",
+          "name": "Senegal"
+        },
+        {
+          "id": "south-africa",
+          "name": "South Africa"
+        },
+        {
+          "id": "uganda",
+          "name": "Uganda"
+        }
+      ]
+    },
+    {
       "slug": "brampton-mayor-sankofa-royale-awards-2025",
       "title": "With the Mayor of Brampton at the Sankofa Royale Awards",
       "shortTitle": "Sankofa Royale Awards 2025",
@@ -484,74 +972,38 @@
         {
           "url": "/media/photos/viki8902-custom-zqgpfr.webp",
           "title": "An award presented on stage at the Sankofa Royale Awards ceremony 2025",
-          "width": 1667,
-          "height": 2500
-        },
-        {
-          "url": "/media/photos/viki8900-custom-rwnx3k.webp",
-          "title": "On stage at the Sankofa Royale Awards ceremony 2025",
-          "width": 1667,
-          "height": 2500
-        },
-        {
-          "url": "/media/photos/viki8551-custom-lenru0.webp",
-          "title": "With the Mayor of Brampton, Patrick Brown, and CAWAP CEO Rev. Irine Ashu at the Sankofa Royale Awards 2025",
-          "width": 1667,
-          "height": 2500
-        },
-        {
-          "url": "/media/photos/viki8553-1-custom-rkvh68.webp",
-          "title": "With the Mayor of Brampton, Patrick Brown, and CAWAP CEO Rev. Irine Ashu during the ceremony",
-          "width": 1667,
-          "height": 2500
+          "width": 1067,
+          "height": 1600
         },
         {
           "url": "/media/photos/viki8566-custom-kczfhx.webp",
           "title": "At the table with the Mayor of Brampton, Patrick Brown, during the gala dinner",
-          "width": 2500,
-          "height": 1667
+          "width": 1600,
+          "height": 1067
         },
         {
-          "url": "/media/photos/viki8898-custom-usztx3.webp",
-          "title": "An award presentation at the Sankofa Royale Awards ceremony",
-          "width": 1667,
-          "height": 2500
+          "url": "/media/photos/viki8551-custom-lenru0.webp",
+          "title": "With the Mayor of Brampton, Patrick Brown, and CAWAP CEO Rev. Irine Ashu at the Sankofa Royale Awards 2025",
+          "width": 1067,
+          "height": 1600
         },
         {
           "url": "/media/photos/viki8561-custom-icoc6r.webp",
           "title": "The Mayor of Brampton, Patrick Brown, in conversation at the gala dinner",
-          "width": 1667,
-          "height": 2500
-        }
-      ],
-      "videos": []
-    },
-    {
-      "slug": "angola-diplomatic-engagement-2025",
-      "title": "Angola Diplomatic Engagement",
-      "shortTitle": "Angola Engagement",
-      "year": "2025",
-      "date": "2025",
-      "location": "Canada",
-      "description": "A diplomatic engagement with representatives of Angola, strengthening ties between LDII, Angola and Canada.",
-      "images": [
-        {
-          "url": "/media/photos/angola-diplomatic-engagement-ypufxv.webp",
-          "title": "A handshake during the Angola diplomatic engagement",
-          "width": 2000,
-          "height": 1126
+          "width": 1067,
+          "height": 1600
         },
         {
-          "url": "/media/photos/angola-diplomatic-engagement-3-y20i5v.webp",
-          "title": "The delegation with Angolan officials",
-          "width": 2000,
-          "height": 1126
+          "url": "/media/photos/viki8898-custom-usztx3.webp",
+          "title": "An award presentation at the Sankofa Royale Awards ceremony",
+          "width": 1067,
+          "height": 1600
         },
         {
-          "url": "/media/photos/angola-diplomatic-engagement-2-jmvzbi.webp",
-          "title": "Group photo before the flags of Angola, the African Union and Canada",
-          "width": 2000,
-          "height": 1126
+          "url": "/media/photos/viki8900-custom-rwnx3k.webp",
+          "title": "On stage at the Sankofa Royale Awards ceremony 2025",
+          "width": 1067,
+          "height": 1600
         }
       ],
       "videos": []
@@ -565,442 +1017,437 @@
       "description": "Economic Damages from Global Shocks: Building Resilience for the Future. Partners, policymakers, researchers and community leaders gathered at the Pearson Convention Centre in Brampton to examine how global shocks affect trade, finance and industry, and to explore practical paths toward recovery and long-term resilience.",
       "images": [
         {
-          "url": "/media/photos/2nd-post-covid-cvdox1.webp",
-          "title": "Conference banner · 2nd International Post-COVID-19 Conference",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/conferencepstcovid25-qqjep8.webp",
-          "title": "Conference branding · Brampton, September 2025",
-          "width": 1200,
-          "height": 800
-        },
-        {
-          "url": "/media/photos/ldii-brampton-pckv6s.webp",
-          "title": "The venue · Pearson Convention Centre, Brampton",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/ldii-brampton-nyk3hf.webp",
-          "title": "The venue set up for the conference · Brampton, September 2025",
-          "width": 1200,
-          "height": 800
-        },
-        {
-          "url": "/media/photos/ldiibrampton-bxafjn.webp",
-          "title": "The conference hall · Pearson Convention Centre, Brampton",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/panel-discussion1-ujy3df.webp",
-          "title": "Panel session · Global Shocks, Global Resilience",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/panel-discussion2-mayull.webp",
-          "title": "Panel session · Global Shocks, Global Resilience",
-          "width": 1200,
-          "height": 900
+          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-067.webp",
+          "title": "Award recipients and delegates together",
+          "width": 1600,
+          "height": 670
         },
         {
           "url": "/media/photos/panel-discussion3-ffuxqz.webp",
           "title": "Panel session · Global Shocks, Global Resilience",
-          "width": 1200,
-          "height": 900
+          "width": 1600,
+          "height": 1068
         },
         {
-          "url": "/media/photos/panel-discussion4-cmyd4j.webp",
-          "title": "Panel session · Global Shocks, Global Resilience",
-          "width": 1200,
-          "height": 900
+          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-053.webp",
+          "title": "Award recipients on stage",
+          "width": 1600,
+          "height": 1067
         },
         {
-          "url": "/media/photos/panel-discussion5-qjab7t.webp",
-          "title": "Panel session · Global Shocks, Global Resilience",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/panel-1-nin4iu.webp",
-          "title": "Panel session · Global Shocks, Global Resilience",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/monica-linares-p7vo5j.webp",
-          "title": "Monica Linares at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/micheal-hhsp61.webp",
-          "title": "Michael, delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/micheal-2jpg-fd1wlk.webp",
-          "title": "Michael addressing the assembly",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/mudaba-1-gtkq47.webp",
-          "title": "Edward, delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/jai-paul-anvmov.webp",
-          "title": "Jai Paul at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/jai-paul-3-kxjcpf.webp",
-          "title": "Jai Paul on a panel · 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-victor-bkpass.webp",
-          "title": "Dr. Victor, keynote speaker",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-kirenga-oeug7l.webp",
-          "title": "Dr. Kirenga, speaker",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-lawrence-2-efn0yp.webp",
-          "title": "Dr. Lawrence · Research Presentation",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-lawrence-gkp6i7.webp",
-          "title": "Dr. Lawrence · Session Chair",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-jamila-zmh6d6.webp",
-          "title": "Dr. Jamila · Health Systems Expert",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-girum-n-dr-jamila-zhw977.webp",
-          "title": "Dr. Girum and Dr. Jamila · Joint Presentation",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/dr-girum4-riln3k.webp",
-          "title": "Dr. Girum · Key Insights",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-girum-ihz81w.webp",
-          "title": "Dr. Girum · Conference Delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-maryline-ypkufx.webp",
-          "title": "Dr. Maryline · International Health Expert",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-angium-yo3fki.webp",
-          "title": "Dr. Angium · Policy Discussion",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-angium-1-gfwz6z.webp",
-          "title": "Dr. Angium · Research Findings",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-angium-2-nc47vt.webp",
-          "title": "Dr. Angium · Q&A Session",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-angium-3-dzhtrr.webp",
-          "title": "Dr. Angium · Closing Remarks",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-fathia-hxtqia.webp",
-          "title": "Dr. Fathia · Community Health Expert",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/dr-fathia-2-jr3ctx.webp",
-          "title": "Dr. Fathia · Workshop Facilitator",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/don-zoo4oa.webp",
-          "title": "Don, delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/mami-kaya-wzm5aj.webp",
-          "title": "Mami Kaya, delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-16-26-00mnbvcx-vjgns5.webp",
-          "title": "2nd International Post-COVID Conference - list of speakers",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/he-ambassador-of-kenya-slpwkj.webp",
-          "title": "Kenya's High Commissioner to Canada at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/he-ambassador-of-kenya5-pfgzlv.webp",
-          "title": "Kenya's High Commissioner to Canada at the conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/he-ambassador-of-kenya-4jpg-ub2ull.webp",
-          "title": "Kenya High Commission delegation at the conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/mofa-1-dc7saf.webp",
-          "title": "Music and sound set-up at the conference",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-gc4ksu.webp",
-          "title": "Iftika, diplomatic delegate, arriving at the conference",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-2-ka6io7.webp",
-          "title": "Iftika in discussion at the conference",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-3-oix5fe.webp",
-          "title": "Iftika, diplomatic delegate, at the conference",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-4-izigrc.webp",
-          "title": "Iftika at the closing session",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/h-e-of-kenya-n-jai-paul-rvtdln.webp",
-          "title": "Kenya's High Commissioner to Canada with Jai Paul · Brampton, September 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/h-e-kenyan-a3-pkpitk.webp",
-          "title": "Kenya High Commission delegation, group photo · Brampton, September 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/h-e-kenyan-a-s49voa.webp",
-          "title": "Kenya High Commission delegation at the conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/brampton-counci-kryhsj.webp",
-          "title": "Brampton City Council · Official partnership",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/brampton-council-2-wnwcx5.webp",
-          "title": "Brampton City Council · Signing ceremony",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/brampton-council-3-zhgvl1.webp",
-          "title": "Brampton City Council · Award presentation",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/brampton-council-4-pz8w6d.webp",
-          "title": "Brampton City Council · Community leaders",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/brampton-board-of-trade-noll70.webp",
-          "title": "LDII and the Brampton Board of Trade · Brampton, Ontario",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/myr-brmpton-pop80q.webp",
-          "title": "Welcome address at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
+          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-055.webp",
+          "title": "Delegates hold the IGAD flag on stage",
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/president-ldii-xjy7xj.webp",
           "title": "Ronald Lwabaayi, President of LDII",
-          "width": 900,
-          "height": 1200
+          "width": 1600,
+          "height": 1044
         },
         {
-          "url": "/media/photos/lwabaayi-profile-ovqlxd.webp",
-          "title": "Ronald Lwabaayi, President of LDII",
-          "width": 900,
-          "height": 1200
+          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-048.webp",
+          "title": "The Uganda stand",
+          "width": 1600,
+          "height": 1067
         },
         {
-          "url": "/media/photos/monica-gm6uwr.webp",
-          "title": "Monica Linares at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/jay-paul-maly0f.webp",
-          "title": "Jai Paul at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/participants2-omtkbj.webp",
-          "title": "Delegates at the conference",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/participants-umanzq.webp",
-          "title": "Participants at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/rev-rev-meeting-ky6y28.webp",
-          "title": "Faith leaders at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/ldii-website-pics-jt1vxz.webp",
-          "title": "LDII team at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1200,
-          "height": 900
+          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-066.webp",
+          "title": "Award recipients on stage",
+          "width": 1600,
+          "height": 872
         },
         {
           "url": "/media/photos/general-aiu2gv.webp",
           "title": "A full hall at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1400,
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-16-26-00mnbvcx-vjgns5.webp",
+          "title": "2nd International Post-COVID Conference - list of speakers",
+          "width": 1131,
+          "height": 1600,
+          "focus": "50% 0%"
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-3-nzl81v.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 942
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-1-dunz02.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 1066
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-g45oyq.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 1081
+        },
+        {
+          "url": "/media/photos/post-covid-2025-panel-a.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 900,
+          "height": 499
+        },
+        {
+          "url": "/media/photos/post-covid-2025-panel-b.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 900,
+          "height": 500
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-5-dcf0nl.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 900,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-4-guxe4k.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-3-tt6ugd.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 1167
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-2-mivwcp.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 1101
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-1-lbmamp.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 1141
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-2-vttrvw.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 1114
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-1-ghv5eo.webp",
+          "title": "2nd International Post-COVID-19 Conference",
+          "width": 1600,
+          "height": 795
+        },
+        {
+          "url": "/media/photos/conferencepstcovid25-qqjep8.webp",
+          "title": "Conference branding · Brampton, September 2025",
+          "width": 1600,
           "height": 900
+        },
+        {
+          "url": "/media/photos/ldii-brampton-pckv6s.webp",
+          "title": "The venue · Pearson Convention Centre, Brampton",
+          "width": 1600,
+          "height": 1499
+        },
+        {
+          "url": "/media/photos/panel-discussion1-ujy3df.webp",
+          "title": "Panel session · Global Shocks, Global Resilience",
+          "width": 1600,
+          "height": 875
+        },
+        {
+          "url": "/media/photos/panel-discussion2-mayull.webp",
+          "title": "Panel session · Global Shocks, Global Resilience",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/panel-discussion4-cmyd4j.webp",
+          "title": "Panel session · Global Shocks, Global Resilience",
+          "width": 1600,
+          "height": 733
+        },
+        {
+          "url": "/media/photos/panel-discussion5-qjab7t.webp",
+          "title": "Panel session · Global Shocks, Global Resilience",
+          "width": 1600,
+          "height": 759
+        },
+        {
+          "url": "/media/photos/panel-1-nin4iu.webp",
+          "title": "Panel session · Global Shocks, Global Resilience",
+          "width": 1600,
+          "height": 960
+        },
+        {
+          "url": "/media/photos/monica-linares-p7vo5j.webp",
+          "title": "Monica Linares at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
+          "width": 1068,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/micheal-hhsp61.webp",
+          "title": "Michael, delegate",
+          "width": 1600,
+          "height": 974
+        },
+        {
+          "url": "/media/photos/micheal-2jpg-fd1wlk.webp",
+          "title": "Michael addressing the assembly",
+          "width": 1070,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/mudaba-1-gtkq47.webp",
+          "title": "Edward, delegate",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/jai-paul-anvmov.webp",
+          "title": "Jai Paul at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
+          "width": 1068,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/jai-paul-3-kxjcpf.webp",
+          "title": "Jai Paul on a panel · 2nd International Post-COVID-19 Conference · Brampton, September 2025",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/dr-victor-bkpass.webp",
+          "title": "Dr. Victor, keynote speaker",
+          "width": 1068,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/dr-kirenga-oeug7l.webp",
+          "title": "Dr. Kirenga, speaker",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/dr-lawrence-2-efn0yp.webp",
+          "title": "Dr. Lawrence · Research Presentation",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/dr-lawrence-gkp6i7.webp",
+          "title": "Dr. Lawrence · Session Chair",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/dr-jamila-zmh6d6.webp",
+          "title": "Dr. Jamila · Health Systems Expert",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/dr-girum-n-dr-jamila-zhw977.webp",
+          "title": "Dr. Girum and Dr. Jamila · Joint Presentation",
+          "width": 1068,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/dr-girum4-riln3k.webp",
+          "title": "Dr. Girum · Key Insights",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/dr-girum-ihz81w.webp",
+          "title": "Dr. Girum · Conference Delegate",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/dr-maryline-ypkufx.webp",
+          "title": "Dr. Maryline · International Health Expert",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/dr-angium-yo3fki.webp",
+          "title": "Dr. Angium · Policy Discussion",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/dr-angium-1-gfwz6z.webp",
+          "title": "Dr. Angium · Research Findings",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/dr-angium-2-nc47vt.webp",
+          "title": "Dr. Angium · Q&A Session",
+          "width": 1600,
+          "height": 878
+        },
+        {
+          "url": "/media/photos/dr-angium-3-dzhtrr.webp",
+          "title": "Dr. Angium · Closing Remarks",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/dr-fathia-hxtqia.webp",
+          "title": "Dr. Fathia · Community Health Expert",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/dr-fathia-2-jr3ctx.webp",
+          "title": "Dr. Fathia · Workshop Facilitator",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/don-zoo4oa.webp",
+          "title": "Don, delegate",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/mami-kaya-wzm5aj.webp",
+          "title": "Mami Kaya, delegate",
+          "width": 1600,
+          "height": 1046
+        },
+        {
+          "url": "/media/photos/he-ambassador-of-kenya-slpwkj.webp",
+          "title": "Kenya's High Commissioner to Canada at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/he-ambassador-of-kenya-4jpg-ub2ull.webp",
+          "title": "Kenya High Commission delegation at the conference · Brampton, September 2025",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/iftika-gc4ksu.webp",
+          "title": "Iftika, diplomatic delegate, arriving at the conference",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/iftika-2-ka6io7.webp",
+          "title": "Iftika in discussion at the conference",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/iftika-3-oix5fe.webp",
+          "title": "Iftika, diplomatic delegate, at the conference",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/iftika-4-izigrc.webp",
+          "title": "Iftika at the closing session",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/h-e-of-kenya-n-jai-paul-rvtdln.webp",
+          "title": "Kenya's High Commissioner to Canada with Jai Paul · Brampton, September 2025",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/h-e-kenyan-a3-pkpitk.webp",
+          "title": "Kenya High Commission delegation, group photo · Brampton, September 2025",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/h-e-kenyan-a-s49voa.webp",
+          "title": "Kenya High Commission delegation at the conference · Brampton, September 2025",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/lwabaayi-profile-ovqlxd.webp",
+          "title": "Ronald Lwabaayi, President of LDII",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "url": "/media/photos/jay-paul-maly0f.webp",
+          "title": "Jai Paul at the 2nd International Post-COVID-19 Conference · Brampton, September 2025",
+          "width": 1600,
+          "height": 1109
+        },
+        {
+          "url": "/media/photos/participants2-omtkbj.webp",
+          "title": "Delegates at the conference",
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/general-2-jpg-sa5o13.webp",
           "title": "The plenary hall · 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1400,
-          "height": 900
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/general-4jpg-ukeish.webp",
           "title": "The audience · 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1400,
-          "height": 900
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/christopher-barcey-l9mg1u.webp",
           "title": "Chris Bracey, journalist",
-          "width": 900,
-          "height": 1200
+          "width": 1068,
+          "height": 1600
         },
         {
           "url": "/media/photos/bracey-chris-t32jrw.webp",
           "title": "Chris Bracey, journalist",
-          "width": 900,
-          "height": 1200
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/braceley-n-journalist-g9575z.webp",
           "title": "Chris Bracey with members of the press",
-          "width": 1200,
-          "height": 900
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/albertine-angola-dlaepr.webp",
           "title": "Albertine, representative of the Angola delegation",
-          "width": 900,
-          "height": 1200
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/albertine-angola-2jpg-qvcq24.webp",
           "title": "Albertine, Angola delegation",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/angola-mcipj6.webp",
-          "title": "Angola delegation at the conference · Brampton, September 2025",
-          "width": 1200,
-          "height": 900
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/dei-bio-phama-prssgi.webp",
           "title": "DEI Bio-Pharma · Partnership",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/abdu-k-2-nogu02.webp",
-          "title": "Abdu K, delegate",
-          "width": 900,
-          "height": 1200
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/157a9883-gdes3t.webp",
           "title": "Conference session · 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/157a8260-ncw0cy.webp",
-          "title": "Speaker at the podium · 2nd International Post-COVID-19 Conference · Brampton, September 2025",
-          "width": 1400,
-          "height": 900
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-001.webp",
@@ -1285,12 +1732,6 @@
           "height": 1067
         },
         {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-048.webp",
-          "title": "The Uganda stand",
-          "width": 1600,
-          "height": 1067
-        },
-        {
           "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-049.webp",
           "title": "The Swahili Heritage Pavilion stand",
           "width": 1600,
@@ -1315,26 +1756,8 @@
           "height": 1067
         },
         {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-053.webp",
-          "title": "Award recipients on stage",
-          "width": 1600,
-          "height": 1067
-        },
-        {
           "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-054.webp",
           "title": "Award recipients and presenters on stage",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-055.webp",
-          "title": "Delegates hold the IGAD flag on stage",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-056.webp",
-          "title": "Award recipients with their certificates",
           "width": 1600,
           "height": 1067
         },
@@ -1393,18 +1816,6 @@
           "height": 1067
         },
         {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-066.webp",
-          "title": "Award recipients on stage",
-          "width": 1600,
-          "height": 872
-        },
-        {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-067.webp",
-          "title": "Award recipients and delegates together",
-          "width": 1600,
-          "height": 670
-        },
-        {
           "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-070.webp",
           "title": "Delegates at the conference",
           "width": 1600,
@@ -1435,12 +1846,6 @@
           "height": 1036
         },
         {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-075.webp",
-          "title": "Delegates and partners together",
-          "width": 1600,
-          "height": 950
-        },
-        {
           "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-078.webp",
           "title": "Delegates and diplomats at the conference",
           "width": 1600,
@@ -1451,12 +1856,138 @@
           "title": "The Dei BioPharma stand",
           "width": 1600,
           "height": 1088
+        }
+      ],
+      "videos": []
+    },
+    {
+      "slug": "1st-international-post-covid-conference-toronto-2024",
+      "title": "1st International Post-COVID Conference",
+      "year": "2024",
+      "date": "July 11–13, 2024",
+      "location": "Metro Toronto Convention Centre, Toronto, Canada",
+      "description": "LDII's first international conference, co-convened with the Intergovernmental Authority on Development (IGAD) at the Metro Toronto Convention Centre, July 11–13, 2024. Theme: Evaluating the Impact of COVID-19 on Humanity: Building Synergies and Resilience for Future Global Shocks.",
+      "images": [
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55nmmbmn-vbhtbw.webp",
+          "title": "Official conference flyer · 2024",
+          "width": 1027,
+          "height": 1207,
+          "focus": "50% 57%"
         },
         {
-          "url": "/media/ldii/gallery/2nd-international-post-covid-conference-brampton-2025/ldii-096.webp",
-          "title": "Award recipients on stage",
-          "width": 1600,
-          "height": 1067
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-10-i8ei6j.webp",
+          "title": "Delegates and guests - family photograph 2 · July 2024",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-42-29oilk-dd4872.webp",
+          "title": "Ronald Lwabaayi opening address · Toronto, July 2024",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-7-dc6ogu.webp",
+          "title": "Speakers on the main stage · Toronto, July 2024",
+          "width": 1194,
+          "height": 575
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-58polk-cal0il.webp",
+          "title": "Keynote address · Toronto, July 2024",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55mkio-ajh0p4.webp",
+          "title": "Panel of speakers · Toronto, July 2024",
+          "width": 1164,
+          "height": 630
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-9-qa73aa.webp",
+          "title": "Conference speaker 2 · Toronto, July 2024",
+          "width": 1280,
+          "height": 960
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-8-dgxw0v.webp",
+          "title": "Conference speaker 3 · Toronto, July 2024",
+          "width": 795,
+          "height": 609
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55-1-fpxxd0.webp",
+          "title": "Speakers and panelists group photograph · Toronto, July 2024",
+          "width": 1194,
+          "height": 729
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-kafa9r.webp",
+          "title": "Conference speaker · Toronto, July 2024",
+          "width": 1191,
+          "height": 755
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-58-tglbms.webp",
+          "title": "Certificate of recognition from the City of Brampton",
+          "width": 772,
+          "height": 1080
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-11-t5syke.webp",
+          "title": "Press coverage - conference and IGAD · July 2024",
+          "width": 731,
+          "height": 1080
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-6-y08aaz.webp",
+          "title": "Conference magazine and programme · July 2024",
+          "width": 701,
+          "height": 1080
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-4-v5rfin.webp",
+          "title": "Conference speaker 4 · Toronto, July 2024",
+          "width": 536,
+          "height": 503
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-2-vmfcbg.webp",
+          "title": "Delegate table session 2 · Toronto, July 2024",
+          "width": 1191,
+          "height": 744
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56oplm-suwsaa.webp",
+          "title": "Delegate table session 4 · Toronto, July 2024",
+          "width": 1197,
+          "height": 744
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56nnmjjj-boxfoy.webp",
+          "title": "Delegate table session 6 · Toronto, July 2024",
+          "width": 1155,
+          "height": 740
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56-cf28tg.webp",
+          "title": "Delegates group photograph 2 · Toronto, July 2024",
+          "width": 1060,
+          "height": 743
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55-uqiiso.webp",
+          "title": "Delegate table session 7 · Toronto, July 2024",
+          "width": 1176,
+          "height": 692
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55-2-vobm0a.webp",
+          "title": "Panelists outside the venue · Toronto, July 2024",
+          "width": 549,
+          "height": 767
         }
       ],
       "videos": []
@@ -1471,20 +2002,32 @@
       "description": "LDII in Ottawa in July 2025: meetings at embassies in the capital and a visit to Parliament Hill.",
       "images": [
         {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-122.webp",
-          "title": "The delegation at an embassy in Ottawa, July 2025",
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-131.webp",
+          "title": "On Parliament Hill, Ottawa",
           "width": 1600,
           "height": 1067
         },
         {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-123.webp",
-          "title": "A handshake at an embassy in Ottawa, July 2025",
-          "width": 1067,
-          "height": 1600
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-128.webp",
+          "title": "Parliament Hill, Ottawa",
+          "width": 1600,
+          "height": 1067
         },
         {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-124.webp",
-          "title": "An embassy residence in Ottawa",
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-127.webp",
+          "title": "Government buildings in downtown Ottawa",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-129.webp",
+          "title": "On Parliament Hill, Ottawa",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-133.webp",
+          "title": "At a monument on Parliament Hill, Ottawa",
           "width": 1600,
           "height": 1067
         },
@@ -1501,20 +2044,8 @@
           "height": 1067
         },
         {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-127.webp",
-          "title": "Government buildings in downtown Ottawa",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-128.webp",
-          "title": "Parliament Hill, Ottawa",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-129.webp",
-          "title": "On Parliament Hill, Ottawa",
+          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-124.webp",
+          "title": "An embassy residence in Ottawa",
           "width": 1600,
           "height": 1067
         },
@@ -1525,20 +2056,8 @@
           "height": 1600
         },
         {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-131.webp",
-          "title": "On Parliament Hill, Ottawa",
-          "width": 1600,
-          "height": 1067
-        },
-        {
           "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-132.webp",
           "title": "Parliament Hill, Ottawa",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/ottawa-visit-july-2025/ldii-133.webp",
-          "title": "At a monument on Parliament Hill, Ottawa",
           "width": 1600,
           "height": 1067
         }
@@ -1555,14 +2074,14 @@
       "description": "LDII meets the Brampton Board of Trade in July 2025.",
       "images": [
         {
-          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-077.webp",
-          "title": "Meeting at the Brampton Board of Trade, July 2025",
+          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-083.webp",
+          "title": "A handshake at the Brampton Board of Trade, July 2025",
           "width": 1600,
           "height": 901
         },
         {
-          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-083.webp",
-          "title": "A handshake at the Brampton Board of Trade, July 2025",
+          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-077.webp",
+          "title": "Meeting at the Brampton Board of Trade, July 2025",
           "width": 1600,
           "height": 901
         },
@@ -1573,16 +2092,10 @@
           "height": 901
         },
         {
-          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-115.webp",
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-12-25-40bnmv-iwh2fn.webp",
           "title": "Meeting at the Brampton Board of Trade, July 2025",
-          "width": 1600,
-          "height": 901
-        },
-        {
-          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-116.webp",
-          "title": "Meeting participants at the Brampton Board of Trade, July 2025",
-          "width": 1600,
-          "height": 901
+          "width": 901,
+          "height": 1600
         }
       ],
       "videos": []
@@ -1597,16 +2110,10 @@
       "description": "LDII at Brampton City Hall in April and May 2025.",
       "images": [
         {
-          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-068.webp",
-          "title": "At Brampton City Hall, April 2025",
-          "width": 1235,
-          "height": 639
-        },
-        {
-          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-080.webp",
+          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-111.webp",
           "title": "At Brampton City Hall, April 2025",
           "width": 1600,
-          "height": 906
+          "height": 1200
         },
         {
           "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-107.webp",
@@ -1621,19 +2128,25 @@
           "height": 1200
         },
         {
-          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-109.webp",
-          "title": "Group photo at Brampton City Hall, April 2025",
+          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-135.webp",
+          "title": "Brampton City Hall, May 2025",
           "width": 1600,
-          "height": 1200
+          "height": 901
+        },
+        {
+          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-136.webp",
+          "title": "Group photo at Brampton City Hall, May 2025",
+          "width": 1600,
+          "height": 901
+        },
+        {
+          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-068.webp",
+          "title": "At Brampton City Hall, April 2025",
+          "width": 1235,
+          "height": 639
         },
         {
           "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-110.webp",
-          "title": "At Brampton City Hall, April 2025",
-          "width": 1600,
-          "height": 1200
-        },
-        {
-          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-111.webp",
           "title": "At Brampton City Hall, April 2025",
           "width": 1600,
           "height": 1200
@@ -1645,20 +2158,26 @@
           "height": 1200
         },
         {
+          "url": "/media/photos/ldii-brampton-nyk3hf.webp",
+          "title": "At Brampton City Hall, April 2025",
+          "width": 1600,
+          "height": 1064
+        },
+        {
+          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-080.webp",
+          "title": "At Brampton City Hall, April 2025",
+          "width": 1600,
+          "height": 906
+        },
+        {
+          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-109.webp",
+          "title": "Group photo at Brampton City Hall, April 2025",
+          "width": 1600,
+          "height": 1200
+        },
+        {
           "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-134.webp",
           "title": "Brampton civic square, May 2025",
-          "width": 1600,
-          "height": 901
-        },
-        {
-          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-135.webp",
-          "title": "Brampton City Hall, May 2025",
-          "width": 1600,
-          "height": 901
-        },
-        {
-          "url": "/media/ldii/gallery/brampton-city-hall-2025/ldii-136.webp",
-          "title": "Group photo at Brampton City Hall, May 2025",
           "width": 1600,
           "height": 901
         },
@@ -1678,347 +2197,6 @@
       "videos": []
     },
     {
-      "slug": "1st-international-post-covid-conference-toronto-2024",
-      "title": "1st International Post-COVID Conference",
-      "year": "2024",
-      "date": "July 11–13, 2024",
-      "location": "Metro Toronto Convention Centre, Toronto, Canada",
-      "description": "LDII's first international conference, co-convened with the Intergovernmental Authority on Development (IGAD) at the Metro Toronto Convention Centre, July 11–13, 2024. Theme: Evaluating the Impact of COVID-19 on Humanity: Building Synergies and Resilience for Future Global Shocks.",
-      "images": [
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-blxfxa.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-7-aojyj2.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-6-xlootm.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-5-mmxaob.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-4-u2rjhm.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-3-nzl81v.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-2-yq0s0v.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-47-pm-1-dunz02.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-46-pm-xqjvab.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-46-pm-3-v0vd7f.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-46-pm-2-cduqgn.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-46-pm-1-onfuyb.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-45-pm-fg3u3m.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-45-pm-1-weatol.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-x6g2nn.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-3-nv27fh.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-2-qsj4lq.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-1-n6jony.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-g45oyq.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-7-mmplhw.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-6-ukykbp.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-5-dcf0nl.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-4-guxe4k.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-3-tt6ugd.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-2-mivwcp.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-40-pm-1-lbmamp.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-k4yy3g.webp",
-          "title": "Group photo · 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-2-vttrvw.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-05-25-at-3-59-39-pm-1-ghv5eo.webp",
-          "title": "At the 1st International Post-COVID Conference · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-19-20-48oikl-kjizq4.webp",
-          "title": "Delegates and guests - family photograph · Toronto, July 2024",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-42-29oilk-dd4872.webp",
-          "title": "Ronald Lwabaayi opening address · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-58polk-cal0il.webp",
-          "title": "Keynote address · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-58-tglbms.webp",
-          "title": "Certificate of recognition from the City of Brampton",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-kafa9r.webp",
-          "title": "Conference speaker · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-11-t5syke.webp",
-          "title": "Press coverage - conference and IGAD · July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-10-i8ei6j.webp",
-          "title": "Delegates and guests - family photograph 2 · July 2024",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-9-qa73aa.webp",
-          "title": "Conference speaker 2 · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-7-dc6ogu.webp",
-          "title": "Speakers on the main stage · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-6-y08aaz.webp",
-          "title": "Conference magazine and programme · July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-8-dgxw0v.webp",
-          "title": "Conference speaker 3 · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-5-qspxrk.webp",
-          "title": "Speakers group photograph · Toronto, July 2024",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-4-v5rfin.webp",
-          "title": "Conference speaker 4 · Toronto, July 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-3-xixmzc.webp",
-          "title": "Delegate table session · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-2-vmfcbg.webp",
-          "title": "Delegate table session 2 · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-57-1-gnyptj.webp",
-          "title": "Delegate table session 3 · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56oplm-suwsaa.webp",
-          "title": "Delegate table session 4 · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56ooppl-mymdui.webp",
-          "title": "Delegate table session 5 · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56oopl-ipirdm.webp",
-          "title": "Delegates group photograph · Toronto, July 2024",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56nnmjjj-boxfoy.webp",
-          "title": "Delegate table session 6 · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-56-cf28tg.webp",
-          "title": "Delegates group photograph 2 · Toronto, July 2024",
-          "width": 1400,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55nmmbmn-vbhtbw.webp",
-          "title": "Official conference flyer · 2024",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55mkio-ajh0p4.webp",
-          "title": "Panel of speakers · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55-uqiiso.webp",
-          "title": "Delegate table session 7 · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55-2-vobm0a.webp",
-          "title": "Panelists outside the venue · Toronto, July 2024",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-18-38-55-1-fpxxd0.webp",
-          "title": "Speakers and panelists group photograph · Toronto, July 2024",
-          "width": 1400,
-          "height": 900
-        }
-      ],
-      "videos": []
-    },
-    {
       "slug": "food-security-summit-ccaea",
       "title": "Food Security Summit, in partnership with Climate Change Action East Africa",
       "shortTitle": "Food Security Summit",
@@ -2028,10 +2206,10 @@
       "description": "A past event: the Food Security Summit, held in partnership with Climate Change Action East Africa (CCAEA), launching the Food Security Project in Global South countries.",
       "images": [
         {
-          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-6-qxkoli.webp",
-          "title": "The speakers’ table, with Uganda Bankers’ Association and Stanbic Bank banners",
-          "width": 1024,
-          "height": 684
+          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-3-l3ibsl.webp",
+          "title": "The summit hall, with Climate Change Action East Africa banners",
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-2-mo6hre.webp",
@@ -2040,28 +2218,10 @@
           "height": 684
         },
         {
-          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-ot4zlm.webp",
-          "title": "Delegates at the Food Security Summit",
-          "width": 2048,
-          "height": 1367
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-7-csrh3f.webp",
-          "title": "Participants following a summit session",
-          "width": 2048,
-          "height": 1367
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-5-vz0vxr.webp",
-          "title": "Delegates during a summit session",
-          "width": 2048,
-          "height": 1367
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-3-l3ibsl.webp",
-          "title": "The summit hall, with Climate Change Action East Africa banners",
-          "width": 2048,
-          "height": 1367
+          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-6-qxkoli.webp",
+          "title": "The speakers’ table, with Uganda Bankers’ Association and Stanbic Bank banners",
+          "width": 1024,
+          "height": 684
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-4-tkrk17.webp",
@@ -2072,14 +2232,50 @@
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-1-lamigb.webp",
           "title": "Delegates at the conference tables",
-          "width": 2048,
-          "height": 1367
+          "width": 1600,
+          "height": 1068
         },
         {
-          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-3-zvw0at.webp",
-          "title": "A speaker addressing participants outdoors, beside the Climate Change Action East Africa banner",
-          "width": 1695,
-          "height": 2560
+          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-5-vz0vxr.webp",
+          "title": "Delegates during a summit session",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-ot4zlm.webp",
+          "title": "Delegates at the Food Security Summit",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-53-7-csrh3f.webp",
+          "title": "Participants following a summit session",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-x6g2nn.webp",
+          "title": "Food Security Summit",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-3-nv27fh.webp",
+          "title": "Food Security Summit",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-2-qsj4lq.webp",
+          "title": "Food Security Summit",
+          "width": 1200,
+          "height": 1600
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-05-25-at-4-02-44-pm-1-n6jony.webp",
+          "title": "Food Security Summit",
+          "width": 1200,
+          "height": 1600
         }
       ],
       "videos": []
@@ -2096,86 +2292,86 @@
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-5-dtuktp.webp",
           "title": "Pupils planting fruit trees in the school grounds",
-          "width": 1800,
-          "height": 1200
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-4-njcbfr.webp",
           "title": "Pupils and volunteers planting a fruit tree",
-          "width": 1800,
-          "height": 1200
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-3-fwgtjm.webp",
           "title": "A volunteer and a pupil planting a seedling",
-          "width": 2560,
-          "height": 1706
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-8-ldcpsz.webp",
           "title": "Volunteers watering a newly planted tree",
-          "width": 2560,
-          "height": 1920
+          "width": 1600,
+          "height": 1200
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-xtrdep.webp",
           "title": "Pupils planting a tree together",
-          "width": 1820,
-          "height": 1440
+          "width": 1600,
+          "height": 1266
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-1-uschy9.webp",
           "title": "Pupils cheering with the project banner",
-          "width": 2560,
-          "height": 1706
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-r5zomo.webp",
           "title": "Pupils gathered with the project banner",
-          "width": 2560,
-          "height": 1695
+          "width": 1600,
+          "height": 1060
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-5-o2m5vs.webp",
           "title": "Teachers, pupils and partners with the project banner",
-          "width": 2560,
-          "height": 1706
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-2-ixspmq.webp",
           "title": "A pupil and a volunteer beside the Climate Change Action East Africa banner",
-          "width": 2560,
-          "height": 1706
+          "width": 1600,
+          "height": 1067
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-4-ttke1s.webp",
           "title": "Partners addressing the school, beside the Stanbic Bank and Climate Change Action East Africa banners",
-          "width": 1706,
-          "height": 2560
+          "width": 1066,
+          "height": 1600
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-3-aq1lpn.webp",
           "title": "A speaker addressing the pupils",
-          "width": 1695,
-          "height": 2560
+          "width": 1059,
+          "height": 1600
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-2-osm2wd.webp",
           "title": "A speaker addressing the gathering",
-          "width": 1695,
-          "height": 2560
+          "width": 1059,
+          "height": 1600
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-54-1-wrn9ya.webp",
           "title": "Pupils resting on the rocks beside the Climate Change Action East Africa banner",
-          "width": 1706,
-          "height": 2560
+          "width": 1066,
+          "height": 1600
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-7-abdvzr.webp",
           "title": "The planting team in safety vests",
-          "width": 2560,
-          "height": 1920
+          "width": 1600,
+          "height": 1200
         },
         {
           "url": "/media/photos/whatsapp-image-2026-11-15-at-11-19-55-9-nctmji.webp",
@@ -2187,481 +2383,43 @@
       "videos": []
     },
     {
-      "slug": "diplomatic-engagements-partnerships",
-      "title": "Diplomatic Engagements",
-      "shortTitle": "Diplomatic Engagements",
-      "year": "2024–2025",
-      "date": "2024–2025",
-      "location": "Canada & International",
-      "description": "LDII’s outreach to diplomatic missions and international organizations in Canada, among them Angola, the Democratic Republic of Congo, Gabon, Uganda, Kenya, South Africa and the Community of Portuguese Language Countries (CPLP).",
+      "slug": "conference-planning-behind-the-scenes",
+      "title": "Missions & Meetings",
+      "shortTitle": "Missions & Meetings",
+      "year": "2025",
+      "date": "2025",
+      "location": "Ontario, Canada",
+      "description": "LDII meetings with missions, partners and community members in Ontario.",
       "images": [
         {
-          "url": "/media/photos/he-ambassador-of-kenya-slpwkj.webp",
-          "title": "Kenya's High Commissioner to Canada with LDII",
-          "width": 900,
-          "height": 1200
+          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-116.webp",
+          "title": "Missions & Meetings",
+          "width": 1600,
+          "height": 901
         },
         {
-          "url": "/media/photos/he-ambassador-of-kenya5-pfgzlv.webp",
-          "title": "Kenya's High Commissioner to Canada with LDII",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/he-ambassador-of-kenya-4jpg-ub2ull.webp",
-          "title": "Kenya High Commission dialogue with LDII",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-gc4ksu.webp",
-          "title": "Iftika, diplomatic delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-2-ka6io7.webp",
-          "title": "Iftika in discussion with LDII",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-3-oix5fe.webp",
-          "title": "Iftika, diplomatic delegate, with LDII",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/iftika-4-izigrc.webp",
-          "title": "Iftika, diplomatic delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/h-e-of-kenya-n-jai-paul-rvtdln.webp",
-          "title": "Kenya's High Commissioner to Canada with Jai Paul · Brampton, September 2025",
-          "width": 1200,
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-03-2-wepm3q.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
           "height": 900
-        },
-        {
-          "url": "/media/photos/h-e-kenyan-a3-pkpitk.webp",
-          "title": "Kenya High Commission delegation, group photo",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/h-e-kenyan-a-s49voa.webp",
-          "title": "Kenya High Commission dialogue with LDII",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/brampton-board-of-trade-noll70.webp",
-          "title": "LDII and the Brampton Board of Trade · Brampton, Ontario",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/albertine-angola-dlaepr.webp",
-          "title": "Albertine, representative of the Angola delegation",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/albertine-angola-2jpg-qvcq24.webp",
-          "title": "Albertine, Angola delegation",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/angola-mcipj6.webp",
-          "title": "Meeting with the Angola delegation",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/dei-bio-phama-prssgi.webp",
-          "title": "DEI Bio-Pharma · Strategic alliance",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/abdu-k-2-nogu02.webp",
-          "title": "Abdu K, delegate",
-          "width": 900,
-          "height": 1200
         },
         {
           "url": "/media/photos/abdu-k-2-fnfwsc.webp",
-          "title": "Abdu K, delegate",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/christopher-barcey-l9mg1u.webp",
-          "title": "Chris Bracey, journalist",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/bracey-chris-t32jrw.webp",
-          "title": "Chris Bracey, journalist",
-          "width": 900,
-          "height": 1200
-        },
-        {
-          "url": "/media/photos/braceley-n-journalist-g9575z.webp",
-          "title": "Chris Bracey with members of the press",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-12-25-40bnmv-iwh2fn.webp",
-          "title": "LDII and the Brampton Board of Trade · Brampton, Ontario",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-35-2-hfkaqv.webp",
-          "title": "Kenya-Canada dialogue · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-jp6zsm.webp",
-          "title": "Kenya-Canada dialogue 2 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-35-ue5qne.webp",
-          "title": "Kenya-Canada dialogue 3 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-6-h0apkr.webp",
-          "title": "Kenya-Canada dialogue 4 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-5-lsdqfd.webp",
-          "title": "Kenya-Canada dialogue 5 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-4-qqin8e.webp",
-          "title": "Kenya-Canada dialogue 6 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-3-capvso.webp",
-          "title": "Kenya-Canada dialogue 7 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-2-ugpwhp.webp",
-          "title": "Kenya-Canada dialogue 8 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-iqycrq.webp",
-          "title": "LDII offices - meeting room · Toronto, Ontario",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-7-dfleyh.webp",
-          "title": "Kenya-Canada dialogue 9 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-6-w42eol.webp",
-          "title": "Kenya-Canada dialogue 10 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-34-1-ihefg8.webp",
-          "title": "Kenya-Canada dialogue with LDII · Toronto, March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-4-lflfjr.webp",
-          "title": "Kenya-Canada dialogue 11 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-2-ykaz0x.webp",
-          "title": "Kenya-Canada dialogue 12 · LDII offices, Toronto · March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-1-khmwog.webp",
-          "title": "Kenya-Canada dialogue with LDII 2 · Toronto, March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-3-pl12xf.webp",
-          "title": "Kenya-Canada dialogue with LDII 3 · Toronto, March 2026",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-52-07mnmb-pd2gbi.webp",
-          "title": "Kenya High Commission dialogue with LDII · Toronto",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-48-54mnjb-w0hjti.webp",
-          "title": "South African High Commission dialogue with LDII · Toronto",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-48-54mkn-wxxa4y.webp",
-          "title": "Kenya High Commission dialogue with LDII 2 · Toronto",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-48-54mkjn-knn9oc.webp",
-          "title": "South African High Commission dialogue with LDII 2 · Toronto",
-          "width": 1200,
-          "height": 900
-        }
-      ],
-      "videos": []
-    },
-    {
-      "slug": "conference-planning-behind-the-scenes",
-      "title": "Diplomatic Missions & Partner Meetings",
-      "shortTitle": "Missions & Meetings",
-      "year": "2025",
-      "date": "July 2025",
-      "location": "Ontario, Canada",
-      "description": "LDII meetings with diplomatic missions and partners in 2025: a meeting with the Senegalese mission and a partner meeting on resource mobilisation.",
-      "images": [
-        {
-          "url": "/media/photos/psx-20250726-005744-m8jl0j.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-034602-tk8ljk.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-034738-fdedeu.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-034927-qjf4hu.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-035110-ggtre1.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-035355-lkupcq.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-035940-umksxu.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-040135-jbfyuq.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-040303-vqjfbf.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-040431-fjq4ij.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-040904-yeip7j.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-041138-qirydd.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-041456-uovyur.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-041456-1-zconpt.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-041639-syxmy3.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-042018-doox1t.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-042149-lqvmhm.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-042335-bpxbk9.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-042541-brtsst.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-043005-pmuehm.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-043430-cf2qwm.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-043944-xejquc.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-044621-kf9t5e.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/psx-20250726-044621-1-cj2ur5.webp",
-          "title": "Meeting with the Senegalese mission · July 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-gkpwsh.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-6-siaxea.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-8-dvpd2d.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
+          "title": "Missions & Meetings",
+          "width": 1600,
           "height": 900
         },
         {
           "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-7-sppw2z.webp",
           "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-4-ounzql.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-2-d4dmba.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-1-cqjtc1.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-5-udalnn.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-03-tshx9t.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-03-2-wepm3q.webp",
-          "title": "Partner meeting on resource mobilisation · 2025",
-          "width": 1200,
-          "height": 900
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-069.webp",
-          "title": "Partners in conversation while preparing the conference",
           "width": 1600,
-          "height": 1086
+          "height": 900
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-120.webp",
+          "title": "The team at the LDII office",
+          "width": 1600,
+          "height": 1068
         },
         {
           "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-082.webp",
@@ -2670,100 +2428,28 @@
           "height": 901
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-088.webp",
-          "title": "Presenting conference materials at a diplomatic mission",
+          "url": "/media/ldii/gallery/brampton-board-of-trade-2025/ldii-115.webp",
+          "title": "Missions & Meetings",
           "width": 1600,
-          "height": 1067
+          "height": 901
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-089.webp",
-          "title": "Delegation members with conference materials at a diplomatic mission",
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-4-ounzql.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
           "width": 1600,
-          "height": 1099
+          "height": 900
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-090.webp",
-          "title": "Delegation members with conference materials at a diplomatic mission",
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-03-tshx9t.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
           "width": 1600,
-          "height": 1067
+          "height": 900
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-091.webp",
-          "title": "At a diplomatic mission with the conference banner",
+          "url": "/media/photos/angola-mcipj6.webp",
+          "title": "Missions & Meetings",
           "width": 1600,
-          "height": 1020
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-092.webp",
-          "title": "Conference materials presented at a diplomatic mission",
-          "width": 1600,
-          "height": 1081
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-093.webp",
-          "title": "The delegation at a diplomatic mission",
-          "width": 1600,
-          "height": 1094
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-094.webp",
-          "title": "Meeting community members at an outdoor event, August 2025",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-098.webp",
-          "title": "A meeting at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-099.webp",
-          "title": "The delegation with conference materials at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-100.webp",
-          "title": "The delegation with conference materials at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-101.webp",
-          "title": "In conversation at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-102.webp",
-          "title": "The delegation with conference materials at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-103.webp",
-          "title": "The delegation with conference materials at a diplomatic mission",
-          "width": 1067,
-          "height": 1600
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-104.webp",
-          "title": "A meeting at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-105.webp",
-          "title": "The delegation with conference materials at a diplomatic mission",
-          "width": 1600,
-          "height": 1067
-        },
-        {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-106.webp",
-          "title": "A handshake after a partner meeting",
-          "width": 1067,
-          "height": 1600
+          "height": 1235
         },
         {
           "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-117.webp",
@@ -2772,8 +2458,74 @@
           "height": 1068
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-118.webp",
-          "title": "Planning meeting at the LDII office",
+          "url": "/media/photos/157a8260-ncw0cy.webp",
+          "title": "Missions & Meetings",
+          "width": 1600,
+          "height": 1068
+        },
+        {
+          "url": "/media/photos/monica-gm6uwr.webp",
+          "title": "Missions & Meetings",
+          "width": 1600,
+          "height": 901
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-106.webp",
+          "title": "A handshake after a partner meeting",
+          "width": 1067,
+          "height": 1600
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-094.webp",
+          "title": "Meeting community members at an outdoor event, August 2025",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/rev-rev-meeting-ky6y28.webp",
+          "title": "Missions & Meetings",
+          "width": 1600,
+          "height": 901
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-1-cqjtc1.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-2-d4dmba.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-gkpwsh.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-6-siaxea.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-8-dvpd2d.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-23-04-5-udalnn.webp",
+          "title": "Partner meeting on resource mobilisation · 2025",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-121.webp",
+          "title": "The team at the LDII office",
           "width": 1600,
           "height": 1068
         },
@@ -2784,16 +2536,22 @@
           "height": 1068
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-120.webp",
-          "title": "The team at the LDII office",
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-118.webp",
+          "title": "Planning meeting at the LDII office",
           "width": 1600,
           "height": 1068
         },
         {
-          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-121.webp",
-          "title": "The team at the LDII office",
+          "url": "/media/ldii/gallery/conference-planning-behind-the-scenes/ldii-104.webp",
+          "title": "A meeting at a diplomatic mission",
           "width": 1600,
-          "height": 1068
+          "height": 1067
+        },
+        {
+          "url": "/media/photos/whatsapp-image-2026-10-19-at-10-53-33-iqycrq.webp",
+          "title": "LDII offices - meeting room · Toronto, Ontario",
+          "width": 1600,
+          "height": 900
         }
       ],
       "videos": []

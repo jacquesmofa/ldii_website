@@ -1,4 +1,5 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
+import { IS_RTL } from '@/lib/lang';
 import { sized } from '../../../../mocks/galleryTypes';
 import type { GalleryImage } from '../../../../mocks/galleryData';
 import ui from '@/content/layout/ui.json';
@@ -25,7 +26,8 @@ interface LightboxProps {
  *   • Prev/Next arrow buttons on screen
  *   • Counter showing current position
  *   • Loading spinner while image loads
- *   • The event's title and a counter (no label per photo)
+ *   • Swipe left or right with a finger, or pull with the mouse
+ *   • The photo's caption when it has one, otherwise the event's title, and a counter
  *
  * You don't need to edit this file. The gallery page controls it via props.
  * ============================================================================
@@ -79,6 +81,26 @@ export default function Lightbox({
     };
   }, [onClose, handlePrev, handleNext]);
 
+  // Swipe: the photo follows the finger, and past 50 pixels the next one comes in.
+  const start = useRef<{ x: number; y: number } | null>(null);
+  const [pull, setPull] = useState(0);
+  const swiped = useRef(false); // the click that ends a swipe must not close the viewer
+  const release = () => {
+    if (!start.current) return;
+    start.current = null;
+    swiped.current = Math.abs(pull) > 5;
+    if (Math.abs(pull) > 50) (pull < 0 !== IS_RTL ? handleNext : handlePrev)();
+    setPull(0);
+  };
+
+  // The photos on each side are loaded in advance, so a swipe shows them at once.
+  useEffect(() => {
+    [1, -1].forEach((by) => {
+      const near = images[(currentIndex + by + images.length) % images.length];
+      if (near) new Image().src = sized(near.url, 1800);
+    });
+  }, [currentIndex, images]);
+
   const image = images[currentIndex];
 
   // Guard against an invalid index – render nothing instead of crashing
@@ -89,8 +111,29 @@ export default function Lightbox({
 
   return (
     <div
-      className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center"
-      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={image.caption || title || image.title}
+      className="fixed inset-0 z-50 bg-black/95 flex items-center justify-center select-none"
+      style={{ touchAction: 'pan-y pinch-zoom' }}
+      onClick={() => {
+        if (!swiped.current) onClose();
+        swiped.current = false;
+      }}
+      onPointerDown={(e) => {
+        if (e.isPrimary && !(e.target as HTMLElement).closest('button')) start.current = { x: e.clientX, y: e.clientY };
+      }}
+      onPointerMove={(e) => {
+        if (!start.current || !e.isPrimary) return;
+        const by = e.clientX - start.current.x;
+        if (Math.abs(by) > Math.abs(e.clientY - start.current.y)) setPull(by);
+      }}
+      onPointerUp={release}
+      onPointerLeave={release}
+      onPointerCancel={() => {
+        start.current = null;
+        setPull(0);
+      }}
     >
       {/* Close button */}
       <button
@@ -149,6 +192,8 @@ export default function Lightbox({
           {/* Image */}
           <img
             src={sized(image.url, 1800)}
+            draggable={false}
+            style={{ transform: pull ? `translateX(${pull}px)` : undefined }}
             alt={image.title}
             onLoad={() => setLoaded(true)}
             className={`max-h-[80vh] max-w-full object-contain rounded-lg transition-opacity duration-300 ${
@@ -157,9 +202,9 @@ export default function Lightbox({
           />
         </div>
 
-        {/* No label per photo: the event's title says what the pictures are about. */}
+        {/* A label per photo only when it says something the title does not (the country). */}
         <p className="mt-4 text-center text-white/60 text-sm">
-          {title && <span className="text-white font-semibold">{title} · </span>}
+          {(image.caption || title) && <span className="text-white font-semibold">{image.caption || title} · </span>}
           {currentIndex + 1} / {images.length}
         </p>
       </div>

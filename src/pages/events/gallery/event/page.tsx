@@ -1,7 +1,7 @@
 
 import { sized } from '../../../../mocks/galleryTypes';
-import { useState } from 'react';
-import { useParams, useNavigate } from 'react-router-dom';
+import { useEffect, useState } from 'react';
+import { useParams, useNavigate, useLocation } from 'react-router-dom';
 import { galleryEvents } from '../../../../mocks/galleryData';
 import MasonryGrid from '../components/MasonryGrid';
 import Lightbox from '../components/Lightbox';
@@ -13,6 +13,15 @@ export default function GalleryEventPage() {
   const navigate = useNavigate();
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
   const [activeTab, setActiveTab] = useState<'photos' | 'videos'>('photos');
+  const { hash } = useLocation();
+
+  // Another album (or a link to one country, …#kenya) opens at the right place.
+  useEffect(() => {
+    setLightboxIndex(null);
+    setActiveTab('photos');
+    const part = hash && document.getElementById(hash.slice(1));
+    if (part) part.scrollIntoView({ block: 'start' });
+  }, [slug, hash]);
 
   // Guard against an undefined slug (should never happen, but adds robustness)
   if (!slug) {
@@ -52,40 +61,11 @@ export default function GalleryEventPage() {
 
   return (
     <div className="min-h-screen bg-white">
-      {/* Breadcrumb */}
-      <section className="py-4 bg-gray-50 border-b border-gray-200">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <nav
-            className="flex items-center flex-wrap gap-y-1 text-sm"
-            aria-label={copy.breadcrumb.ariaLabel}
-          >
-            <a
-              href="/"
-              className="text-gray-500 hover:text-green-600 transition-colors cursor-pointer whitespace-nowrap"
-            >{copy.breadcrumb.link}</a>
-            <i className="ri-arrow-right-s-line w-4 h-4 flex items-center justify-center text-gray-400 mx-1.5"></i>
-            <a
-              href="/events"
-              className="text-gray-500 hover:text-green-600 transition-colors cursor-pointer whitespace-nowrap"
-            >{copy.breadcrumb.link2}</a>
-            <i className="ri-arrow-right-s-line w-4 h-4 flex items-center justify-center text-gray-400 mx-1.5"></i>
-            <a
-              href="/events/gallery"
-              className="text-gray-500 hover:text-green-600 transition-colors cursor-pointer whitespace-nowrap"
-            >{copy.breadcrumb.link3}</a>
-            <i className="ri-arrow-right-s-line w-4 h-4 flex items-center justify-center text-gray-400 mx-1.5"></i>
-            <span className="text-green-600 font-semibold truncate max-w-xs">
-              {event.title}
-            </span>
-          </nav>
-        </div>
-      </section>
-
       {/* Hero */}
       <section className="relative py-20 overflow-hidden">
         <div
           className="absolute inset-0 bg-cover bg-center"
-          style={{ backgroundImage: `url(${sized(event.images[0]?.url ?? '', 1800)})` }}
+          style={{ backgroundImage: `url(${sized((event.images.find((i) => i.width > i.height) ?? event.images[0])?.url ?? '', 1800)})` }}
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#0A1E3D]/85 via-[#0A1E3D]/75 to-[#0A1E3D]/85"></div>
         <div className="relative z-10 max-w-5xl mx-auto px-6 lg:px-8 text-center">
@@ -165,10 +145,36 @@ export default function GalleryEventPage() {
       {activeTab === 'photos' && (
         <section className="py-12 bg-white">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
-            <MasonryGrid
-              images={event.images}
-              onImageClick={(idx) => setLightboxIndex(idx)}
-            />
+            {event.groups && event.groups.length > 0 ? (
+              <>
+                <nav aria-label={event.title} className="mb-12 flex flex-wrap justify-center gap-2">
+                  {event.groups.map((g) => (
+                    <a
+                      key={g.id}
+                      href={`#${g.id}`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        document.getElementById(g.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                      }}
+                      className="px-5 py-2.5 rounded-[3px] text-sm font-semibold whitespace-nowrap bg-white text-gray-700 border border-gray-200 hover:border-green-600 hover:text-green-700 transition-colors"
+                    >
+                      {g.name}
+                    </a>
+                  ))}
+                </nav>
+                {event.groups.map((g) => {
+                  const photos = event.images.filter((i) => i.group === g.id);
+                  return (
+                    <section key={g.id} id={g.id} className="scroll-mt-28 mb-14 last:mb-0">
+                      <h2 className="mb-6 pb-3 border-b border-gray-200 text-2xl md:text-3xl font-bold text-[#0A1E3D]">{g.name}</h2>
+                      <MasonryGrid images={photos} onImageClick={(idx) => setLightboxIndex(event.images.indexOf(photos[idx]))} />
+                    </section>
+                  );
+                })}
+              </>
+            ) : (
+              <MasonryGrid images={event.images} onImageClick={(idx) => setLightboxIndex(idx)} />
+            )}
           </div>
         </section>
       )}

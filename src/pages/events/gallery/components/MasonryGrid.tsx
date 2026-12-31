@@ -22,7 +22,7 @@ function LazyImage({
 }) {
   const [loaded, setLoaded] = useState(false);
   const [inView, setInView] = useState(false);
-  const ref = useRef<HTMLDivElement>(null);
+  const ref = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
     // Guard against browsers that do not support IntersectionObserver
@@ -53,13 +53,14 @@ function LazyImage({
   const aspectRatio = image.height / image.width;
 
   return (
-    <div
+    <button
+      type="button"
       ref={ref}
-      className="mb-4 break-inside-avoid group cursor-pointer"
+      className="mb-3 sm:mb-4 block w-full text-start group cursor-pointer"
       onClick={onClick}
     >
-      <div
-        className="relative overflow-hidden rounded-lg shadow-md hover:shadow-2xl transition-all duration-500"
+      <span
+        className="block relative overflow-hidden rounded-lg shadow-md hover:shadow-2xl transition-all duration-500"
         style={{ paddingBottom: `${aspectRatio * 100}%` }}
       >
         {inView ? (
@@ -73,22 +74,23 @@ function LazyImage({
               }`}
             />
             {!loaded && (
-              <div className="absolute inset-0 bg-gray-200 animate-pulse" />
+              <span className="absolute inset-0 bg-gray-200 animate-pulse" />
             )}
           </>
         ) : (
-          <div className="absolute inset-0 bg-gray-100" />
+          <span className="absolute inset-0 bg-gray-100" />
         )}
 
         {/* Hover overlay */}
-        <div className="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+        <span className="absolute inset-0 bg-black/15 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
         {/* Zoom icon */}
-        <div className="absolute top-3 end-3 w-9 h-9 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-100 scale-75">
+        <span className="absolute top-3 end-3 w-9 h-9 bg-white/90 rounded-full flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300 transform group-hover:scale-100 scale-75">
           <i className="ri-zoom-in-line w-5 h-5 flex items-center justify-center text-gray-800"></i>
-        </div>
-      </div>
-    </div>
+        </span>
+      </span>
+      {image.caption && <span className="block pt-2 pb-1 text-sm font-semibold leading-snug text-[#0A1E3D]">{image.caption}</span>}
+    </button>
   );
 }
 
@@ -110,7 +112,7 @@ export default function MasonryGrid({
       if (w >= 1280) setColumns(4);
       else if (w >= 1024) setColumns(3);
       else if (w >= 640) setColumns(2);
-      else setColumns(1);
+      else setColumns(2);
     };
 
     updateColumns();
@@ -141,9 +143,9 @@ export default function MasonryGrid({
 
   // Render columns
   return (
-    <div className="flex gap-4">
+    <div className="flex gap-3 sm:gap-4">
       {columnArrays.map((col, colIdx) => (
-        <div key={colIdx} className="flex-1">
+        <div key={colIdx} className="flex-1 min-w-0">
           {col.map((image, imgIdx) => (
             <LazyImage
               key={columnIndexMap[colIdx][imgIdx]}

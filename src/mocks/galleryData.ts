@@ -14,6 +14,9 @@ const withSize = (p: Partial<GalleryImage>): GalleryImage => ({
   title: p.title || '',
   width: p.width || 1200,
   height: p.height || 900,
+  caption: p.caption || undefined,
+  group: p.group || undefined,
+  focus: p.focus || undefined,
 });
 
 export const featuredImages: GalleryImage[] = (gallery.featured as Partial<GalleryImage>[]).filter((p) => p.url).map(withSize);
@@ -29,6 +32,7 @@ export const galleryEvents: GalleryEvent[] = (gallery.albums as unknown as Parti
     location: a.location || '',
     description: a.description || '',
     story: (a.story || []).filter(Boolean),
+    groups: (a.groups || []).filter((g) => g.id && g.name),
     images: (a.images || []).filter((p) => p.url).map(withSize),
     videos: (a.videos || []).filter((v) => v.thumbnail || v.src),
   }));

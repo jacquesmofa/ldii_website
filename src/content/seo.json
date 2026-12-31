@@ -171,17 +171,10 @@
       "image": "/media/share/2nd-post-covid-cvdox1-1200x630.jpg"
     },
     {
-      "path": "/events/gallery/angola-diplomatic-engagement-2025",
-      "title": "Angola Diplomatic Engagement, 2025 | LDII Gallery",
-      "description": "Photos from LDII’s 2025 diplomatic engagement with representatives of Angola in Canada.",
-      "label": "Angola Diplomatic Engagement",
-      "image": "/media/share/angola-diplomatic-engagement-ypufxv-1200x630.jpg"
-    },
-    {
       "path": "/events/gallery/conference-planning-behind-the-scenes",
-      "title": "Diplomatic Missions & Partner Meetings | LDII Gallery",
-      "description": "Working sessions with diplomatic missions and partner organisations in Ontario, including the Senegalese mission, July 2025.",
-      "label": "Conference Planning & Behind the Scenes",
+      "title": "Missions & Meetings | LDII Gallery",
+      "description": "LDII meetings with missions, partners and community members in Ontario.",
+      "label": "Missions & Meetings",
       "image": "/media/share/psx-20250726-005744-m8jl0j-1200x630.jpg"
     },
     {
@@ -194,8 +187,8 @@
     {
       "path": "/events/gallery/diplomatic-engagements-partnerships",
       "title": "Diplomatic Engagements | LDII Gallery",
-      "description": "Photos of LDII meetings with diplomatic missions and delegations in Canada, including the High Commissions of Kenya and South Africa.",
-      "label": "Diplomatic Engagements & Strategic Partnerships",
+      "description": "LDII’s diplomatic engagements with Angola, Congo, Gabon, Kenya, Nigeria, Senegal, South Africa and Uganda, among other missions in Canada.",
+      "label": "Diplomatic Engagements",
       "image": "/media/share/he-ambassador-of-kenya-slpwkj-1200x630.jpg"
     },
     {

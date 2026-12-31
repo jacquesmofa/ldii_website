@@ -270,8 +270,9 @@ collections:
                     hint: "For photos: upload, or paste a Cloudinary address."
                     widget: "image"
                   - name: "caption"
-                    label: "Caption"
+                    label: "Caption on the photo"
                     required: false
+                    hint: "Only for photos that need one, e.g. Kenyan Diplomatic Engagement."
                     widget: "text"
       - name: "gallery"
         label: "Photo gallery (albums and photos)"
@@ -371,6 +372,21 @@ collections:
                     label: "Shape: height"
                     required: false
                     widget: "number"
+                  - name: "caption"
+                    label: "Caption on the photo"
+                    required: false
+                    hint: "Only for photos that need one, e.g. Kenyan Diplomatic Engagement."
+                    widget: "string"
+                  - name: "group"
+                    label: "Part of the album"
+                    required: false
+                    hint: "The id of one of the parts of this album, e.g. kenya."
+                    widget: "string"
+                  - name: "focus"
+                    label: "Part of the photo to keep visible in the equal tiles"
+                    required: false
+                    hint: "e.g. 50% 57%. Leave empty for normal photos."
+                    widget: "string"
               - name: "videos"
                 label: "Videos"
                 required: false
@@ -387,6 +403,21 @@ collections:
                     widget: "image"
                   - name: "src"
                     label: "Video file address (.mp4)"
+                    required: false
+                    widget: "string"
+              - name: "groups"
+                label: "Parts of the album (one per country)"
+                required: false
+                widget: "list"
+                summary: "{{fields.name}}"
+                fields:
+                  - name: "id"
+                    label: "Short ID"
+                    required: false
+                    hint: "Lowercase words joined by dashes, unique, e.g. youth-forum-2027. Never change it after publishing."
+                    widget: "string"
+                  - name: "name"
+                    label: "Name"
                     required: false
                     widget: "string"
       - name: "partners"
@@ -3477,8 +3508,8 @@ collections:
         file: "src/content/pages/gallery.json"
         format: "json"
         fields:
-          - name: "categoryTabComponent"
-            label: "Category tab component"
+          - name: "hero"
+            label: "Top of the page"
             required: false
             widget: "object"
             fields:
@@ -3491,14 +3522,14 @@ collections:
                 label: "Picture description (for blind visitors and social apps)"
                 required: false
                 widget: "string"
+              - name: "heading"
+                label: "Heading"
+                required: false
+                widget: "string"
               - name: "text"
                 label: "Text"
                 required: false
                 widget: "text"
-              - name: "text2"
-                label: "Text2"
-                required: false
-                widget: "string"
               - name: "label"
                 label: "Text"
                 required: false
@@ -3511,83 +3542,21 @@ collections:
                 label: "Label read aloud by screen readers"
                 required: false
                 widget: "string"
-          - name: "overviewTabOnlyVisibleWhen"
-            label: "Overview tab only visible when"
+          - name: "album"
+            label: "Album"
             required: false
             widget: "object"
             fields:
-              - name: "text"
-                label: "Text"
+              - name: "photos"
+                label: "Key photos (Home and About)"
                 required: false
-                widget: "text"
-          - name: "sectionHeader"
-            label: "Section header"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
+                widget: "image"
               - name: "button"
                 label: "Button text"
                 required: false
                 widget: "string"
               - name: "button2"
                 label: "Button2"
-                required: false
-                widget: "string"
-          - name: "viewAllBottomButtonMobile"
-            label: "View all bottom button mobile"
-            required: false
-            widget: "object"
-            fields:
-              - name: "button"
-                label: "Button text"
-                required: false
-                widget: "string"
-              - name: "button2"
-                label: "Button2"
-                required: false
-                widget: "string"
-          - name: "properMasonryGridWithVisible"
-            label: "Proper masonry grid with visible"
-            required: false
-            widget: "object"
-            fields:
-              - name: "text"
-                label: "Text"
-                required: false
-                widget: "text"
-              - name: "button"
-                label: "Button text"
-                required: false
-                widget: "string"
-          - name: "topBar"
-            label: "Top bar"
-            required: false
-            widget: "object"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-          - name: "leftClickZone"
-            label: "Left click zone"
-            required: false
-            widget: "object"
-            fields:
-              - name: "title"
-                label: "Title"
-                required: false
-                widget: "string"
-          - name: "rightClickZone"
-            label: "Right click zone"
-            required: false
-            widget: "object"
-            fields:
-              - name: "title"
-                label: "Title"
                 required: false
                 widget: "string"
       - name: "page-gallery-album"
@@ -3622,28 +3591,6 @@ collections:
                 widget: "string"
               - name: "button2"
                 label: "Button2"
-                required: false
-                widget: "string"
-          - name: "breadcrumb"
-            label: "Breadcrumb"
-            required: false
-            widget: "object"
-            fields:
-              - name: "ariaLabel"
-                label: "Label read aloud by screen readers"
-                required: false
-                widget: "string"
-              - name: "link"
-                label: "Link to the original"
-                required: false
-                hint: "Full https:// address, or a page like /events/gallery."
-                widget: "string"
-              - name: "link2"
-                label: "Link2"
-                required: false
-                widget: "string"
-              - name: "link3"
-                label: "Link3"
                 required: false
                 widget: "string"
           - name: "hero"

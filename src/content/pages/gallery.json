@@ -1,36 +1,16 @@
 {
-  "categoryTabComponent": {
+  "hero": {
     "image": "/media/photos/2nd-post-covid-cvdox1.webp",
     "imageAlt": "LDII Gallery",
-    "text": "Gallery",
-    "text2": "Moments of Impact, Stories of Transformation",
+    "heading": "Gallery",
+    "text": "Moments of Impact, Stories of Transformation",
     "label": " photographs across ",
     "label2": " collections",
     "ariaLabel": "Photo albums"
   },
-  "overviewTabOnlyVisibleWhen": {
-    "text": "Back to Overview"
-  },
-  "sectionHeader": {
-    "text": " — click any to preview",
+  "album": {
+    "photos": " Photos",
     "button": "View All ",
     "button2": " Photos"
-  },
-  "viewAllBottomButtonMobile": {
-    "button": "View All ",
-    "button2": " Photos"
-  },
-  "properMasonryGridWithVisible": {
-    "text": "No photos found in this category.",
-    "button": "Back to Gallery Overview"
-  },
-  "topBar": {
-    "title": "Toggle caption"
-  },
-  "leftClickZone": {
-    "title": "Previous image"
-  },
-  "rightClickZone": {
-    "title": "Next image"
   }
 }

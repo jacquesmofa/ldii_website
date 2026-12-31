@@ -95,6 +95,9 @@ English plus 21 translations (Ethnologue 2025 top 20, plus Bulgarian and Swahili
 - 129 edited photos from Jacques' archive (F:\OTTAWA TRIP) live in `public/media/ldii/gallery/<album>/` as `ldii-NNN.webp` (1600px) + `ldii-NNN-sm.webp` (640px). `sized()` in `src/mocks/galleryTypes.ts` serves the `-sm` file for grid previews.
 - Added to albums: 2nd Post-COVID Conference (+76), Diplomatic Missions & Partner Meetings (+23). New albums: `ottawa-visit-july-2025`, `brampton-board-of-trade-2025`, `brampton-city-hall-2025`.
 - Edits: white balance (hotel-light yellow reduced, some warmth kept), brighten-only exposure, light contrast and sharpening. Jacques' own edited files (TREATED PICCSS LDII) were only resized.
+- Gallery page (31 Dec 2026, owner's decision): `/events/gallery` is a regular grid of equal 4:3 tiles in full rows (8 or 4 per album, "+N" on the last); every tile opens the album page, where all photos stand in masonry at their own shape. Swipe, arrows and keys in the viewer.
+- Diplomatic Engagements holds one part per country (`groups` in `gallery.json`; each photo has `group` and `caption`, e.g. "Kenyan Diplomatic Engagement"). It is the only album with captions on the photos. New country: add it to `groups`, give its photos the same `group`, and add the country and caption to `translations/*.json`. Countries come from the flags, coats of arms and signs in the photos or from the owner, never from a person's looks. The old Angola album address redirects to `#angola`.
+- No photo twice: a copy is removed and the clearest one kept. First photo of an album = its cover; `focus` moves the visible part of a tile (posters).
 - New photos for an album: same two sizes, same folder pattern, then add `{url, title, width, height}` entries in `gallery.json`.
 
 ## Photos refused by the server (29 Dec 2026)
